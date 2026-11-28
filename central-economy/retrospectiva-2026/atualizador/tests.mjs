@@ -52,6 +52,7 @@ if(!isMainThread){
   for(const s of config.stages)for(const id of s.cargo_ids)assert(ids.has(id),id);
   assert.deepEqual(config.stages[5].cargo_ids,['soy_milk','soy_milk_t']);
  });
+ await test('Ambas variantes oficiais Leite de soja concluem junho sem aceitar outra carga',()=>{for(const id of ['soy_milk','soy_milk_t']){const db=fixture();acquire(db);for(let month=1;month<=6;month++)delivery(db,month,month===6?{cargoOverride:id}:{});assert.equal(state(db).progress.count,6);assert.equal(state(db).progress.stages[5].completed,true);assert.equal(db.sql.prepare('SELECT cargo_id FROM retrospectiva_2026_stages WHERE month=6').get().cargo_id,id);db.sql.close()}});
  await test('Vigencia com limites exatos, compras bloqueadas antes e apos',()=>{
   for(const t of [START-1,END,END+1])assert.equal(retro.retrospectivaConfig(t,config).purchase_available,false);
   assert.equal(retro.retrospectivaConfig(START,config).purchase_available,true);assert.equal(retro.retrospectivaConfig(END-1,config).purchase_available,true);
@@ -116,3 +117,4 @@ if(!isMainThread){
   const result={tested_at:new RealDate().toISOString(),passed:reports.filter(r=>r.status==='PASS').length,failed:reports.filter(r=>r.status==='FAIL').length,tests:reports};writeFileSync(new URL('./tests-result.json',import.meta.url),JSON.stringify(result,null,2));
  }
 }
+
