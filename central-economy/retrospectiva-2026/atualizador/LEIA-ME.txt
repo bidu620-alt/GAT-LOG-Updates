@@ -1,0 +1,37 @@
+ATUALIZADOR INCREMENTAL — RETROSPECTIVA BIDULOG 2026
+
+Requer a Central existente com Natal Feliz e Islandia, Node instalado e a
+conta Windows bidu5. Os pontos exatos do codigo sao verificados antes de
+alterar arquivos. Uma versao incompatível interrompe a preparacao.
+
+No pacote do repositorio, execute Preparar-Atualizador.ps1. Ele copia o codigo
+local, aplica somente os pontos de integracao, executa testes com dados
+sinteticos, faz backup SQLite integral e compara todas as tabelas antes e
+depois da migracao em uma COPIA. Reserve espaco para duas copias do banco.
+
+Depois da preparacao, execute preparado\Instalar-Retrospectiva.cmd como
+administrador. A instalacao valida hashes, preserva o banco original, cria
+somente a tabela retrospectiva_2026_stages e reinicia somente a Central.
+Em falha, restaura os arquivos de codigo anteriores, nunca o banco antigo.
+
+A compra fica desabilitada ate passar pelas verificacoes local e publica.
+Mesmo habilitado, o passe so pode ser comprado de 01/12/2026 00:00 ate
+31/12/2026 23:59:59, horario de Brasilia. Gold: 25.000; Pix: R$10.
+Leite de soja substitui Soja por autorizacao do responsavel: soy_milk,
+soy_milk_t, DLC Vive la France!.
+
+Cada etapa paga 1.000 Gold, total 12.000. Nao concede XP nem bonus extra.
+IDs exatos, aquisicao confirmada, ordem temporal, transacoes SQLite e chaves
+unicas impedem repeticoes. Rotas livres, distancia minima zero somente para
+o participante e a proxima carga desse passe. Outros eventos permanecem
+com suas regras existentes.
+
+GET /api/eventos/retrospectiva/config e publico.
+POST /api/eventos/retrospectiva/state exige sessao; usuario e progresso
+informados pelo cliente nao substituem a sessao nem os recibos da Central.
+Origem e destino reais sao devolvidos com IDs para o mapa. Uma cidade sem
+coordenadas conhecidas nao recebe um marcador inventado.
+
+Testes Pix usam respostas simuladas do provedor; nenhum Pix real e cobrado.
+O teste de instalacao exige que o Pix oficial existente esteja habilitado.
+Backups, tokens e dados dos motoristas NAO devem ser enviados ao GitHub.

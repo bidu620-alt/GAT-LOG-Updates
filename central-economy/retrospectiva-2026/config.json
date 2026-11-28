@@ -8,7 +8,7 @@
   "cash_centavos": 1000,
   "reward_gold_units": 100000,
   "goal": 12,
-  "min_km": null,
+  "min_km": 0,
   "sequential": true,
   "routes_suggested": true,
   "enabled": false,
@@ -92,7 +92,8 @@
         "soy_milk",
         "soy_milk_t"
       ],
-      "dlc": "Vive la France!"
+      "dlc": "Vive la France!",
+      "substitution_approved": "Soja substituída por Leite de soja por solicitação expressa do proprietário em 28/11/2026."
     },
     {
       "month": 7,
