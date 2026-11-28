@@ -6,3 +6,7 @@
 .retro-hero.has-custom-cover .retro-hero-copy:focus-within{position:relative;width:auto;height:auto;clip-path:none;white-space:normal;padding:15px}
 .retro-hero.has-custom-cover .retro-hero-credit{display:none}
 @media(max-width:600px){.retro-hero.has-custom-cover .retro-hero-copy{position:relative;width:auto;height:auto;clip-path:none;white-space:normal;padding:20px}.retro-hero.has-custom-cover .retro-hero-copy h1{font-size:30px}.retro-hero.has-custom-cover .retro-hero-copy p{font-size:14px}}
+
+/* Custom cover is visible directly in HTML; no JavaScript or map dependency. */
+.retro-hero.has-custom-cover{background:#150c20!important;min-height:0!important;display:block!important;padding:0!important}
+.retro-hero.has-custom-cover .retro-custom-cover{display:block!important;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain}
