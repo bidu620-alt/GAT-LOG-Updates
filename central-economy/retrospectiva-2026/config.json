@@ -1,0 +1,180 @@
+{
+  "id": "event_retrospectiva_2026",
+  "title": "Retrospectiva BiduLog 2026",
+  "starts_at": "2026-12-01T03:00:00Z",
+  "ends_at_exclusive": "2027-01-01T03:00:00Z",
+  "time_zone": "America/Sao_Paulo",
+  "gold_units": 2500000,
+  "cash_centavos": 1000,
+  "reward_gold_units": 100000,
+  "goal": 12,
+  "min_km": null,
+  "sequential": true,
+  "routes_suggested": true,
+  "enabled": false,
+  "stages": [
+    {
+      "month": 1,
+      "label": "Janeiro",
+      "cargo": "Água engarrafada",
+      "theme": "Verão",
+      "emoji": "☀",
+      "from": "Lisboa",
+      "to": "Madrid",
+      "cargo_ids": [
+        "bottle_water"
+      ],
+      "dlc": "Launch"
+    },
+    {
+      "month": 2,
+      "label": "Fevereiro",
+      "cargo": "Bebidas",
+      "theme": "Carnaval",
+      "emoji": "🎭",
+      "from": "Bordeaux",
+      "to": "Paris",
+      "cargo_ids": [
+        "beverages",
+        "beverages_c",
+        "beverages_t"
+      ],
+      "dlc": "Launch"
+    },
+    {
+      "month": 3,
+      "label": "Março",
+      "cargo": "Flores cortadas",
+      "theme": "Dia da Mulher",
+      "emoji": "🌷",
+      "from": "Amsterdam",
+      "to": "Bruxelles",
+      "cargo_ids": [
+        "cut_flowers"
+      ],
+      "dlc": "Vive la France!"
+    },
+    {
+      "month": 4,
+      "label": "Abril",
+      "cargo": "Chocolate",
+      "theme": "Páscoa",
+      "emoji": "🍫",
+      "from": "Bruxelles",
+      "to": "Paris",
+      "cargo_ids": [
+        "chocolate"
+      ],
+      "dlc": "Launch"
+    },
+    {
+      "month": 5,
+      "label": "Maio",
+      "cargo": "Mobília",
+      "theme": "Dia das Mães",
+      "emoji": "🏠",
+      "from": "Praha",
+      "to": "München",
+      "cargo_ids": [
+        "furniture"
+      ],
+      "dlc": "Launch"
+    },
+    {
+      "month": 6,
+      "label": "Junho",
+      "cargo": "Milho",
+      "theme": "Festas juninas",
+      "emoji": "🌽",
+      "from": "Budapest",
+      "to": "Bratislava",
+      "cargo_ids": [],
+      "dlc": "Pendente de confirmação no catálogo"
+    },
+    {
+      "month": 7,
+      "label": "Julho",
+      "cargo": "Sorvetes",
+      "theme": "Férias",
+      "emoji": "🍦",
+      "from": "Milano",
+      "to": "Zürich",
+      "cargo_ids": [
+        "icecream"
+      ],
+      "dlc": "Launch"
+    },
+    {
+      "month": 8,
+      "label": "Agosto",
+      "cargo": "Carros",
+      "theme": "Dia dos Pais",
+      "emoji": "🚗",
+      "from": "Stuttgart",
+      "to": "Frankfurt am Main",
+      "cargo_ids": [
+        "car_balt1",
+        "car_balt2",
+        "car_d",
+        "car_f",
+        "car_ibe",
+        "car_it",
+        "cars_fr",
+        "mondeos"
+      ],
+      "dlc": "Launch / Beyond the Baltic Sea"
+    },
+    {
+      "month": 9,
+      "label": "Setembro",
+      "cargo": "Tratores",
+      "theme": "Agricultura",
+      "emoji": "🚜",
+      "from": "Hannover",
+      "to": "Dortmund",
+      "cargo_ids": [
+        "tractors"
+      ],
+      "dlc": "Launch"
+    },
+    {
+      "month": 10,
+      "label": "Outubro",
+      "cargo": "Ursinhos de goma",
+      "theme": "Halloween",
+      "emoji": "🎃",
+      "from": "Wien",
+      "to": "München",
+      "cargo_ids": [
+        "gummy_bears"
+      ],
+      "dlc": "Vive la France!"
+    },
+    {
+      "month": 11,
+      "label": "Novembro",
+      "cargo": "Produtos eletrônicos",
+      "theme": "Black Friday",
+      "emoji": "📦",
+      "from": "Berlin",
+      "to": "Hamburg",
+      "cargo_ids": [
+        "electronics"
+      ],
+      "dlc": "Launch"
+    },
+    {
+      "month": 12,
+      "label": "Dezembro",
+      "cargo": "Brinquedos",
+      "theme": "Natal",
+      "emoji": "🎁",
+      "from": "Paris",
+      "to": "London",
+      "cargo_ids": [
+        "toys"
+      ],
+      "dlc": "Launch"
+    }
+  ]
+}
