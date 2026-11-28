@@ -83,13 +83,16 @@
     {
       "month": 6,
       "label": "Junho",
-      "cargo": "Soja",
+      "cargo": "Leite de soja",
       "theme": "Festas juninas",
       "emoji": "🌱",
       "from": "Budapest",
       "to": "Bratislava",
-      "cargo_ids": [],
-      "dlc": "Pendente de confirmação no catálogo"
+      "cargo_ids": [
+        "soy_milk",
+        "soy_milk_t"
+      ],
+      "dlc": "Vive la France!"
     },
     {
       "month": 7,
