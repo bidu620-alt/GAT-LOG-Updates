@@ -3,7 +3,7 @@ edit('worker.js',s=>{
 s="import {retrospectivaConfig,retrospectivaState,retrospectivaDistanceExempt} from './retrospectiva-event.js';\n"+s;
 s=replace(s,'const minKm=natalExempt?0:missionMinimumKm(m,f);',"let retrospectivaExempt=false;try{retrospectivaExempt=retrospectivaDistanceExempt(env.DB,user,f.cargo_id||m.cargo_id,Date.parse(t))}catch(e){console.error('Retrospectiva distance check failed:',e.message)}\n const minKm=natalExempt||retrospectivaExempt?0:missionMinimumKm(m,f);");
 s=replace(s,'event_only_distance:natalExempt&&planned<missionMinimumKm(m,f)',"retrospectiva_event_id:retrospectivaExempt?'event_retrospectiva_2026':null,event_only_distance:(natalExempt||retrospectivaExempt)&&planned<missionMinimumKm(m,f)");
-s=replace(s,'natalState(env.DB,user,undefined,t);','natalState(env.DB,user,undefined,t);\n try{retrospectivaState(env.DB,user,Date.parse(t))}catch(e){console.error('Retrospectiva result failed:',e.message)}');
+s=replace(s,'natalState(env.DB,user,undefined,t);',"natalState(env.DB,user,undefined,t);\n try{retrospectivaState(env.DB,user,Date.parse(t))}catch(e){console.error('Retrospectiva result failed:',e.message)}");
 s=replace(s," if(p==='/api/eventos/natal/config'", " if(p==='/api/eventos/retrospectiva/config'&&m==='GET')return json(req,{ok:true,event:retrospectivaConfig()});\n if(p==='/api/eventos/retrospectiva/state'&&m==='POST'){const b=await body(req),s=await requireSession(req,env,b);ensureEconomy(env.DB);return json(req,retrospectivaState(env.DB,s.user))}\n if(p==='/api/eventos/natal/config'");return s});
 edit('economy-official.js',s=>{
 s="import {RETROSPECTIVA_ID,retrospectivaProducts,assertRetrospectivaPurchase} from './retrospectiva-event.js';\n"+s;
@@ -19,3 +19,4 @@ s=replace(s,'const passReason=monthlyPassPaymentReason(pr,p.date_approved);','co
 s=replace(s,'mpFulfil(db,o,pr);write(null);',"mpFulfil(db,pr.id===RETROSPECTIVA_ID?{...o,retrospectiva_acquired_at:p.date_approved}:o,pr);write(null);");
 s=replace(s,'const pr=mpProduct(db,b.product_id);assertMonthlyPassPurchase(pr);',"const pr=mpProduct(db,b.product_id);assertMonthlyPassPurchase(pr);assertRetrospectivaPurchase(pr);if(pr.id===RETROSPECTIVA_ID&&b.payment_method!=='pix')error(400,'retrospectiva_pix_required');");return s});
 console.log('Patched worker/economy/Pix with bounded retrospective hooks');
+
