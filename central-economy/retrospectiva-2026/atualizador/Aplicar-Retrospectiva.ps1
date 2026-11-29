@@ -71,7 +71,7 @@ try{
  $public=ReadEvent 'https://api.bidulog.com.br'
  if($public.id -ne $e.id -or $public.stages.Count -ne 12){throw 'A comunicacao publica com o site falhou.'}
  # Only this flag changes after every local and public validation succeeds.
- $config=Get-Content (TargetPath 'retrospectiva-2026/config.json') -Raw | ConvertFrom-Json
+ $config=Get-Content (TargetPath 'retrospectiva-2026/config.json') -Raw -Encoding UTF8 | ConvertFrom-Json
  $config.enabled=$true
  $temp=TargetPath 'retrospectiva-2026/config.json.tmp'
  SaveJson $config $temp
@@ -100,3 +100,4 @@ try{
  Write-Error $failure
  exit 1
 }finally{Stop-Transcript | Out-Null}
+
