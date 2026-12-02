@@ -70,7 +70,7 @@
  async function channelConfig(){
   // Do not block a tab return on the channel registry every time; update it periodically.
   if(config.length&&Date.now()-configUpdatedAt<5*60*1000)return config;
-  const fixed=await json('streamer-channels.json?v=20261114-juliano-2');
+  const fixed=await json('streamer-channels.json?v=20261202-manozzinho-1');
   const merged=new Map((fixed.channels||[]).filter(valid).map(c=>[c.user,c]));
   try{
    const directory=await json('https://streamers.bidulog.com.br/api/channels?t='+Math.floor(Date.now()/60000));
