@@ -40,7 +40,8 @@ const STATIC_STREAMS = [
  {user:'gensey',name:'Gensey',platform:'youtube',handle:'GenseyGamer'},
  {user:'jeanjc',name:'JeanJC',platform:'youtube',handle:'JcGamerOriginal'},
  {user:'diolinoledes',name:'Diolinoledes',platform:'youtube',handle:'diolinoledes'},
- {user:'julianos',name:'Juliano',platform:'youtube',handle:'JulianoSouza_lives-io9tp'}
+ {user:'julianos',name:'Juliano',platform:'youtube',handle:'JulianoSouza_lives-io9tp'},
+ {user:'manozzinho',name:'Manozzinho',platform:'youtube',handle:'manozzinho'}
 ];
 const ID_VIDEO=/^[a-zA-Z0-9_-]{11}$/;
 const ID_CHANNEL=/^UC[a-zA-Z0-9_-]{22}$/;
