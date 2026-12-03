@@ -8,11 +8,11 @@
  function node(tag,className,text){const n=document.createElement(tag);if(className)n.className=className;if(text)n.textContent=text;return n}
 
  function fresh(c){const age=Date.now()-Date.parse(c.checked_at||'');return Number.isFinite(age)&&age>=-60000&&age<MAX_AGE}
- function isLive(c){return c.state==='live'&&fresh(c)}
+ function isLive(c){return c.state==='live'&&fresh(c)&&(c.platform!=='youtube'||(c.live_verified===true&&/^[A-Za-z0-9_-]{11}$/.test(c.video_id||'')))}
  function videoAvailable(c){return /^[A-Za-z0-9_-]{11}$/.test(c.featured_video_id||'')}
  function channelLink(c){
   const a=node('a','streamer-channel-link','Abrir canal ↗');
-  a.href=c.url;a.target='_blank';a.rel='noopener noreferrer';return a;
+  a.href=c.user==='julianos'&&c.platform==='youtube'&&c.handle==='JulianoSouza_lives-io9tp'?'https://www.youtube.com/@JulianoSouza_lives-io9tp/featured':c.url;a.target='_blank';a.rel='noopener noreferrer';return a;
  }
  function eligible(p,c){return p?.user===c.user&&(p.role==='streamer'||c.user==='biduzao'&&p.role==='owner')}
  function embed(c){
@@ -70,7 +70,7 @@
  async function channelConfig(){
   // Do not block a tab return on the channel registry every time; update it periodically.
   if(config.length&&Date.now()-configUpdatedAt<5*60*1000)return config;
-  const fixed=await json('streamer-channels.json?v=20261202-manozzinho-1');
+  const fixed=await json('streamer-channels.json?v=20261203-live-verified-1');
   const merged=new Map((fixed.channels||[]).filter(valid).map(c=>[c.user,c]));
   try{
    const directory=await json('https://streamers.bidulog.com.br/api/channels?t='+Math.floor(Date.now()/60000));
@@ -99,7 +99,15 @@
    return data;
   })).catch(()=>null);
   const [recent,backup]=await Promise.all([direct,published]);
-  if(recent&&Array.isArray(recent.channels)&&fresh(recent))return recent;
+  if(recent&&Array.isArray(recent.channels)&&fresh(recent)){
+   const merged=recent.channels.map(c=>{
+    if(c.platform!=='youtube'||c.state==='offline'||c.live_verified===true)return c;
+    const alternate=backup?.channels?.find(x=>x.user===c.user&&x.platform===c.platform&&x.handle===c.handle&&x.live_verified===true&&fresh(x));
+    return alternate||c;
+   });
+   for(const c of backup?.channels||[]){if(!merged.some(x=>x.user===c.user)&&fresh(c))merged.push(c)}
+   return {...recent,channels:merged};
+  }
   if(backup&&Array.isArray(backup.channels))return backup;
   throw Error('stream_status_unavailable');
  }
@@ -121,6 +129,8 @@
     let state=status&&fresh(status)?status.state:(!data&&prior&&fresh(prior)?prior.state:'unknown');
     let checkedAt=status?.checked_at||(!data?prior?.checked_at:null);
     let videoId=status?.video_id||(!data?prior?.video_id:null);
+    const verified=status&&fresh(status)?status.live_verified===true:(!data&&prior&&fresh(prior)?prior.live_verified===true:false);
+    if(c.platform==='youtube'&&state==='live'&&!verified){state='unknown';videoId=null;}
     if(c.platform==='twitch'){
      try{
       const response=await fetch('https://decapi.me/twitch/uptime/'+encodeURIComponent(c.handle),{signal:AbortSignal.timeout(8000),cache:'no-store'});
@@ -132,7 +142,7 @@
      }catch{}
     }
     const featured=c.user==='julianos'?{featured_video_id:JULIANO_ID,featured_video_url:JULIANO_URL}:{};
-    return {...c,...featured,name:c.name||c.user,state,checked_at:checkedAt,video_id:videoId};
+    return {...c,...featured,name:c.name||c.user,state,checked_at:checkedAt,video_id:videoId,live_verified:verified};
    }));
    root.hidden=!channels.length;draw();
   }catch{
