@@ -141,24 +141,17 @@ async function youtubeStatus(channel){
   }catch{}
  }
  const tabVideo=liveVideoFromTab(initial);
- if(tabVideo)return {state:'live',video_id:tabVideo,source:'verified_channel_tab'};
- // The /live page may require login for anonymous access; preserve the
- // independently-verified recent-live DecAPI fallback used by GitHub.
- const latest='https://decapi.me/youtube/latest_video?id='+encodeURIComponent(channelId)+'&format=%7Bid%7D';
- const [fromPlayer,decapiVideo]=await Promise.all([
-  (async()=>{try{
-   const html=await streamText('https://www.youtube.com/@'+encodeURIComponent(channel.handle)+'/live');
-   return playerLive(assignedObject(html,'ytInitialPlayerResponse'),channelId,channel.handle);
-  }catch{return null;}})(),
-  (async()=>{try{
-   const [all,other]=await Promise.all([streamText(latest),streamText(latest+'&no_livestream=1')]);
-   const a=all.trim(),b=other.trim();
-   return ID_VIDEO.test(a)&&ID_VIDEO.test(b)&&a!==b?a:null;
-  }catch{return null;}})()
- ]);
- if(fromPlayer?.state==='live')return {...fromPlayer,source:'youtube_player'};
- if(decapiVideo)return {state:'live',video_id:decapiVideo,source:'decapi'};
- return fromPlayer||{state:'unknown',reason:'live_not_confirmed'};
+ // A badge or a difference between latest-video feeds is only a hint,
+ // not proof that the broadcast is currently running.
+ const candidates=['https://www.youtube.com/@'+encodeURIComponent(channel.handle)+'/live'];
+ if(tabVideo)candidates.push('https://www.youtube.com/watch?v='+encodeURIComponent(tabVideo));
+ const results=await Promise.all(candidates.map(async url=>{try{
+  const html=await streamText(url);
+  return playerLive(assignedObject(html,'ytInitialPlayerResponse'),channelId,channel.handle);
+ }catch{return null;}}));
+ const live=results.find(r=>r?.state==='live');
+ if(live)return {...live,source:'youtube_player',live_verified:true};
+ return results.find(r=>r?.state==='offline')||{state:'unknown',reason:'live_not_confirmed'};
 }
 async function statusOf(c){
  try{
@@ -171,7 +164,7 @@ async function statusOf(c){
  }catch(e){return {...c,state:'unknown',reason:'provider_unavailable'};}
 }
 async function publicStatus(env,ctx,origin){
- const cacheKey=new Request('https://streamers.bidulog.com.br/__public_status_v2');
+ const cacheKey=new Request('https://streamers.bidulog.com.br/__public_status_v3');
  try{
   const cached=await caches.default.match(cacheKey);
   if(cached)return reply(await cached.json(),200,origin);
