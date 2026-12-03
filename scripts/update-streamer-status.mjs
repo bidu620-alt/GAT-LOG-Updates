@@ -158,7 +158,6 @@ async function youtube(channel){
     return {state:'unknown',reason:'channel_identity_mismatch'};
   }catch{return {state:'unknown',reason:'invalid_channel_url'}}
  }
- if(tabLive) return {state:'live',video_id:tabLive.video_id,title:tabLive.title,channel_id:channelId};
  if(process.env.YOUTUBE_DATA_API_KEY&&channelId){
   try{
    // Optional official API lookup; a missing key or quota error must not block the public fallback.
@@ -168,21 +167,20 @@ async function youtube(channel){
    if(ids){
     const videos=await response(`https://www.googleapis.com/youtube/v3/videos?part=snippet,liveStreamingDetails,status&id=${ids}&key=${key}`,true);
     const live=(videos.items||[]).find(v=>v.snippet?.channelId===channelId&&v.snippet.liveBroadcastContent==='live'&&v.liveStreamingDetails?.actualStartTime&&!v.liveStreamingDetails.actualEndTime&&v.status?.embeddable===true);
-    if(live)return {state:'live',video_id:live.id,channel_id:channelId,title:live.snippet.title};
+    if(live)return {state:'live',video_id:live.id,channel_id:channelId,title:live.snippet.title,source:'youtube_api',live_verified:true};
    }
   }catch(err){console.warn('YouTube API fallback for',channel.user,err.message)}
  }
- // /live opens the active broadcast; verify its owner before publishing the video.
- const liveHtml=await response(`https://www.youtube.com/@${channel.handle}/live`);
- const player=readAssignedObject(liveHtml,'ytInitialPlayerResponse');
- const status=classifyYouTube(player,channelId,channel.handle);
- const fallback=status.state==='unknown'&&channelId?await youtubeDecapi(channelId):null;
- if(fallback)return fallback;
- if(channel.user==='gensey'){
-  const m=player?.microformat?.playerMicroformatRenderer||{};
-  console.log('youtube_live_diagnostic',JSON.stringify({user:channel.user,bytes:liveHtml.length,hasPlayer:!!player,playerStatus:player?.playabilityStatus?.status,ownerProfileUrl:m.ownerProfileUrl||null,playerChannelId:player?.videoDetails?.channelId||null,videoId:player?.videoDetails?.videoId||null,liveDetails:m.liveBroadcastDetails||null,reason:status.reason||null}));
- }
- return {...status,channel_id:channelId||player?.videoDetails?.channelId||undefined};
+ // Confirm the actual player, its owner, and the current broadcast status.
+ const candidates=[`https://www.youtube.com/@${channel.handle}/live`];
+ if(tabLive)candidates.push('https://www.youtube.com/watch?v='+encodeURIComponent(tabLive.video_id));
+ const results=await Promise.all(candidates.map(async url=>{try{
+  const html=await response(url);
+  const player=readAssignedObject(html,'ytInitialPlayerResponse');
+  return {...classifyYouTube(player,channelId,channel.handle),channel_id:channelId||player?.videoDetails?.channelId||undefined};
+ }catch{return {state:'unknown',reason:'provider_unavailable'}}}));
+ const live=results.find(r=>r.state==='live');
+ return live?{...live,source:'youtube_player',live_verified:true}:results.find(r=>r.state==='offline')||{state:'unknown',reason:'live_not_confirmed'};
 }
 export async function collect(channels){
  return Promise.all(channels.map(async c=>{
