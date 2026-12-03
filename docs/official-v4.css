@@ -9,3 +9,10 @@
 .topbar nav[data-compact-nav] > a:focus-visible{outline:2px solid #bbf7d0;outline-offset:3px}
 @media(max-width:920px){.topbar:has(nav[data-compact-nav]){position:relative;gap:10px 12px;min-height:65px}.topbar nav[data-compact-nav]{order:10;flex:1 0 100%;width:100%;gap:7px}.topbar nav[data-compact-nav] > a{padding:8px 10px}.topbar:has(nav[data-compact-nav]) .eco-wallet-nav{margin-left:auto;max-width:100%;flex-wrap:wrap}.topbar:has(nav[data-compact-nav]) .account-btn{margin-left:0}}
 @media(prefers-reduced-motion:reduce){.topbar nav[data-compact-nav] > a{transition:none}}
+
+/* Homepage: match wallet and driver account text to the 16px main menu. */
+.topbar:has(nav[data-compact-nav]) .eco-wallet-nav,
+.topbar:has(nav[data-compact-nav]) .eco-wallet-nav span,
+.topbar:has(nav[data-compact-nav]) #accountButton{font-size:16px;font-weight:900;line-height:1.2}
+.topbar:has(nav[data-compact-nav]) #accountButton{max-width:100%;padding:10px 13px}
+.topbar:has(nav[data-compact-nav]) .eco-wallet-nav{max-width:100%;flex-wrap:wrap}
