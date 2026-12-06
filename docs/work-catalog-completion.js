@@ -1,5 +1,5 @@
 (()=>{
-  const CATALOG_URL='ets2-official-cargos.json?v=game-ids-20261008';
+  const CATALOG_URL='ets2-official-cargos.json?v=scs-2027-20261206';
   const ICON_DATA_URL='assets/cargo/cargo-icon-defs.json?v=1';
   const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   let lastSig='',variants=new Map(),totalEntries=0,applying=false;
@@ -146,7 +146,8 @@
   }
   function resolveDefinition(card){
     if(!iconsReady||!iconDefs.length)return null;
-    const mapped=cardItem(card).cargoIds.map(id=>iconDefs.find(d=>d.id===id)).find(Boolean);if(mapped)return mapped;
+    const ids=cardItem(card).cargoIds;const mapped=ids.map(id=>iconDefs.find(d=>d.id===id)).find(Boolean);if(mapped)return mapped;
+    if(ids.length)return null; // No guessed thumbnail for a new official ID.
     const name=officialName(card)||card.querySelector('.cargo-body h3')?.textContent||'';
     const hint=sourceHint(card),target=cardWeight(card);
     let best=null,bestScore=-1e9;
@@ -241,7 +242,7 @@
 
   async function loadVariants(){
     try{
-      const r=await fetch(CATALOG_URL+'?v=variants-3',{cache:'no-store'}),data=await r.json();if(!r.ok)return;
+      const r=await fetch(CATALOG_URL,{cache:'no-store'}),data=await r.json();if(!r.ok)return;
       const all=[];Object.values(data?.categories||{}).forEach(rows=>{if(Array.isArray(rows))rows.forEach(x=>{if(x?.name)all.push({name:String(x.name),dlc:String(x.dlc||''),weight:String(x.weight||'')})})});
       totalEntries=Number(data?.total_entries)||all.length;const groups=new Map();all.forEach(x=>{const k=norm(x.name);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x)});variants=new Map();apply();
     }catch(_){}
@@ -265,3 +266,4 @@
 
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();
 })();
+

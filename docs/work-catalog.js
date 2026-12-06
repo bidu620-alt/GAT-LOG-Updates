@@ -1,5 +1,5 @@
 (()=>{
-  const CATALOG_URL='ets2-official-cargos.json?v=coaches-20261112';
+  const CATALOG_URL='ets2-official-cargos.json?v=scs-2027-20261206';
   const GRID='workCatalogGrid',STATUS='workCatalogStatus';
   let items=[],visible=80,query='',catalogTotal=0,passengerCount=0;
 
@@ -58,7 +58,7 @@
     const he=head?.querySelector('.eyebrow');if(he)he.textContent='CARGAS OFICIAIS ETS2';
     const h2=head?.querySelector('h2');if(h2)h2.textContent='Todas as cargas do jogo em português';
     const p=head?.querySelector('p');if(p)p.textContent='Lista única com '+total+' cargas oficiais exibidas em português. A busca aceita português e também o nome oficial original, sem alterar a Telemetria ou a Central.';
-    const rule=head?.querySelector('.catalog-rule');if(rule&&!rule.querySelector('#catalogCollectionCount'))rule.innerHTML='<b>COLEÇÃO</b><span id="catalogCollectionCount" aria-label="Cargas da coleção concluídas" aria-live="polite">—/380</span><b>SEM MÍN.</b><span>KM REAIS</span>';
+    const rule=head?.querySelector('.catalog-rule');if(rule&&!rule.querySelector('#catalogCollectionCount'))rule.innerHTML='<b>COLEÇÃO</b><span id="catalogCollectionCount" aria-label="Cargas da coleção concluídas" aria-live="polite">—/'+total+'</span><b>SEM MÍN.</b><span>KM REAIS</span>';
     const progressTitle=document.querySelector('.monthly-progress-card h2');if(progressTitle)progressTitle.textContent='Coleção de cargas';
     const progressLead=document.querySelector('.monthly-progress-card .lead');if(progressLead)progressLead.textContent='Cada tipo de carga concluído entra uma vez na coleção. Repetir uma carga continua valendo no histórico, km, XP e Pontos BiduLog, mas não aumenta a coleção novamente.';
   }
@@ -95,7 +95,7 @@
 
   function flatCatalog(data){
     const out=[];const titles=data?.category_titles||{};const cats=data?.categories||{};
-    Object.entries(cats).forEach(([category,rows])=>{if(!Array.isArray(rows))return;rows.forEach((row,i)=>{const name=clean(row?.name);if(!name)return;out.push({id:category+'-'+i,name,namePt:clean(row?.name_pt)||toPt(name),cargoIds:Array.isArray(row?.cargo_ids)?row.cargo_ids:[],aliases:Array.isArray(row?.aliases)?row.aliases:[],dlc:clean(row?.dlc),weight:clean(row?.weight),category,title:clean(titles[category])})})});
+    Object.entries(cats).forEach(([category,rows])=>{if(!Array.isArray(rows))return;rows.forEach((row,i)=>{const name=clean(row?.name);if(!name)return;out.push({id:category+'-'+i,name,namePt:clean(row?.name_pt)||toPt(name),cargoIds:Array.isArray(row?.cargo_ids)?row.cargo_ids:[],aliases:Array.isArray(row?.aliases)?row.aliases:[],dlc:clean(row?.dlc),weight:clean(row?.weight),cargoVariants:Array.isArray(row?.cargo_variants)?row.cargo_variants:[],category,title:clean(titles[category])})})});
     const coach=data?.passenger_transport;
     if(coach&&Array.isArray(coach.services))coach.services.forEach((job,i)=>{
       const name=clean(job?.name);if(!name)return;
@@ -106,11 +106,17 @@
 
   function filtered(){const qn=norm(query);if(!qn)return items;return items.filter(x=>norm(x.namePt+' '+x.name+' '+(x.aliases||[]).join(' ')+' '+x.cargoIds.join(' ')+' '+x.dlc+' '+dlcPt(x.dlc)+' '+x.title+' '+x.category).includes(qn))}
 
+  function officialUnitMass(item){
+    const variants=item.cargoVariants||[];if(!variants.length)return '';
+    const masses=[...new Set(variants.map(v=>Number(v.mass_per_unit_kg)).filter(x=>Number.isFinite(x)&&x>0))];
+    return masses.length===1?masses[0].toLocaleString('pt-BR',{maximumFractionDigits:3})+' kg/unid.':'Peso por variante';
+  }
+
   function render(){
     const root=document.getElementById(GRID);if(!root)return;ensureToolbar();const rows=filtered(),show=rows.slice(0,visible),liveName=liveCargo(currentLive()),liveNorm=norm(liveName);root.textContent='';
     const count=document.getElementById('fullCargoCount');if(count)count.textContent=(query?rows.length+' encontradas • ':'')+(catalogTotal||items.length)+' cargas + '+passengerCount+' serviços de passageiros';
     if(!show.length){root.innerHTML='<div class="full-cargo-empty">Nenhuma carga encontrada com essa pesquisa.</div>';renderLive();return}
-    show.forEach((item,index)=>{const current=exactMatch(liveName,currentLive())?.id===item.id;const card=document.createElement('article');card.className='cargo-card full-cargo-card'+(current?' current':'');card.dataset.cargoKey=item.id;card.dataset.cargoIds=JSON.stringify(item.cargoIds);card.dataset.cargoAliases=JSON.stringify(item.aliases);card.dataset.cargoVariantWeight=item.weight;card.title=(item.passenger?'Serviço oficial do DLC Coaches: ':'Nome oficial SCS: ')+item.name;card.innerHTML='<div class="cargo-visual"><span class="cargo-number">#'+String(index+1).padStart(3,'0')+'</span><span class="cargo-state">'+(item.passenger?'COACHES':'OFICIAL')+'</span><span class="cargo-icon">'+(item.passenger?'🚌':'🚚')+'</span></div><div class="cargo-body"><small>'+(item.dlc?'<span class="cargo-dlc">'+esc(dlcPt(item.dlc))+'</span>':'<span class="cargo-dlc">Jogo base / oficial</span>')+(item.weight?'<span class="cargo-weight">• '+esc(item.weight)+' t</span>':'')+'</small><h3>'+esc(item.namePt)+'</h3><div class="cargo-meta"><span>'+(item.passenger?'TRANSPORTE DE PASSAGEIROS':'CARGA REAL ETS2')+'</span><span>'+(item.passenger?'CÓDIGO DE TELEMETRIA PENDENTE':'CATÁLOGO EM PORTUGUÊS')+'</span></div></div>';root.appendChild(card)});
+    show.forEach((item,index)=>{const current=exactMatch(liveName,currentLive())?.id===item.id;const card=document.createElement('article');card.className='cargo-card full-cargo-card'+(current?' current':'');card.dataset.cargoKey=item.id;card.dataset.cargoIds=JSON.stringify(item.cargoIds);card.dataset.cargoAliases=JSON.stringify(item.aliases);card.dataset.cargoVariantWeight=item.weight;card.title=(item.passenger?'Serviço oficial do DLC Coaches: ':'Nome oficial SCS: ')+item.name;card.innerHTML='<div class="cargo-visual"><span class="cargo-number">#'+String(index+1).padStart(3,'0')+'</span><span class="cargo-state">'+(item.passenger?'COACHES':'OFICIAL')+'</span><span class="cargo-icon">'+(item.passenger?'🚌':'🚚')+'</span></div><div class="cargo-body"><small>'+(item.dlc?'<span class="cargo-dlc">'+esc(dlcPt(item.dlc))+'</span>':'<span class="cargo-dlc">Jogo base / oficial</span>')+(officialUnitMass(item)?'<span class="cargo-weight">• '+esc(officialUnitMass(item))+'</span>':item.weight?'<span class="cargo-weight">• '+esc(item.weight)+' t</span>':'')+'</small><h3>'+esc(item.namePt)+'</h3><div class="cargo-meta"><span>'+(item.passenger?'TRANSPORTE DE PASSAGEIROS':'CARGA REAL ETS2')+'</span><span>'+(item.passenger?'CÓDIGO DE TELEMETRIA PENDENTE':'CATÁLOGO EM PORTUGUÊS')+'</span></div></div>';root.appendChild(card)});
     if(rows.length>show.length){const more=document.createElement('div');more.className='full-cargo-more';more.innerHTML='<button type="button">MOSTRAR MAIS ('+(rows.length-show.length)+')</button>';more.querySelector('button').onclick=()=>{visible+=80;render()};root.appendChild(more)}
     renderLive();
   }
@@ -125,3 +131,4 @@
   window.addEventListener('gat-account-change',()=>setTimeout(()=>{patchCopy(catalogTotal||items.length);render()},300));
   setInterval(()=>{if(items.length){patchCopy(catalogTotal||items.length);renderLive()}},1000);
 })();
+
