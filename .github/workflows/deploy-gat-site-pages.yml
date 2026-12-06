@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'scripts/ets2-game-cargo-names.json'
+      - 'scripts/test-cargo-identity.cjs'
       - 'scripts/apply-profile-avatar-site.py'
       - 'scripts/apply-radio-admin-site.py'
       - '.github/workflows/deploy-gat-site-pages.yml'

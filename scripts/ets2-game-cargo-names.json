@@ -1,7 +1,7 @@
 {
-  "game_version": "1.61.1.1",
+  "game_version": "1.62.3.3",
   "locale": "pt_br",
-  "source": "cargo_data and localization files extracted from installed ETS2 on 2026-10-08",
+  "source": "Official installed ETS2 cargo_data and pt_br localization extracted 2026-12-06",
   "cargos": [
     {
       "id": "acetylene",
@@ -9,7 +9,7 @@
       "name_en": "Acetylene",
       "localization_key": "cn_acetylene",
       "package": "def",
-      "mass_definition_kg": 240.0,
+      "mass_definition_kg": 240,
       "catalog_names": [
         "Acetylene"
       ],
@@ -24,7 +24,7 @@
       "name_en": "Acid",
       "localization_key": "cn_acid",
       "package": "def",
-      "mass_definition_kg": 200.0,
+      "mass_definition_kg": 200,
       "catalog_names": [
         "Acid"
       ],
@@ -54,13 +54,31 @@
       "name_en": "Aircraft Tyres",
       "localization_key": "cn_aircraft_tires",
       "package": "def",
-      "mass_definition_kg": 549.0,
+      "mass_definition_kg": 549,
       "catalog_names": [
         "Aircraft Tyres"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Pneus de aeronave"
+        "Pneus de aeronave",
+        "Pneus de avião"
+      ]
+    },
+    {
+      "id": "aircond",
+      "name_pt": "Condicionadores de ar",
+      "name_en": "Air Conditioners",
+      "localization_key": "cn_aircond",
+      "package": "dlc_trailers",
+      "mass_definition_kg": 2750,
+      "catalog_names": [
+        "Air Conditioners",
+        "Air Conditioners"
+      ],
+      "catalog_dlc": "High Power Cargo Pack",
+      "aliases": [
+        "Ar-condicionados",
+        "Condicionadores de ar"
       ]
     },
     {
@@ -99,7 +117,7 @@
       "name_en": "Aluminium Profiles",
       "localization_key": "cn_alu_profiles",
       "package": "def",
-      "mass_definition_kg": 8000.0,
+      "mass_definition_kg": 8000,
       "catalog_names": [
         "Aluminium Profiles"
       ],
@@ -114,7 +132,7 @@
       "name_en": "Anhydrous Ammonia",
       "localization_key": "cn_anhydrous_ammonia",
       "package": "def",
-      "mass_definition_kg": 730.0,
+      "mass_definition_kg": 730,
       "catalog_names": [
         "Anhydrous Ammonia"
       ],
@@ -129,7 +147,7 @@
       "name_en": "Ammunition",
       "localization_key": "cn_ammunition",
       "package": "def",
-      "mass_definition_kg": 570.0,
+      "mass_definition_kg": 570,
       "catalog_names": [
         "Ammunition"
       ],
@@ -174,7 +192,7 @@
       "name_en": "Arsenic",
       "localization_key": "cn_arsenic",
       "package": "def",
-      "mass_definition_kg": 230.0,
+      "mass_definition_kg": 230,
       "catalog_names": [
         "Arsenic"
       ],
@@ -182,6 +200,35 @@
       "aliases": [
         "Arsênico",
         "Arsênio"
+      ]
+    },
+    {
+      "id": "art_dumper",
+      "name_pt": "Caminhão articulado",
+      "name_en": "Articulated Hauler",
+      "localization_key": "cn_articulated_hauler",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 43998.5,
+      "catalog_names": [],
+      "catalog_dlc": null,
+      "aliases": [
+        "Caminhão articulado"
+      ]
+    },
+    {
+      "id": "asph_miller",
+      "name_pt": "Moedor de asfalto",
+      "name_en": "Asphalt Miller",
+      "localization_key": "cn_asph_miller",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 44050,
+      "catalog_names": [
+        "Asphalt Miller - AM 0880"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Fresadora de asfalto - AM 0880",
+        "Moedor de asfalto"
       ]
     },
     {
@@ -196,7 +243,24 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Filé de bacalhau-do-atlântico"
+        "Filé de bacalhau-do-atlântico",
+        "Filé de Bacalhau-do-atlântico"
+      ]
+    },
+    {
+      "id": "auger_wag",
+      "name_pt": "Carreta graneleira",
+      "name_en": "Auger Wagon",
+      "localization_key": "cn_auger_wagon",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 7900,
+      "catalog_names": [
+        "Auger Wagon"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Carreta graneleira com rosca",
+        "Carreta graneleira"
       ]
     },
     {
@@ -211,7 +275,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Válvulas de retenção"
+        "Válvulas de retenção",
+        "Válvulas de contrafluxo"
       ]
     },
     {
@@ -220,7 +285,7 @@
       "name_en": "Barley",
       "localization_key": "cn_barley",
       "package": "def",
-      "mass_definition_kg": 600.0,
+      "mass_definition_kg": 600,
       "catalog_names": [
         "Barley"
       ],
@@ -326,7 +391,7 @@
       "name_en": "Beverages",
       "localization_key": "cn_beverages",
       "package": "def",
-      "mass_definition_kg": 1000.0,
+      "mass_definition_kg": 1000,
       "catalog_names": [
         "Beverages"
       ],
@@ -347,7 +412,132 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Big-bags de sementes"
+        "Big-bags de sementes",
+        "Sacos grandes de sementes"
+      ]
+    },
+    {
+      "id": "bob_d30",
+      "name_pt": "Empilhadeira Bobcat D30",
+      "name_en": "Forklift Bobcat D30",
+      "localization_key": "cn_forklifts_bobcat_d30",
+      "package": "dlc_bobcat",
+      "mass_definition_kg": 4500,
+      "catalog_names": [
+        "Forklift Bobcat D30"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Empilhadeira Bobcat D30"
+      ]
+    },
+    {
+      "id": "bob_e10e",
+      "name_pt": "Escavadeira compacta Bobcat E10e",
+      "name_en": "Mini Excavator Bobcat E10e",
+      "localization_key": "cn_mini_excavator_bobcat_e10e",
+      "package": "dlc_bobcat",
+      "mass_definition_kg": 1200,
+      "catalog_names": [
+        "Mini Excavator Bobcat E10e"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Mini escavadeira Bobcat E10e",
+        "Escavadeira compacta Bobcat E10e"
+      ]
+    },
+    {
+      "id": "bob_e60",
+      "name_pt": "Escavadeira Bobcat E60",
+      "name_en": "Excavator Bobcat E60",
+      "localization_key": "cn_excavator_bobcat_e60",
+      "package": "dlc_bobcat",
+      "mass_definition_kg": 6100,
+      "catalog_names": [
+        "Excavator Bobcat E60"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Escavadeira Bobcat E60"
+      ]
+    },
+    {
+      "id": "bob_l95",
+      "name_pt": "Pá-carregadeira compacta sobre rodas Bobcat L95",
+      "name_en": "Wheel Loader Bobcat L95",
+      "localization_key": "cn_wheel_loader_bobcat_l95",
+      "package": "dlc_bobcat",
+      "mass_definition_kg": 5400,
+      "catalog_names": [
+        "Wheel Loader Bobcat L95"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Pá carregadeira Bobcat L95",
+        "Pá-carregadeira compacta sobre rodas Bobcat L95"
+      ]
+    },
+    {
+      "id": "bob_pa127v",
+      "name_pt": "Compressor de ar Bobcat PA12.7v",
+      "name_en": "Compressor Bobcat PA12.7v",
+      "localization_key": "cn_compressor_bobcat_pa127v",
+      "package": "dlc_bobcat",
+      "mass_definition_kg": 1200,
+      "catalog_names": [
+        "Compressor Bobcat PA12.7v"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Compressor Bobcat PA12.7v",
+        "Compressor de ar Bobcat PA12.7v"
+      ]
+    },
+    {
+      "id": "bob_s86",
+      "name_pt": "Minicarregadeira Bobcat S86",
+      "name_en": "Skid-Steer Loader Bobcat S86",
+      "localization_key": "cn_skid_steer_loader_bobcat_s86",
+      "package": "dlc_bobcat",
+      "mass_definition_kg": 4500,
+      "catalog_names": [
+        "Skid-Steer Loader Bobcat S86"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Minicarregadeira Bobcat S86"
+      ]
+    },
+    {
+      "id": "bob_tl3070a",
+      "name_pt": "Manipulador telescópico agrícola Bobcat TL30.70",
+      "name_en": "Agricultural Telehandler Bobcat TL30.70",
+      "localization_key": "cn_agricultural_telehandler_bobcat_tl3070",
+      "package": "dlc_bobcat",
+      "mass_definition_kg": 5800,
+      "catalog_names": [
+        "Agricultural Telehandler Bobcat TL30.70"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Manipulador telescópico agrícola Bobcat TL30.70"
+      ]
+    },
+    {
+      "id": "boiler_parts",
+      "name_pt": "Peça de uma caldeira",
+      "name_en": "Boiler Part",
+      "localization_key": "cn_boiler_parts",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 45000,
+      "catalog_names": [
+        "Boiler Part"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Peça de caldeira",
+        "Peça de uma caldeira"
       ]
     },
     {
@@ -392,7 +582,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Fluido de freio"
+        "Fluido de freio",
+        "Fluído de freio"
       ]
     },
     {
@@ -423,6 +614,22 @@
       "catalog_dlc": null,
       "aliases": [
         "Tijolos"
+      ]
+    },
+    {
+      "id": "cable_reel",
+      "name_pt": "Rolo de cabo industrial",
+      "name_en": "Industrial Cable Reel",
+      "localization_key": "cn_cable_reel",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 34520,
+      "catalog_names": [
+        "Industrial Cable Reel"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Bobina de cabo industrial",
+        "Rolo de cabo industrial"
       ]
     },
     {
@@ -461,13 +668,14 @@
       "name_en": "Canned Beef",
       "localization_key": "cn_canned_beef",
       "package": "def",
-      "mass_definition_kg": 670.0,
+      "mass_definition_kg": 670,
       "catalog_names": [
         "Canned Beef"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Carne bovina enlatada"
+        "Carne bovina enlatada",
+        "Carne enlatada"
       ]
     },
     {
@@ -482,7 +690,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Carne suína enlatada"
+        "Carne suína enlatada",
+        "Carne de porco enlatada"
       ]
     },
     {
@@ -506,7 +715,7 @@
       "name_en": "Cars",
       "localization_key": "cn_cars",
       "package": "def",
-      "mass_definition_kg": 84.0,
+      "mass_definition_kg": 84,
       "catalog_names": [
         "Cars",
         "Cars"
@@ -522,7 +731,7 @@
       "name_en": "Cars",
       "localization_key": "cn_cars",
       "package": "def",
-      "mass_definition_kg": 48.0,
+      "mass_definition_kg": 48,
       "catalog_names": [
         "Cars",
         "Cars"
@@ -554,7 +763,7 @@
       "name_en": "Cars",
       "localization_key": "cn_cars",
       "package": "def",
-      "mass_definition_kg": 104.0,
+      "mass_definition_kg": 104,
       "catalog_names": [
         "Cars",
         "Cars"
@@ -585,7 +794,7 @@
       "name_en": "Cars",
       "localization_key": "cn_cars",
       "package": "def",
-      "mass_definition_kg": 84.0,
+      "mass_definition_kg": 84,
       "catalog_names": [
         "Cars",
         "Cars"
@@ -617,13 +826,14 @@
       "name_en": "Campervans",
       "localization_key": "cn_caravans",
       "package": "def",
-      "mass_definition_kg": 63.0,
+      "mass_definition_kg": 63,
       "catalog_names": [
         "Campervans"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Motorhomes"
+        "Motorhomes",
+        "Autocaravanas"
       ]
     },
     {
@@ -638,7 +848,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Água gaseificada"
+        "Água gaseificada",
+        "Água com gás"
       ]
     },
     {
@@ -653,7 +864,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Pó de negro de fumo"
+        "Pó de negro de fumo",
+        "Carvão em pó"
       ]
     },
     {
@@ -738,7 +950,7 @@
       "name_en": "Cement",
       "localization_key": "cn_cement",
       "package": "def",
-      "mass_definition_kg": 1442.0,
+      "mass_definition_kg": 1442,
       "catalog_names": [
         "Cement"
       ],
@@ -768,13 +980,14 @@
       "name_en": "Chemical Granules",
       "localization_key": "cn_chemical_granules",
       "package": "def",
-      "mass_definition_kg": 520.0,
+      "mass_definition_kg": 520,
       "catalog_names": [
         "Chemical Granules"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Grânulos químicos"
+        "Grânulos químicos",
+        "Químico granulado"
       ]
     },
     {
@@ -815,13 +1028,14 @@
       "name_en": "Chemicals",
       "localization_key": "cn_chemicals",
       "package": "def",
-      "mass_definition_kg": 190.0,
+      "mass_definition_kg": 190,
       "catalog_names": [
         "Chemicals"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Produtos químicos"
+        "Produtos químicos",
+        "Químicos"
       ]
     },
     {
@@ -845,7 +1059,7 @@
       "name_en": "Chicken Meat",
       "localization_key": "cn_chicken_meat",
       "package": "def",
-      "mass_definition_kg": 518.0,
+      "mass_definition_kg": 518,
       "catalog_names": [
         "Chicken Meat"
       ],
@@ -866,7 +1080,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Sistemas de chaminé"
+        "Sistemas de chaminé",
+        "Sistemas de chaminés"
       ]
     },
     {
@@ -875,7 +1090,7 @@
       "name_en": "Chlorine",
       "localization_key": "cn_chlorine",
       "package": "def",
-      "mass_definition_kg": 210.0,
+      "mass_definition_kg": 210,
       "catalog_names": [
         "Chlorine"
       ],
@@ -890,7 +1105,7 @@
       "name_en": "Chlorine",
       "localization_key": "cn_chlorine",
       "package": "def",
-      "mass_definition_kg": 1562.0,
+      "mass_definition_kg": 1562,
       "catalog_names": [
         "Chlorine"
       ],
@@ -935,7 +1150,7 @@
       "name_en": "Clothes",
       "localization_key": "cn_clothes",
       "package": "def",
-      "mass_definition_kg": 624.0,
+      "mass_definition_kg": 624,
       "catalog_names": [
         "Clothes"
       ],
@@ -950,7 +1165,7 @@
       "name_en": "Coal",
       "localization_key": "cn_coal",
       "package": "def",
-      "mass_definition_kg": 1460.0,
+      "mass_definition_kg": 1460,
       "catalog_names": [
         "Coal"
       ],
@@ -1016,7 +1231,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Concentrado de suco"
+        "Concentrado de suco",
+        "Suco concentrado"
       ]
     },
     {
@@ -1031,7 +1247,24 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Concentrado de suco"
+        "Concentrado de suco",
+        "Suco concentrado"
+      ]
+    },
+    {
+      "id": "concr_beams",
+      "name_pt": "Vigas de concreto",
+      "name_en": "Concrete Beams",
+      "localization_key": "cn_concr_beams",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 51030,
+      "catalog_names": [
+        "Concrete Beams",
+        "Concrete Beams"
+      ],
+      "catalog_dlc": "Heavy Cargo Pack",
+      "aliases": [
+        "Vigas de concreto"
       ]
     },
     {
@@ -1040,7 +1273,7 @@
       "name_en": "Concrete Beams",
       "localization_key": "cn_concr_beams",
       "package": "def",
-      "mass_definition_kg": 7450.0,
+      "mass_definition_kg": 7450,
       "catalog_names": [
         "Concrete Beams",
         "Concrete Beams"
@@ -1056,13 +1289,14 @@
       "name_en": "Concrete Centring",
       "localization_key": "cn_concr_centering",
       "package": "def",
-      "mass_definition_kg": 2800.0,
+      "mass_definition_kg": 2800,
       "catalog_names": [
         "Concrete Centring"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Escoramento de concreto"
+        "Escoramento de concreto",
+        "Centração de concreto"
       ]
     },
     {
@@ -1071,7 +1305,7 @@
       "name_en": "Concrete Stairs",
       "localization_key": "cn_concr_stair",
       "package": "def",
-      "mass_definition_kg": 6000.0,
+      "mass_definition_kg": 6000,
       "catalog_names": [
         "Concrete Stairs"
       ],
@@ -1081,18 +1315,34 @@
       ]
     },
     {
+      "id": "condensator",
+      "name_pt": "Condensador industrial",
+      "name_en": "Industrial Condenser",
+      "localization_key": "cn_condensator",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 60000,
+      "catalog_names": [
+        "Industrial Condenser"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Condensador industrial"
+      ]
+    },
+    {
       "id": "cont_trees",
       "name_pt": "Árvores contentorizadas",
       "name_en": "Containerized Trees",
       "localization_key": "cn_containerized_trees",
       "package": "def",
-      "mass_definition_kg": 140.0,
+      "mass_definition_kg": 140,
       "catalog_names": [
         "Containerized Trees"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Árvores em contêineres"
+        "Árvores em contêineres",
+        "Árvores contentorizadas"
       ]
     },
     {
@@ -1101,7 +1351,7 @@
       "name_en": "Contaminated Material",
       "localization_key": "cn_contamin",
       "package": "def",
-      "mass_definition_kg": 260.0,
+      "mass_definition_kg": 260,
       "catalog_names": [
         "Contaminated Material"
       ],
@@ -1116,13 +1366,14 @@
       "name_en": "Copper Roof Gutters",
       "localization_key": "cn_copper_roof_gutters",
       "package": "def",
-      "mass_definition_kg": 250.0,
+      "mass_definition_kg": 250,
       "catalog_names": [
         "Copper Roof Gutters"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Calhas de cobre"
+        "Calhas de cobre",
+        "Calhas de cobre para telhado"
       ]
     },
     {
@@ -1152,7 +1403,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Queijo cottage"
+        "Queijo cottage",
+        "Queijo tipo Cottage"
       ]
     },
     {
@@ -1161,7 +1413,7 @@
       "name_en": "Cotton Harvester",
       "localization_key": "cn_cotton_harvester",
       "package": "def",
-      "mass_definition_kg": 30500.0,
+      "mass_definition_kg": 30500,
       "catalog_names": [
         "Cotton Harvester"
       ],
@@ -1176,13 +1428,14 @@
       "name_en": "Crawler Carrier",
       "localization_key": "cn_crawler_carrier",
       "package": "def",
-      "mass_definition_kg": 10800.0,
+      "mass_definition_kg": 10800,
       "catalog_names": [
         "Crawler Carrier"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Transportador de esteiras"
+        "Transportador de esteiras",
+        "Caminhão sobre esteiras"
       ]
     },
     {
@@ -1197,7 +1450,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Flores cortadas"
+        "Flores cortadas",
+        "Flores podadas"
       ]
     },
     {
@@ -1206,7 +1460,7 @@
       "name_en": "Cyanide",
       "localization_key": "cn_cyanide",
       "package": "def",
-      "mass_definition_kg": 280.0,
+      "mass_definition_kg": 280,
       "catalog_names": [
         "Cyanide"
       ],
@@ -1216,12 +1470,27 @@
       ]
     },
     {
+      "id": "czl_es1000",
+      "name_pt": "Locomotiva CZ LOKO EffiShunter 1000",
+      "name_en": "Locomotive CZ LOKO EffiShunter 1000",
+      "localization_key": "cn_locomotive_czloko_es1000",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 80000,
+      "catalog_names": [
+        "Locomotive CZ LOKO EffiShunter 1000"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Locomotiva CZ LOKO EffiShunter 1000"
+      ]
+    },
+    {
       "id": "czl_es300",
       "name_pt": "Locomotiva CZ LOKO EffiShunter 300",
       "name_en": "Locomotive CZ LOKO EffiShunter 300",
       "localization_key": "cn_locomotive_czloko_es300",
       "package": "def",
-      "mass_definition_kg": 36000.0,
+      "mass_definition_kg": 36000,
       "catalog_names": [
         "Locomotive CZ LOKO EffiShunter 300"
       ],
@@ -1236,7 +1505,7 @@
       "name_en": "Locomotive CZ LOKO MUV 75",
       "localization_key": "cn_locomotive_czloko_muv75",
       "package": "def",
-      "mass_definition_kg": 14700.0,
+      "mass_definition_kg": 14700,
       "catalog_names": [
         "Locomotive CZ LOKO MUV 75"
       ],
@@ -1281,7 +1550,7 @@
       "name_en": "Diesel",
       "localization_key": "cn_diesel",
       "package": "def",
-      "mass_definition_kg": 850.0,
+      "mass_definition_kg": 850,
       "catalog_names": [
         "Diesel"
       ],
@@ -1296,13 +1565,14 @@
       "name_en": "Diesel Generators",
       "localization_key": "cn_diesel_generators",
       "package": "def",
-      "mass_definition_kg": 652.0,
+      "mass_definition_kg": 652,
       "catalog_names": [
         "Diesel Generators"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Geradores a diesel"
+        "Geradores a diesel",
+        "Geradores à Diesel"
       ]
     },
     {
@@ -1311,13 +1581,14 @@
       "name_en": "Wheel Loader",
       "localization_key": "cn_wheel_loader",
       "package": "def",
-      "mass_definition_kg": 15400.0,
+      "mass_definition_kg": 15400,
       "catalog_names": [
         "Wheel Loader"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Pá carregadeira"
+        "Pá carregadeira",
+        "Pá-carregadeira"
       ]
     },
     {
@@ -1326,13 +1597,61 @@
       "name_en": "Backhoe Loader",
       "localization_key": "cn_backhoe_loader",
       "package": "def",
-      "mass_definition_kg": 8380.0,
+      "mass_definition_kg": 8380,
       "catalog_names": [
         "Backhoe Loader"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Retroescavadeira"
+      ]
+    },
+    {
+      "id": "disc_harrows",
+      "name_pt": "Arados de discos",
+      "name_en": "Disc Harrows",
+      "localization_key": "cn_disc_harrows",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 6000,
+      "catalog_names": [
+        "Disc Harrows"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Grades de discos",
+        "Arados de discos"
+      ]
+    },
+    {
+      "id": "dozer",
+      "name_pt": "Esteira de trator",
+      "name_en": "Dozer Crawl",
+      "localization_key": "cn_dozer",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 39010,
+      "catalog_names": [
+        "Dozer Crawl - Z35K"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Esteira de trator",
+        "Trator de esteiras"
+      ]
+    },
+    {
+      "id": "driller",
+      "name_pt": "Perfuratriz D-50",
+      "name_en": "Driller D-50",
+      "localization_key": "cn_driller",
+      "package": "dlc_trailers",
+      "mass_definition_kg": 8500,
+      "catalog_names": [
+        "Driller - D-50"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Perfuratriz - D-50",
+        "Perfuratriz D-50"
       ]
     },
     {
@@ -1347,7 +1666,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Secadores"
+        "Secadores",
+        "Secadoras"
       ]
     },
     {
@@ -1366,12 +1686,43 @@
       ]
     },
     {
+      "id": "dumper",
+      "name_pt": "Chassis de Caminhão de Mineração",
+      "name_en": "Haul Truck Chassis",
+      "localization_key": "cn_haul_truck",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 55000,
+      "catalog_names": [
+        "Haul Truck Chassis"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Chassi de caminhão fora de estrada",
+        "Chassis de Caminhão de Mineração"
+      ]
+    },
+    {
+      "id": "dumper_tire",
+      "name_pt": "Pneus gigantes",
+      "name_en": "Huge Tyres",
+      "localization_key": "cn_huge_tire",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 20000,
+      "catalog_names": [
+        "Huge Tyres"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Pneus gigantes"
+      ]
+    },
+    {
       "id": "dynamite",
       "name_pt": "Dinamite",
       "name_en": "Dynamite",
       "localization_key": "cn_dynamite",
       "package": "def",
-      "mass_definition_kg": 520.0,
+      "mass_definition_kg": 520,
       "catalog_names": [
         "Dynamite"
       ],
@@ -1407,7 +1758,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Eletrônicos"
+        "Eletrônicos",
+        "Produtos eletrônicos"
       ]
     },
     {
@@ -1457,7 +1809,7 @@
     },
     {
       "id": "empty_palet",
-      "name_pt": "Paletes vazios\\n",
+      "name_pt": "Paletes vazios",
       "name_en": "Empty Pallets",
       "localization_key": "cn_empty_palettes",
       "package": "def",
@@ -1476,13 +1828,14 @@
       "name_en": "Empty Spool",
       "localization_key": "cn_empty_spool",
       "package": "def",
-      "mass_definition_kg": 260.0,
+      "mass_definition_kg": 260,
       "catalog_names": [
         "Empty Spool"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Carretel vazio"
+        "Carretel vazio",
+        "Bobina vazia"
       ]
     },
     {
@@ -1491,7 +1844,7 @@
       "name_en": "Reservoir Tank",
       "localization_key": "cn_tank",
       "package": "def",
-      "mass_definition_kg": 6700.0,
+      "mass_definition_kg": 6700,
       "catalog_names": [
         "Reservoir Tank"
       ],
@@ -1506,7 +1859,7 @@
       "name_en": "Ethane",
       "localization_key": "cn_ethane",
       "package": "def",
-      "mass_definition_kg": 544.0,
+      "mass_definition_kg": 544,
       "catalog_names": [
         "Ethane"
       ],
@@ -1516,12 +1869,44 @@
       ]
     },
     {
+      "id": "ex_bucket",
+      "name_pt": "Balde para Escavadeira",
+      "name_en": "Excavator Bucket",
+      "localization_key": "cn_excavator_bucket",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 25000,
+      "catalog_names": [
+        "Excavator Bucket"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Caçamba de escavadeira",
+        "Balde para Escavadeira"
+      ]
+    },
+    {
+      "id": "exc_craw",
+      "name_pt": "Escavadeira florestal sobre esteiras",
+      "name_en": "Forestry Crawler Excavator",
+      "localization_key": "cn_forestry_crawler_excavator",
+      "package": "dlc_forest_harvesting",
+      "mass_definition_kg": 17200,
+      "catalog_names": [
+        "Forestry Crawler Excavator"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Escavadeira florestal de esteiras",
+        "Escavadeira florestal sobre esteiras"
+      ]
+    },
+    {
       "id": "excav_soil",
       "name_pt": "Solo escavado",
       "name_en": "Excavated Soil",
       "localization_key": "cn_excavated_soil",
       "package": "def",
-      "mass_definition_kg": 1300.0,
+      "mass_definition_kg": 1300,
       "catalog_names": [
         "Excavated Soil"
       ],
@@ -1536,7 +1921,7 @@
       "name_en": "Excavator",
       "localization_key": "cn_excavator",
       "package": "def",
-      "mass_definition_kg": 21720.0,
+      "mass_definition_kg": 21720,
       "catalog_names": [
         "Excavator"
       ],
@@ -1566,13 +1951,29 @@
       "name_en": "Explosives",
       "localization_key": "cn_explosives",
       "package": "def",
-      "mass_definition_kg": 365.0,
+      "mass_definition_kg": 365,
       "catalog_names": [
         "Explosives"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Explosivos"
+      ]
+    },
+    {
+      "id": "fert_spread",
+      "name_pt": "Adubadora",
+      "name_en": "Fertilizer Spreader",
+      "localization_key": "cn_fertilizer_spreader",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 14500,
+      "catalog_names": [
+        "Fertilizer Spreader"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Adubadora",
+        "Distribuidor de fertilizante"
       ]
     },
     {
@@ -1592,12 +1993,72 @@
       ]
     },
     {
+      "id": "ffb_eut35",
+      "name_pt": "Feldbinder EUT",
+      "name_en": "Feldbinder EUT",
+      "localization_key": null,
+      "package": "dlc_feldbinder",
+      "mass_definition_kg": 0.0001,
+      "catalog_names": [
+        "Feldbinder EUT"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Feldbinder EUT"
+      ]
+    },
+    {
+      "id": "ffb_kip60",
+      "name_pt": "Feldbinder KIP",
+      "name_en": "Feldbinder KIP",
+      "localization_key": null,
+      "package": "dlc_feldbinder",
+      "mass_definition_kg": 0.0001,
+      "catalog_names": [
+        "Feldbinder KIP"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Feldbinder KIP"
+      ]
+    },
+    {
+      "id": "ffb_tsaadr22",
+      "name_pt": "Feldbinder TSA ADR",
+      "name_en": "Feldbinder TSA ADR",
+      "localization_key": null,
+      "package": "dlc_feldbinder",
+      "mass_definition_kg": 0.0001,
+      "catalog_names": [
+        "Feldbinder TSA ADR"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Feldbinder TSA ADR"
+      ]
+    },
+    {
+      "id": "ffb_tsalm32",
+      "name_pt": "Feldbinder TSA LM",
+      "name_en": "Feldbinder TSA LM",
+      "localization_key": null,
+      "package": "dlc_feldbinder",
+      "mass_definition_kg": 0.0001,
+      "catalog_names": [
+        "Feldbinder TSA LM"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Feldbinder TSA LM"
+      ]
+    },
+    {
       "id": "fireworks",
       "name_pt": "Fogos de artifício",
       "name_en": "Fireworks",
       "localization_key": "cn_fireworks",
       "package": "def",
-      "mass_definition_kg": 300.0,
+      "mass_definition_kg": 300,
       "catalog_names": [
         "Fireworks"
       ],
@@ -1612,13 +2073,14 @@
       "name_en": "Fish Fingers",
       "localization_key": "cn_fish_chips",
       "package": "def",
-      "mass_definition_kg": 520.0,
+      "mass_definition_kg": 520,
       "catalog_names": [
         "Fish Fingers"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Palitos de peixe"
+        "Palitos de peixe",
+        "Peixe empanado"
       ]
     },
     {
@@ -1627,13 +2089,14 @@
       "name_en": "Floor Panels",
       "localization_key": "cn_floorpanels",
       "package": "def",
-      "mass_definition_kg": 234.0,
+      "mass_definition_kg": 234,
       "catalog_names": [
         "Floor Panels"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Painéis de piso"
+        "Painéis de piso",
+        "Placas de piso"
       ]
     },
     {
@@ -1657,7 +2120,7 @@
       "name_en": "Fluorine",
       "localization_key": "cn_fluorine",
       "package": "def",
-      "mass_definition_kg": 170.0,
+      "mass_definition_kg": 170,
       "catalog_names": [
         "Fluorine"
       ],
@@ -1672,7 +2135,7 @@
       "name_en": "Food Oil",
       "localization_key": "cn_food_oil",
       "package": "def",
-      "mass_definition_kg": 920.0,
+      "mass_definition_kg": 920,
       "catalog_names": [
         "Food Oil"
       ],
@@ -1682,18 +2145,49 @@
       ]
     },
     {
+      "id": "forage_harv",
+      "name_pt": "Colheitadeira de forragem",
+      "name_en": "Forage Harvester",
+      "localization_key": "cn_forage_harvester",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 13500,
+      "catalog_names": [
+        "Forage Harvester"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Colheitadeira de forragem"
+      ]
+    },
+    {
       "id": "forklifts",
       "name_pt": "Empilhadeiras",
       "name_en": "Forklifts",
       "localization_key": "cn_forklifts",
       "package": "def",
-      "mass_definition_kg": 4230.0,
+      "mass_definition_kg": 4230,
       "catalog_names": [
         "Forklifts"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Empilhadeiras"
+      ]
+    },
+    {
+      "id": "forwarder",
+      "name_pt": "Trator florestal autocarregável",
+      "name_en": "Forwarder",
+      "localization_key": "cn_forwarder",
+      "package": "dlc_forest_harvesting",
+      "mass_definition_kg": 20100,
+      "catalog_names": [
+        "Forwarder"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Trator florestal transportador",
+        "Trator florestal autocarregável"
       ]
     },
     {
@@ -1723,7 +2217,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Polvos congelados"
+        "Polvos congelados",
+        "Polvo congelado"
       ]
     },
     {
@@ -1738,7 +2233,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Pescada congelada"
+        "Pescada congelada",
+        "Merluza congelada"
       ]
     },
     {
@@ -1762,7 +2258,7 @@
       "name_en": "Fuel Oil",
       "localization_key": "cn_fuel_oil",
       "package": "def",
-      "mass_definition_kg": 857.0,
+      "mass_definition_kg": 857,
       "catalog_names": [
         "Fuel Oil"
       ],
@@ -1792,13 +2288,14 @@
       "name_en": "Fuel Tanker",
       "localization_key": "cn_tanker",
       "package": "def",
-      "mass_definition_kg": 240.0,
+      "mass_definition_kg": 240,
       "catalog_names": [
         "Fuel Tanker"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Caminhão-tanque de combustível"
+        "Caminhão-tanque de combustível",
+        "Caminhão-tanque"
       ]
     },
     {
@@ -1813,7 +2310,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Móveis"
+        "Móveis",
+        "Mobília"
       ]
     },
     {
@@ -1852,7 +2350,7 @@
       "name_en": "Packed Glass",
       "localization_key": "cn_pck_glass",
       "package": "def",
-      "mass_definition_kg": 223.0,
+      "mass_definition_kg": 223,
       "catalog_names": [
         "Packed Glass"
       ],
@@ -1897,13 +2395,14 @@
       "name_en": "Granite Cubes",
       "localization_key": "cn_granite_cubes",
       "package": "def",
-      "mass_definition_kg": 2300.0,
+      "mass_definition_kg": 2300,
       "catalog_names": [
         "Granite Cubes"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Blocos de granito"
+        "Blocos de granito",
+        "Cubos de granito"
       ]
     },
     {
@@ -1912,7 +2411,7 @@
       "name_en": "Grapes",
       "localization_key": "cn_grapes",
       "package": "def",
-      "mass_definition_kg": 443.0,
+      "mass_definition_kg": 443,
       "catalog_names": [
         "Grapes"
       ],
@@ -1933,7 +2432,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Graxa de grafite"
+        "Graxa de grafite",
+        "Graxa grafite"
       ]
     },
     {
@@ -1957,7 +2457,7 @@
       "name_en": "Gravel",
       "localization_key": "cn_gravel",
       "package": "def",
-      "mass_definition_kg": 1690.0,
+      "mass_definition_kg": 1690,
       "catalog_names": [
         "Gravel"
       ],
@@ -1978,7 +2478,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Defensas metálicas"
+        "Defensas metálicas",
+        "Muretas"
       ]
     },
     {
@@ -1993,7 +2494,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Balas de goma"
+        "Balas de goma",
+        "Ursinhos de goma"
       ]
     },
     {
@@ -2008,7 +2510,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Caixas de colheita"
+        "Caixas de colheita",
+        "Cestos para colheita"
       ]
     },
     {
@@ -2017,13 +2520,46 @@
       "name_en": "Hot Chemicals",
       "localization_key": "cn_hot_chem",
       "package": "def",
-      "mass_definition_kg": 200.0,
+      "mass_definition_kg": 200,
       "catalog_names": [
         "Hot Chemicals"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Produtos químicos aquecidos"
+        "Produtos químicos aquecidos",
+        "Produtos químicos quentes"
+      ]
+    },
+    {
+      "id": "heat_exch",
+      "name_pt": "Trocador de Calor",
+      "name_en": "Heat Exchanger",
+      "localization_key": "cn_heat_exchanger",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 70000,
+      "catalog_names": [
+        "Heat Exchanger"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Trocador de calor",
+        "Trocador de Calor"
+      ]
+    },
+    {
+      "id": "helicopter",
+      "name_pt": "Helicóptero",
+      "name_en": "Helicopter",
+      "localization_key": "cn_helicopter",
+      "package": "dlc_trailers",
+      "mass_definition_kg": 3500,
+      "catalog_names": [
+        "Helicopter - 1808TX"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Helicóptero - 1808TX",
+        "Helicóptero"
       ]
     },
     {
@@ -2047,13 +2583,14 @@
       "name_en": "Pressure Tank",
       "localization_key": "cn_presstank",
       "package": "def",
-      "mass_definition_kg": 900.0,
+      "mass_definition_kg": 900,
       "catalog_names": [
         "Pressure Tank"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Tanque de pressão"
+        "Tanque de pressão",
+        "Tanque pressurizado"
       ]
     },
     {
@@ -2062,7 +2599,7 @@
       "name_en": "Heavy Metals",
       "localization_key": "cn_hmetal",
       "package": "def",
-      "mass_definition_kg": 250.0,
+      "mass_definition_kg": 250,
       "catalog_names": [
         "Heavy Metals"
       ],
@@ -2092,7 +2629,7 @@
       "name_en": "Horse Trailer",
       "localization_key": "cn_horse_trailer",
       "package": "def",
-      "mass_definition_kg": 72.0,
+      "mass_definition_kg": 72,
       "catalog_names": [
         "Horse Trailer"
       ],
@@ -2107,14 +2644,15 @@
       "name_en": "Air Conditioners",
       "localization_key": "cn_aircond",
       "package": "def",
-      "mass_definition_kg": 3640.0,
+      "mass_definition_kg": 3640,
       "catalog_names": [
         "Air Conditioners",
         "Air Conditioners"
       ],
       "catalog_dlc": "Greece",
       "aliases": [
-        "Ar-condicionados"
+        "Ar-condicionados",
+        "Condicionadores de ar"
       ]
     },
     {
@@ -2123,7 +2661,7 @@
       "name_en": "Hospital Waste",
       "localization_key": "cn_hwaste",
       "package": "def",
-      "mass_definition_kg": 290.0,
+      "mass_definition_kg": 290,
       "catalog_names": [
         "Hospital Waste"
       ],
@@ -2138,7 +2676,7 @@
       "name_en": "Hydrochloric Acid",
       "localization_key": "cn_hydrochlor",
       "package": "def",
-      "mass_definition_kg": 220.0,
+      "mass_definition_kg": 220,
       "catalog_names": [
         "Hydrochloric Acid"
       ],
@@ -2153,7 +2691,7 @@
       "name_en": "Hydrogen",
       "localization_key": "cn_hydrogen",
       "package": "def",
-      "mass_definition_kg": 71.0,
+      "mass_definition_kg": 71,
       "catalog_names": [
         "Hydrogen"
       ],
@@ -2189,7 +2727,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Sorvete"
+        "Sorvete",
+        "Sorvetes"
       ]
     },
     {
@@ -2213,14 +2752,170 @@
       "name_en": "Iron Pipes",
       "localization_key": "cn_pipes",
       "package": "def",
-      "mass_definition_kg": 720.0,
+      "mass_definition_kg": 720,
       "catalog_names": [
         "Iron Pipes (large)"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Tubos de ferro (grandes)",
-        "Tubos de ferro (pequenos)"
+        "Tubos de ferro (pequenos)",
+        "Tubos de ferro"
+      ]
+    },
+    {
+      "id": "jcb_bhl4cx",
+      "name_pt": "Retroescavadeira JCB 4CX",
+      "name_en": "Backhoe Loader JCB 4CX",
+      "localization_key": "cn_backhoe_loader_jcb_4cx",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 8380,
+      "catalog_names": [
+        "Backhoe Loader JCB 4CX"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Retroescavadeira JCB 4CX"
+      ]
+    },
+    {
+      "id": "jcb_dmp6t2",
+      "name_pt": "Basculante de obra JCB 6T-2",
+      "name_en": "Site Dumper JCB 6T-2",
+      "localization_key": "cn_site_dumper_jcb_6t2",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 5000,
+      "catalog_names": [
+        "Site Dumper JCB 6T-2"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Dumper de obra JCB 6T-2",
+        "Basculante de obra JCB 6T-2"
+      ]
+    },
+    {
+      "id": "jcb_dmphtd5e",
+      "name_pt": "Caçamba elétrica JCB HTD-5E",
+      "name_en": "Electric Dumpster JCB HTD-5E",
+      "localization_key": "cn_dumpster_jcb_htd5e",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 500,
+      "catalog_names": [
+        "Electric Dumpster JCB HTD-5E"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Dumper elétrico JCB HTD-5E",
+        "Caçamba elétrica JCB HTD-5E"
+      ]
+    },
+    {
+      "id": "jcb_exc245xr",
+      "name_pt": "Escavadeira JCB 245XR",
+      "name_en": "Excavator JCB 245XR",
+      "localization_key": "cn_excavator_jcb_245xr",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 28000,
+      "catalog_names": [
+        "Excavator JCB 245XR"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Escavadeira JCB 245XR"
+      ]
+    },
+    {
+      "id": "jcb_ft4220",
+      "name_pt": "Trator JCB Fastrac 4220",
+      "name_en": "Tractor JCB Fastrac 4220",
+      "localization_key": "cn_tractor_jcb_fastrac_4220",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 9240,
+      "catalog_names": [
+        "Tractor JCB Fastrac 4220"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Trator JCB Fastrac 4220"
+      ]
+    },
+    {
+      "id": "jcb_g100rs",
+      "name_pt": "Geradores compactos JCB G100RS",
+      "name_en": "Compact Generators JCB G100RS",
+      "localization_key": "cn_compact_generators_jcb_g100rs",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 2800,
+      "catalog_names": [
+        "Compact Generators JCB G100RS"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Geradores compactos JCB G100RS"
+      ]
+    },
+    {
+      "id": "jcb_mexc19ce",
+      "name_pt": "Miniescavadeira Elétrica JCB 19C-E",
+      "name_en": "Electric Mini Excavator JCB 19C-E",
+      "localization_key": "cn_excavator_jcb_19ce",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 1900,
+      "catalog_names": [
+        "Electric Mini Excavator JCB 19C-E"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Mini escavadeira elétrica JCB 19C-E",
+        "Miniescavadeira Elétrica JCB 19C-E"
+      ]
+    },
+    {
+      "id": "jcb_pw125qe",
+      "name_pt": "Gerador JCB 1.25QE",
+      "name_en": "Powerpack JCB 1.25QE",
+      "localization_key": "cn_powerpack_jcb_125qe",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 530,
+      "catalog_names": [
+        "Powerpack JCB 1.25QE"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Powerpack JCB 1.25QE",
+        "Gerador JCB 1.25QE"
+      ]
+    },
+    {
+      "id": "jcb_th540180",
+      "name_pt": "Manipulador telescópico JCB 540-180",
+      "name_en": "Telescopic Handler JCB 540-180",
+      "localization_key": "cn_telescopic_handler_jcb_540_180",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 11380,
+      "catalog_names": [
+        "Telescopic Handler JCB 540-180"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Manipulador telescópico JCB 540-180"
+      ]
+    },
+    {
+      "id": "jcb_wload457",
+      "name_pt": "Pá-carregadeira JCB 457",
+      "name_en": "Wheel Loader JCB 457",
+      "localization_key": "cn_wheel_loader_jcb_457",
+      "package": "dlc_jcb",
+      "mass_definition_kg": 20500,
+      "catalog_names": [
+        "Wheel Loader JCB 457"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Pá carregadeira JCB 457",
+        "Pá-carregadeira JCB 457"
       ]
     },
     {
@@ -2229,7 +2924,7 @@
       "name_en": "Kerosene",
       "localization_key": "cn_kerosene",
       "package": "def",
-      "mass_definition_kg": 786.0,
+      "mass_definition_kg": 786,
       "catalog_names": [
         "Kerosene"
       ],
@@ -2254,6 +2949,177 @@
       ]
     },
     {
+      "id": "kr_bigm450",
+      "name_pt": "Segadora condicionadora Krone BiG M 450",
+      "name_en": "Mower Conditioner Krone BiG M 450",
+      "localization_key": "cn_mower_conditioner_krone_bigm450",
+      "package": "dlc_krone_agriculture",
+      "mass_definition_kg": 15500,
+      "catalog_names": [
+        "Mower Conditioner Krone BiG M 45",
+        "Mower Conditioner Krone BiG M 450"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Segadora condicionadora Krone BiG M 450"
+      ]
+    },
+    {
+      "id": "kr_bigp1290",
+      "name_pt": "Enfardadeira quadradas Krone BiG Pack 1290 HDC VC",
+      "name_en": "Square Baler Krone BiG Pack 1290 HDP VC",
+      "localization_key": "cn_square_baler_krone_bigp1290",
+      "package": "dlc_krone_agriculture",
+      "mass_definition_kg": 10200,
+      "catalog_names": [
+        "Square Baler Krone BiG Pack 1290 HDP VC"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Enfardadeira de fardos quadrados Krone BiG Pack 1290 HDP VC",
+        "Enfardadeira quadradas Krone BiG Pack 1290 HDC VC"
+      ]
+    },
+    {
+      "id": "kr_bigx1180",
+      "name_pt": "Colheitadeira de forragem Krone BiG X 1180",
+      "name_en": "Forage Harvester Krone BiG X 1180",
+      "localization_key": "cn_forage_harvester_krone_bigx1180",
+      "package": "dlc_krone_agriculture",
+      "mass_definition_kg": 17100,
+      "catalog_names": [
+        "Forage Harvester Krone BiG X 1180"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Colheitadeira de forragem Krone BiG X 1180"
+      ]
+    },
+    {
+      "id": "kr_ecb880cv",
+      "name_pt": "Cortadores de grama Krone EasyCut B 880 CV",
+      "name_en": "Disk Mower Krone EasyCut B 880 CV",
+      "localization_key": "cn_disk_mower_krone_ecb880cv",
+      "package": "dlc_krone_agriculture",
+      "mass_definition_kg": 2950,
+      "catalog_names": [
+        "Disk Mower Krone EasyCut B 880 CV"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Segadeira de discos Krone EasyCut B 880 CV",
+        "Cortadores de grama Krone EasyCut B 880 CV"
+      ]
+    },
+    {
+      "id": "kr_gx520",
+      "name_pt": "Vagão Krone GX 520",
+      "name_en": "Wagon Krone GX 520",
+      "localization_key": "cn_wagon_krone_gx520",
+      "package": "dlc_krone_agriculture",
+      "mass_definition_kg": 10100,
+      "catalog_names": [
+        "Wagon Krone GX 520"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Vagão Krone GX 520",
+        "Wagon Krone GX 520"
+      ]
+    },
+    {
+      "id": "kr_stc1370",
+      "name_pt": "Ancinhos rotativos Krone Swadro TC 1370",
+      "name_en": "Rotary Rakes Krone Swadro TC 1370",
+      "localization_key": "cn_rotary_rakes_krone_stc1370",
+      "package": "dlc_krone_agriculture",
+      "mass_definition_kg": 4850,
+      "catalog_names": [
+        "Rotary Rakes Krone Swadro TC 1370"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Enleiradores rotativos Krone Swadro TC 1370",
+        "Ancinhos rotativos Krone Swadro TC 1370"
+      ]
+    },
+    {
+      "id": "kr_vpv190xc",
+      "name_pt": "Enfardadeira redonda Krone VariPack V 190 XC",
+      "name_en": "Round Baler Krone VariPack V 190 XC",
+      "localization_key": "cn_round_baler_krone_vpv190xc",
+      "package": "dlc_krone_agriculture",
+      "mass_definition_kg": 4100,
+      "catalog_names": [
+        "Round Baler Krone VariPack V 190 XC"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Enfardadeira de fardos redondos Krone VariPack V 190 XC",
+        "Enfardadeira redonda Krone VariPack V 190 XC"
+      ]
+    },
+    {
+      "id": "krone_box",
+      "name_pt": "Krone Box Liner",
+      "name_en": "Krone Box Liner",
+      "localization_key": "tn_krone_boxliner",
+      "package": "dlc_krone",
+      "mass_definition_kg": 108.8,
+      "catalog_names": [
+        "Krone Box Liner"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Krone Box Liner"
+      ]
+    },
+    {
+      "id": "krone_cool",
+      "name_pt": "Krone Cool Liner",
+      "name_en": "Krone Cool Liner",
+      "localization_key": "tn_krone_coolliner",
+      "package": "dlc_krone",
+      "mass_definition_kg": 0.0001,
+      "catalog_names": [
+        "Krone Cool Liner"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Krone Cool Liner"
+      ]
+    },
+    {
+      "id": "krone_profi",
+      "name_pt": "Krone Profi Liner",
+      "name_en": "Krone Profi Liner",
+      "localization_key": "tn_krone_profiliner",
+      "package": "dlc_krone",
+      "mass_definition_kg": 0.0001,
+      "catalog_names": [
+        "Krone Profi Liner"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Krone Profi Liner"
+      ]
+    },
+    {
+      "id": "krone_profib",
+      "name_pt": "Krone Profi Liner Building",
+      "name_en": "Krone Profi Liner Building",
+      "localization_key": "tn_krone_profiliner_bm",
+      "package": "dlc_krone",
+      "mass_definition_kg": 0.0001,
+      "catalog_names": [
+        "Krone Profi Liner Building"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Krone Profi Liner Building"
+      ]
+    },
+    {
       "id": "lamb_stom",
       "name_pt": "Estômagos de ovelha",
       "name_en": "Lamb Stomachs",
@@ -2265,7 +3131,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Estômagos de cordeiro"
+        "Estômagos de cordeiro",
+        "Estômagos de ovelha"
       ]
     },
     {
@@ -2280,7 +3147,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Contêineres grandes"
+        "Contêineres grandes",
+        "Contêiner grande"
       ]
     },
     {
@@ -2289,13 +3157,29 @@
       "name_en": "Large Tubes",
       "localization_key": "cn_largetubes",
       "package": "def",
-      "mass_definition_kg": 3600.0,
+      "mass_definition_kg": 3600,
       "catalog_names": [
         "Large Tubes"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Tubos grandes"
+      ]
+    },
+    {
+      "id": "lattice",
+      "name_pt": "Escadaria para Construção",
+      "name_en": "Construction Staircase",
+      "localization_key": "cn_construction_staircase",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 50000,
+      "catalog_names": [
+        "Construction Staircase"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Escadaria de construção",
+        "Escadaria para Construção"
       ]
     },
     {
@@ -2319,7 +3203,7 @@
       "name_en": "Lead",
       "localization_key": "cn_lead",
       "package": "def",
-      "mass_definition_kg": 230.0,
+      "mass_definition_kg": 230,
       "catalog_names": [
         "Lead"
       ],
@@ -2349,13 +3233,14 @@
       "name_en": "Live Cattle",
       "localization_key": "cn_live_cattle",
       "package": "def",
-      "mass_definition_kg": 550.0,
+      "mass_definition_kg": 550,
       "catalog_names": [
         "Live Cattle"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Gado vivo"
+        "Gado vivo",
+        "Gado bovino vivo"
       ]
     },
     {
@@ -2364,13 +3249,29 @@
       "name_en": "Live Pigs",
       "localization_key": "cn_live_pigs",
       "package": "def",
-      "mass_definition_kg": 200.0,
+      "mass_definition_kg": 200,
       "catalog_names": [
         "Live Pigs"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Porcos vivos"
+        "Porcos vivos",
+        "Porcos Vivos"
+      ]
+    },
+    {
+      "id": "live_sheep",
+      "name_pt": "Ovelhas vivas",
+      "name_en": "Live Sheep",
+      "localization_key": "cn_live_sheep",
+      "package": "def",
+      "mass_definition_kg": 85,
+      "catalog_names": [
+        "Live Sheep"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Ovelhas vivas"
       ]
     },
     {
@@ -2389,18 +3290,81 @@
       ]
     },
     {
+      "id": "load_un",
+      "name_pt": "Carregadeira subterrânea",
+      "name_en": "Underground Loader",
+      "localization_key": "cn_underground_loader",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 54400,
+      "catalog_names": [
+        "Underground Loader"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Carregadeira subterrânea"
+      ]
+    },
+    {
+      "id": "locomotive",
+      "name_pt": "Locomotiva Vossloh G6",
+      "name_en": "Locomotive Vossloh G6",
+      "localization_key": "cn_locomotive",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 61750,
+      "catalog_names": [
+        "Locomotive - Vossloh G6"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Locomotiva - Vossloh G6",
+        "Locomotiva Vossloh G6"
+      ]
+    },
+    {
+      "id": "log_harvest",
+      "name_pt": "Colheitadeira florestal",
+      "name_en": "Log Harvester",
+      "localization_key": "cn_log_harvester",
+      "package": "dlc_forest_harvesting",
+      "mass_definition_kg": 22200,
+      "catalog_names": [
+        "Log Harvester"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Colheitadeira florestal"
+      ]
+    },
+    {
+      "id": "log_stacker",
+      "name_pt": "Empilhador de troncos",
+      "name_en": "Log Stacker",
+      "localization_key": "cn_log_stacker",
+      "package": "dlc_forest_harvesting",
+      "mass_definition_kg": 54000,
+      "catalog_names": [
+        "Log Stacker"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Empilhador de toras",
+        "Empilhador de troncos"
+      ]
+    },
+    {
       "id": "logs",
       "name_pt": "Troncos",
       "name_en": "Logs",
       "localization_key": "cn_logs",
       "package": "def",
-      "mass_definition_kg": 750.0,
+      "mass_definition_kg": 750,
       "catalog_names": [
         "Logs"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Toras"
+        "Toras",
+        "Troncos"
       ]
     },
     {
@@ -2409,7 +3373,7 @@
       "name_en": "LPG",
       "localization_key": "cn_lpg",
       "package": "def",
-      "mass_definition_kg": 265.0,
+      "mass_definition_kg": 265,
       "catalog_names": [
         "LPG"
       ],
@@ -2426,7 +3390,7 @@
       "name_en": "LPG",
       "localization_key": "cn_lpg",
       "package": "def",
-      "mass_definition_kg": 550.0,
+      "mass_definition_kg": 550,
       "catalog_names": [
         "LPG"
       ],
@@ -2443,7 +3407,7 @@
       "name_en": "Lumber",
       "localization_key": "cn_lumber",
       "package": "def",
-      "mass_definition_kg": 5200.0,
+      "mass_definition_kg": 5200,
       "catalog_names": [
         "Lumber"
       ],
@@ -2458,13 +3422,14 @@
       "name_en": "Packed Lumber",
       "localization_key": "cn_packed_lumber",
       "package": "def",
-      "mass_definition_kg": 3200.0,
+      "mass_definition_kg": 3200,
       "catalog_names": [
         "Packed Lumber"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Madeira serrada embalada"
+        "Madeira serrada embalada",
+        "Madeira embalada"
       ]
     },
     {
@@ -2488,7 +3453,7 @@
       "name_en": "Magnesium",
       "localization_key": "cn_magnesium",
       "package": "def",
-      "mass_definition_kg": 220.0,
+      "mass_definition_kg": 220,
       "catalog_names": [
         "Magnesium"
       ],
@@ -2518,7 +3483,7 @@
       "name_en": "Marble Blocks",
       "localization_key": "cn_marble_block",
       "package": "def",
-      "mass_definition_kg": 12100.0,
+      "mass_definition_kg": 12100,
       "catalog_names": [
         "Marble Blocks"
       ],
@@ -2533,7 +3498,7 @@
       "name_en": "Marble Blocks",
       "localization_key": "cn_marble_block",
       "package": "def",
-      "mass_definition_kg": 10500.0,
+      "mass_definition_kg": 10500,
       "catalog_names": [
         "Marble Blocks"
       ],
@@ -2548,13 +3513,14 @@
       "name_en": "Marble Slab",
       "localization_key": "cn_marble_slab",
       "package": "def",
-      "mass_definition_kg": 7800.0,
+      "mass_definition_kg": 7800,
       "catalog_names": [
         "Marble Slab"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Placa de mármore"
+        "Placa de mármore",
+        "Lâmina de mármore"
       ]
     },
     {
@@ -2569,7 +3535,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Potes de conserva"
+        "Potes de conserva",
+        "Potes de vidro"
       ]
     },
     {
@@ -2578,7 +3545,7 @@
       "name_en": "Material Handler",
       "localization_key": "cn_material_handler",
       "package": "def",
-      "mass_definition_kg": 36150.0,
+      "mass_definition_kg": 36150,
       "catalog_names": [
         "Material Handler"
       ],
@@ -2593,13 +3560,14 @@
       "name_en": "Medical Equipment",
       "localization_key": "cn_medical_equipment",
       "package": "def",
-      "mass_definition_kg": 158.0,
+      "mass_definition_kg": 158,
       "catalog_names": [
         "Medical Equipment"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Equipamentos médicos"
+        "Equipamentos médicos",
+        "Equipamento médico"
       ]
     },
     {
@@ -2614,7 +3582,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Vacinas médicas"
+        "Vacinas médicas",
+        "Vacinas"
       ]
     },
     {
@@ -2623,7 +3592,7 @@
       "name_en": "Mercuric Chloride",
       "localization_key": "cn_mercuric",
       "package": "def",
-      "mass_definition_kg": 280.0,
+      "mass_definition_kg": 280,
       "catalog_names": [
         "Mercuric Chloride"
       ],
@@ -2638,7 +3607,7 @@
       "name_en": "Metal Beams",
       "localization_key": "cn_metal_beams",
       "package": "def",
-      "mass_definition_kg": 11500.0,
+      "mass_definition_kg": 11500,
       "catalog_names": [
         "Metal Beams"
       ],
@@ -2660,7 +3629,24 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Latas metálicas"
+        "Latas metálicas",
+        "Latas de metal"
+      ]
+    },
+    {
+      "id": "metal_center",
+      "name_pt": "Centração de metal",
+      "name_en": "Metal Centring",
+      "localization_key": "cn_metal_center",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 28200,
+      "catalog_names": [
+        "Metal Centring"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Centração de metal",
+        "Escoramento metálico"
       ]
     },
     {
@@ -2669,14 +3655,15 @@
       "name_en": "Iron Pipes",
       "localization_key": "cn_pipes",
       "package": "def",
-      "mass_definition_kg": 12190.0,
+      "mass_definition_kg": 12190,
       "catalog_names": [
         "Iron Pipes (small)"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Tubos de ferro (grandes)",
-        "Tubos de ferro (pequenos)"
+        "Tubos de ferro (pequenos)",
+        "Tubos de ferro"
       ]
     },
     {
@@ -2700,7 +3687,7 @@
       "name_en": "Milk",
       "localization_key": "cn_milk",
       "package": "def",
-      "mass_definition_kg": 1003.0,
+      "mass_definition_kg": 1003,
       "catalog_names": [
         "Milk"
       ],
@@ -2710,18 +3697,97 @@
       ]
     },
     {
+      "id": "mob_crusher",
+      "name_pt": "Triturador móvel",
+      "name_en": "Mobile Crusher",
+      "localization_key": "cn_mobile_crusher",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 40200,
+      "catalog_names": [
+        "Mobile Crusher"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Britador móvel",
+        "Triturador móvel"
+      ]
+    },
+    {
+      "id": "mob_screener",
+      "name_pt": "Peneira móvel",
+      "name_en": "Mobile Screener",
+      "localization_key": "cn_mobile_screener",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 39010,
+      "catalog_names": [
+        "Mobile Screener"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Peneira móvel"
+      ]
+    },
+    {
+      "id": "mob_stacker",
+      "name_pt": "Esteira móvel",
+      "name_en": "Mobile Stacker",
+      "localization_key": "cn_mobile_stacker",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 10800,
+      "catalog_names": [
+        "Mobile Stacker"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Empilhador móvel",
+        "Esteira móvel"
+      ]
+    },
+    {
+      "id": "mob_tr_winch",
+      "name_pt": "Guincho móvel",
+      "name_en": "Mobile Traction Winch",
+      "localization_key": "cn_mobile_traction_winch",
+      "package": "dlc_forest_harvesting",
+      "mass_definition_kg": 10700,
+      "catalog_names": [
+        "Mobile Traction Winch"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Guincho de tração móvel",
+        "Guincho móvel"
+      ]
+    },
+    {
       "id": "mobile_compr",
       "name_pt": "Compressor de ar móvel",
       "name_en": "Mobile Air Compressor",
       "localization_key": "cn_mobile_air_compressor",
       "package": "def",
-      "mass_definition_kg": 1200.0,
+      "mass_definition_kg": 1200,
       "catalog_names": [
         "Mobile Air Compressor"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Compressor de ar móvel"
+      ]
+    },
+    {
+      "id": "mobile_crane",
+      "name_pt": "Guindaste móvel",
+      "name_en": "Mobile Crane",
+      "localization_key": "cn_mobile_crane",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 36150,
+      "catalog_names": [
+        "Mobile Crane - UTM SD-833"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Guindaste móvel - UTM SD-833",
+        "Guindaste móvel"
       ]
     },
     {
@@ -2752,7 +3818,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Pneus de motocicleta"
+        "Pneus de motocicleta",
+        "Pneus de moto"
       ]
     },
     {
@@ -2791,7 +3858,7 @@
       "name_en": "Motorcycles",
       "localization_key": "cn_motorcycles",
       "package": "def",
-      "mass_definition_kg": 456.0,
+      "mass_definition_kg": 456,
       "catalog_names": [
         "Motorcycles"
       ],
@@ -2812,7 +3879,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Mussarela"
+        "Mussarela",
+        "Muçarela"
       ]
     },
     {
@@ -2821,7 +3889,7 @@
       "name_en": "Metal Coil",
       "localization_key": "cn_metal_coil",
       "package": "def",
-      "mass_definition_kg": 12500.0,
+      "mass_definition_kg": 12500,
       "catalog_names": [
         "Metal Coil"
       ],
@@ -2829,6 +3897,53 @@
       "aliases": [
         "Bobina de metal",
         "Bobina metálica"
+      ]
+    },
+    {
+      "id": "mulcher",
+      "name_pt": "Triturador florestal",
+      "name_en": "Mulcher",
+      "localization_key": "cn_mulcher",
+      "package": "dlc_forest_harvesting",
+      "mass_definition_kg": 14800,
+      "catalog_names": [
+        "Mulcher"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Triturador florestal"
+      ]
+    },
+    {
+      "id": "mystery_box",
+      "name_pt": "Peça gigante secreta",
+      "name_en": "Massive Tech Part",
+      "localization_key": "cn_mystery_box",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 44000,
+      "catalog_names": [
+        "Massive Tech Part"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Peça tecnológica de grande porte",
+        "Peça gigante secreta"
+      ]
+    },
+    {
+      "id": "mystery_cyl",
+      "name_pt": "Dispositivo high-tech",
+      "name_en": "High-Tech Device",
+      "localization_key": "cn_mystery_cyl",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 45000,
+      "catalog_names": [
+        "High-Tech Device"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Dispositivo de alta tecnologia",
+        "Dispositivo high-tech"
       ]
     },
     {
@@ -2852,13 +3967,14 @@
       "name_en": "Neon",
       "localization_key": "cn_neon",
       "package": "def",
-      "mass_definition_kg": 220.0,
+      "mass_definition_kg": 220,
       "catalog_names": [
         "Neon"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Neônio"
+        "Neônio",
+        "Neon"
       ]
     },
     {
@@ -2867,7 +3983,7 @@
       "name_en": "Nitrocellulose",
       "localization_key": "cn_nitrocel",
       "package": "def",
-      "mass_definition_kg": 170.0,
+      "mass_definition_kg": 170,
       "catalog_names": [
         "Nitrocellulose"
       ],
@@ -2882,7 +3998,7 @@
       "name_en": "Nitrogen",
       "localization_key": "cn_nitrogen",
       "package": "def",
-      "mass_definition_kg": 230.0,
+      "mass_definition_kg": 230,
       "catalog_names": [
         "Nitrogen"
       ],
@@ -2927,13 +4043,14 @@
       "name_en": "Nylon Cord",
       "localization_key": "cn_nylon_cord",
       "package": "def",
-      "mass_definition_kg": 726.0,
+      "mass_definition_kg": 726,
       "catalog_names": [
         "Nylon Cord"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Cordão de náilon"
+        "Cordão de náilon",
+        "Fio de náilon"
       ]
     },
     {
@@ -2942,7 +4059,7 @@
       "name_en": "Oil",
       "localization_key": "cn_oil",
       "package": "def",
-      "mass_definition_kg": 825.0,
+      "mass_definition_kg": 825,
       "catalog_names": [
         "Oil"
       ],
@@ -2972,7 +4089,7 @@
       "name_en": "Oil Filters",
       "localization_key": "cn_oil_filters",
       "package": "def",
-      "mass_definition_kg": 376.0,
+      "mass_definition_kg": 376,
       "catalog_names": [
         "Oil Filters"
       ],
@@ -3002,7 +4119,7 @@
       "name_en": "Olive Oil",
       "localization_key": "cn_olive_oil",
       "package": "def",
-      "mass_definition_kg": 920.0,
+      "mass_definition_kg": 920,
       "catalog_names": [
         "Olive Oil"
       ],
@@ -3017,7 +4134,7 @@
       "name_en": "Olive Trees",
       "localization_key": "cn_olive_trees",
       "package": "def",
-      "mass_definition_kg": 2500.0,
+      "mass_definition_kg": 2500,
       "catalog_names": [
         "Olive Trees"
       ],
@@ -3077,7 +4194,7 @@
       "name_en": "Ore",
       "localization_key": "cn_ore",
       "package": "def",
-      "mass_definition_kg": 1850.0,
+      "mass_definition_kg": 1850,
       "catalog_names": [
         "Ore"
       ],
@@ -3098,7 +4215,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Pisos externos"
+        "Pisos externos",
+        "Cerâmica de piso externo"
       ]
     },
     {
@@ -3107,7 +4225,7 @@
       "name_en": "Low Bed Semi-trailers",
       "localization_key": "cn_low_bed_trailers",
       "package": "def",
-      "mass_definition_kg": 17600.0,
+      "mass_definition_kg": 17600,
       "catalog_names": [
         "Low Bed Semi-trailers"
       ],
@@ -3128,7 +4246,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Alimentos embalados"
+        "Alimentos embalados",
+        "Comida enlatada"
       ]
     },
     {
@@ -3158,7 +4277,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Massa"
+        "Massa",
+        "Macarrão"
       ]
     },
     {
@@ -3203,7 +4323,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Garfos de alto desempenho"
+        "Garfos de alto desempenho",
+        "Suspensão de alto desempenho"
       ]
     },
     {
@@ -3212,7 +4333,7 @@
       "name_en": "Pesticides",
       "localization_key": "cn_pesticide",
       "package": "def",
-      "mass_definition_kg": 270.0,
+      "mass_definition_kg": 270,
       "catalog_names": [
         "Pesticides"
       ],
@@ -3233,7 +4354,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Pesto"
+        "Pesto",
+        "Molho Pesto"
       ]
     },
     {
@@ -3258,7 +4380,7 @@
       "name_en": "Pet Food",
       "localization_key": "cn_pet_food",
       "package": "def",
-      "mass_definition_kg": 630.0,
+      "mass_definition_kg": 630,
       "catalog_names": [
         "Pet Food"
       ],
@@ -3274,7 +4396,7 @@
       "name_en": "Petrol",
       "localization_key": "cn_petrol",
       "package": "def",
-      "mass_definition_kg": 725.0,
+      "mass_definition_kg": 725,
       "catalog_names": [
         "Petrol"
       ],
@@ -3289,7 +4411,7 @@
       "name_en": "White Phosphorus",
       "localization_key": "cn_phosphor",
       "package": "def",
-      "mass_definition_kg": 220.0,
+      "mass_definition_kg": 220,
       "catalog_names": [
         "White Phosphorus"
       ],
@@ -3304,13 +4426,29 @@
       "name_en": "Pickups",
       "localization_key": "cn_pickups",
       "package": "def",
-      "mass_definition_kg": 62.0,
+      "mass_definition_kg": 62,
       "catalog_names": [
         "Pickups"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Picapes"
+      ]
+    },
+    {
+      "id": "pilot_boat",
+      "name_pt": "Barco rebocador",
+      "name_en": "Service Boat",
+      "localization_key": "cn_pilot_boat",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 25000,
+      "catalog_names": [
+        "Service Boat"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Barco de serviço",
+        "Barco rebocador"
       ]
     },
     {
@@ -3325,7 +4463,24 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Substrato para plantas"
+        "Substrato para plantas",
+        "Substrato vegetal"
+      ]
+    },
+    {
+      "id": "planter",
+      "name_pt": "Semeadora",
+      "name_en": "Planter",
+      "localization_key": "cn_planter",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 8900,
+      "catalog_names": [
+        "Planter"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Plantadeira",
+        "Semeadora"
       ]
     },
     {
@@ -3334,13 +4489,14 @@
       "name_en": "Plastic Film Rolls",
       "localization_key": "cn_plastic_film_rolls",
       "package": "def",
-      "mass_definition_kg": 546.0,
+      "mass_definition_kg": 546,
       "catalog_names": [
         "Plastic Film Rolls"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Rolos de filme plástico"
+        "Rolos de filme plástico",
+        "Rolos de papel filme"
       ]
     },
     {
@@ -3355,7 +4511,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Rolos de filme plástico"
+        "Rolos de filme plástico",
+        "Rolos de papel filme"
       ]
     },
     {
@@ -3364,13 +4521,14 @@
       "name_en": "Plastic Pipes",
       "localization_key": "cn_plastic_pipes",
       "package": "def",
-      "mass_definition_kg": 1300.0,
+      "mass_definition_kg": 1300,
       "catalog_names": [
         "Plastic Pipes"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Tubos plásticos"
+        "Tubos plásticos",
+        "Tubos de plástico"
       ]
     },
     {
@@ -3379,13 +4537,14 @@
       "name_en": "Plastic Granules",
       "localization_key": "cn_plastic",
       "package": "def",
-      "mass_definition_kg": 1300.0,
+      "mass_definition_kg": 1300,
       "catalog_names": [
         "Plastic Granules"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Grânulos plásticos"
+        "Grânulos plásticos",
+        "Plástico granulado"
       ]
     },
     {
@@ -3394,13 +4553,14 @@
       "name_en": "Plumbing Supplies",
       "localization_key": "cn_plumbing_supplies",
       "package": "def",
-      "mass_definition_kg": 555.0,
+      "mass_definition_kg": 555,
       "catalog_names": [
         "Plumbing Supplies"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Materiais hidráulicos"
+        "Materiais hidráulicos",
+        "Material de encanamento"
       ]
     },
     {
@@ -3415,7 +4575,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Ameixas"
+        "Ameixas",
+        "Plumas"
       ]
     },
     {
@@ -3462,7 +4623,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Carne suína"
+        "Carne suína",
+        "Carne de porco"
       ]
     },
     {
@@ -3477,7 +4639,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Encomendas postais"
+        "Encomendas postais",
+        "Pacotes de encomendas"
       ]
     },
     {
@@ -3501,7 +4664,7 @@
       "name_en": "Potassium Hydroxide",
       "localization_key": "cn_potahydro",
       "package": "def",
-      "mass_definition_kg": 200.0,
+      "mass_definition_kg": 200,
       "catalog_names": [
         "Potassium Hydroxide"
       ],
@@ -3516,7 +4679,7 @@
       "name_en": "Potassium",
       "localization_key": "cn_potassium",
       "package": "def",
-      "mass_definition_kg": 250.0,
+      "mass_definition_kg": 250,
       "catalog_names": [
         "Potassium"
       ],
@@ -3553,7 +4716,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Escadas pré-moldadas"
+        "Escadas pré-moldadas",
+        "Escadas pré-fabricadas"
       ]
     },
     {
@@ -3568,7 +4732,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Válvulas deslizantes de alta pressão"
+        "Válvulas deslizantes de alta pressão",
+        "Válvulas de gaveta de alta pressão"
       ]
     },
     {
@@ -3577,7 +4742,7 @@
       "name_en": "Propane",
       "localization_key": "cn_propane",
       "package": "def",
-      "mass_definition_kg": 493.0,
+      "mass_definition_kg": 493,
       "catalog_names": [
         "Propane"
       ],
@@ -3598,7 +4763,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Presunto cru"
+        "Presunto cru",
+        "Prosciutto"
       ]
     },
     {
@@ -3652,13 +4818,14 @@
       "name_en": "Reinforcing Bars",
       "localization_key": "cn_re_bars",
       "package": "def",
-      "mass_definition_kg": 7600.0,
+      "mass_definition_kg": 7600,
       "catalog_names": [
         "Reinforcing Bars"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Barras de aço para reforço"
+        "Barras de aço para reforço",
+        "Barras de reforço"
       ]
     },
     {
@@ -3673,7 +4840,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Balizadores refletivos"
+        "Balizadores refletivos",
+        "Postes refletores"
       ]
     },
     {
@@ -3707,6 +4875,22 @@
       ]
     },
     {
+      "id": "roller",
+      "name_pt": "Rolo compressor",
+      "name_en": "Roller",
+      "localization_key": "cn_roller",
+      "package": "dlc_trailers",
+      "mass_definition_kg": 8500,
+      "catalog_names": [
+        "Roller - DYNA CC-2200"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Rolo compactador - DYNA CC-2200",
+        "Rolo compressor"
+      ]
+    },
+    {
       "id": "roof_tiles",
       "name_pt": "Telhas",
       "name_en": "Roof Tiles",
@@ -3733,7 +4917,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Manta asfáltica"
+        "Manta asfáltica",
+        "Feltro de telhado"
       ]
     },
     {
@@ -3748,7 +4933,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Claraboias"
+        "Claraboias",
+        "Tetos solares"
       ]
     },
     {
@@ -3757,7 +4943,7 @@
       "name_en": "Rye",
       "localization_key": "cn_rye",
       "package": "def",
-      "mass_definition_kg": 700.0,
+      "mass_definition_kg": 700,
       "catalog_names": [
         "Rye"
       ],
@@ -3793,7 +4979,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Sal e especiarias"
+        "Sal e especiarias",
+        "Sal e temperos"
       ]
     },
     {
@@ -3808,7 +4995,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Sal e especiarias"
+        "Sal e especiarias",
+        "Sal e temperos"
       ]
     },
     {
@@ -3817,7 +5005,7 @@
       "name_en": "Sand",
       "localization_key": "cn_sand",
       "package": "def",
-      "mass_definition_kg": 1442.0,
+      "mass_definition_kg": 1442,
       "catalog_names": [
         "Sand"
       ],
@@ -3838,7 +5026,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Painéis sanduíche"
+        "Painéis sanduíche",
+        "Painéis sanduíches"
       ]
     },
     {
@@ -3922,7 +5111,7 @@
       "name_en": "Scrap Metals",
       "localization_key": "cn_scrap_metals",
       "package": "def",
-      "mass_definition_kg": 2650.0,
+      "mass_definition_kg": 2650,
       "catalog_names": [
         "Scrap Metals"
       ],
@@ -3946,7 +5135,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Rolamentos vedados"
+        "Rolamentos vedados",
+        "Rolamentos selados"
       ]
     },
     {
@@ -3976,7 +5166,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Amortecedores"
+        "Amortecedores",
+        "Amortecedores de impacto"
       ]
     },
     {
@@ -3991,7 +5182,39 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Sílica"
+        "Sílica",
+        "Silica"
+      ]
+    },
+    {
+      "id": "silo",
+      "name_pt": "Silo gigante",
+      "name_en": "Giant Silo",
+      "localization_key": "cn_silo",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 40000,
+      "catalog_names": [
+        "Giant Silo"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Silo gigante"
+      ]
+    },
+    {
+      "id": "skidder",
+      "name_pt": "Arrastador de toras",
+      "name_en": "Skidder",
+      "localization_key": "cn_skidder",
+      "package": "dlc_forest_harvesting",
+      "mass_definition_kg": 19600,
+      "catalog_names": [
+        "Skidder"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Trator florestal arrastador",
+        "Arrastador de toras"
       ]
     },
     {
@@ -4021,7 +5244,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Espadilhas defumadas"
+        "Espadilhas defumadas",
+        "Arenque defumado"
       ]
     },
     {
@@ -4030,7 +5254,7 @@
       "name_en": "Sodium Hypochlorite",
       "localization_key": "cn_sodchlor",
       "package": "def",
-      "mass_definition_kg": 190.0,
+      "mass_definition_kg": 190,
       "catalog_names": [
         "Sodium Hypochlorite"
       ],
@@ -4045,7 +5269,7 @@
       "name_en": "Sodium Hydroxide",
       "localization_key": "cn_sodhydro",
       "package": "def",
-      "mass_definition_kg": 230.0,
+      "mass_definition_kg": 230,
       "catalog_names": [
         "Sodium Hydroxide"
       ],
@@ -4060,7 +5284,7 @@
       "name_en": "Sodium",
       "localization_key": "cn_sodium",
       "package": "def",
-      "mass_definition_kg": 240.0,
+      "mass_definition_kg": 240,
       "catalog_names": [
         "Sodium"
       ],
@@ -4115,18 +5339,49 @@
       ]
     },
     {
+      "id": "sprayer",
+      "name_pt": "Pulverizador",
+      "name_en": "Sprayer",
+      "localization_key": "cn_sprayer",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 15000,
+      "catalog_names": [
+        "Sprayer"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Pulverizador"
+      ]
+    },
+    {
       "id": "sq_tub",
       "name_pt": "Tubos quadrados",
       "name_en": "Square Tubing",
       "localization_key": "cn_square_tubing",
       "package": "def",
-      "mass_definition_kg": 7300.0,
+      "mass_definition_kg": 7300,
       "catalog_names": [
         "Square Tubing"
       ],
       "catalog_dlc": null,
       "aliases": [
         "Tubos quadrados"
+      ]
+    },
+    {
+      "id": "square_baler",
+      "name_pt": "Enfardadeira quadrada",
+      "name_en": "Square Baler",
+      "localization_key": "cn_square_baler",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 7900,
+      "catalog_names": [
+        "Square Baler"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Enfardadeira de fardos quadrados",
+        "Enfardadeira quadrada"
       ]
     },
     {
@@ -4141,7 +5396,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Cordão de aço"
+        "Cordão de aço",
+        "Cabo de aço"
       ]
     },
     {
@@ -4150,7 +5406,7 @@
       "name_en": "Stone Dust",
       "localization_key": "cn_stone_dust",
       "package": "def",
-      "mass_definition_kg": 1700.0,
+      "mass_definition_kg": 1700,
       "catalog_names": [
         "Stone Dust"
       ],
@@ -4165,13 +5421,14 @@
       "name_en": "Stone Wool",
       "localization_key": "cn_stone_wool",
       "package": "def",
-      "mass_definition_kg": 160.0,
+      "mass_definition_kg": 160,
       "catalog_names": [
         "Stone Wool"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Lã de rocha"
+        "Lã de rocha",
+        "Lã de pedra"
       ]
     },
     {
@@ -4180,13 +5437,14 @@
       "name_en": "Stones",
       "localization_key": "cn_stones",
       "package": "def",
-      "mass_definition_kg": 2100.0,
+      "mass_definition_kg": 2100,
       "catalog_names": [
         "Stones"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Pedras"
+        "Pedras",
+        "Rochas"
       ]
     },
     {
@@ -4195,7 +5453,7 @@
       "name_en": "Straw Bales",
       "localization_key": "cn_straw_bales",
       "package": "def",
-      "mass_definition_kg": 1300.0,
+      "mass_definition_kg": 1300,
       "catalog_names": [
         "Straw Bales"
       ],
@@ -4240,7 +5498,7 @@
       "name_en": "Sulphur",
       "localization_key": "cn_sulfur",
       "package": "def",
-      "mass_definition_kg": 550.0,
+      "mass_definition_kg": 550,
       "catalog_names": [
         "Sulphur"
       ],
@@ -4255,7 +5513,7 @@
       "name_en": "Sulphuric Acid",
       "localization_key": "cn_sulfuric",
       "package": "def",
-      "mass_definition_kg": 250.0,
+      "mass_definition_kg": 250,
       "catalog_names": [
         "Sulphuric Acid"
       ],
@@ -4270,7 +5528,7 @@
       "name_en": "Sulphuric Acid",
       "localization_key": "cn_sulfuric",
       "package": "def",
-      "mass_definition_kg": 1800.0,
+      "mass_definition_kg": 1800,
       "catalog_names": [
         "Sulphuric Acid"
       ],
@@ -4295,18 +5553,32 @@
       ]
     },
     {
+      "id": "tank",
+      "name_pt": "Tanque reservatório grande",
+      "name_en": "Large Reservoir Tank",
+      "localization_key": "cn_ovs_tank",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 35000,
+      "catalog_names": [],
+      "catalog_dlc": null,
+      "aliases": [
+        "Tanque reservatório grande"
+      ]
+    },
+    {
       "id": "ter_forklift",
       "name_pt": "Empilhadeira para terrenos acidentados",
       "name_en": "Rough Terrain Forklift",
       "localization_key": "cn_rough_terrain_forklift",
       "package": "def",
-      "mass_definition_kg": 6400.0,
+      "mass_definition_kg": 6400,
       "catalog_names": [
         "Rough Terrain Forklift"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Empilhadeira todo-terreno"
+        "Empilhadeira todo-terreno",
+        "Empilhadeira para terrenos acidentados"
       ]
     },
     {
@@ -4340,12 +5612,75 @@
       ]
     },
     {
+      "id": "tracks",
+      "name_pt": "Esteiras",
+      "name_en": "Tracks",
+      "localization_key": "cn_tracks",
+      "package": "dlc_trailers",
+      "mass_definition_kg": 11300,
+      "catalog_names": [
+        "Tracks"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Faixas",
+        "Esteiras"
+      ]
+    },
+    {
+      "id": "tractor",
+      "name_pt": "Trator de esteiras",
+      "name_en": "Crawler Tractor",
+      "localization_key": "cn_rstractor",
+      "package": "dlc_trailers",
+      "mass_definition_kg": 13400,
+      "catalog_names": [
+        "Crawler Tractor"
+      ],
+      "catalog_dlc": "High Power Cargo Pack",
+      "aliases": [
+        "Esteira de trator",
+        "Trator de esteiras"
+      ]
+    },
+    {
+      "id": "tractor_au",
+      "name_pt": "Trator autônomo",
+      "name_en": "Autonomous Tractor",
+      "localization_key": "cn_autonomous_tractor",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 8900,
+      "catalog_names": [
+        "Autonomous Tractor"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Trator autônomo"
+      ]
+    },
+    {
+      "id": "tractor_c",
+      "name_pt": "Trator de esteiras",
+      "name_en": "Crawler Tractor",
+      "localization_key": "cn_crawler_tractor",
+      "package": "dlc_farm_machinery",
+      "mass_definition_kg": 25000,
+      "catalog_names": [
+        "Crawler Tractor"
+      ],
+      "catalog_dlc": "Farm Machinery",
+      "aliases": [
+        "Esteira de trator",
+        "Trator de esteiras"
+      ]
+    },
+    {
       "id": "tractors",
       "name_pt": "Tratores",
       "name_en": "Tractors",
       "localization_key": "cn_tractors",
       "package": "def",
-      "mass_definition_kg": 8500.0,
+      "mass_definition_kg": 8500,
       "catalog_names": [
         "Tractors"
       ],
@@ -4361,13 +5696,14 @@
       "name_en": "Train Axles",
       "localization_key": "cn_train_parts",
       "package": "def",
-      "mass_definition_kg": 4600.0,
+      "mass_definition_kg": 4600,
       "catalog_names": [
         "Train Axles"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Eixos ferroviários"
+        "Eixos ferroviários",
+        "Eixos de trem"
       ]
     },
     {
@@ -4376,13 +5712,30 @@
       "name_en": "Train Undercarriage",
       "localization_key": "cn_train_part2",
       "package": "def",
-      "mass_definition_kg": 6300.0,
+      "mass_definition_kg": 6300,
       "catalog_names": [
         "Train Undercarriage"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Chassi ferroviário"
+        "Chassi ferroviário",
+        "Material rodante de trem"
+      ]
+    },
+    {
+      "id": "transformat",
+      "name_pt": "Transformador",
+      "name_en": "Transformer",
+      "localization_key": "cn_transformer",
+      "package": "dlc_heavy_cargo",
+      "mass_definition_kg": 47850,
+      "catalog_names": [
+        "Transformer - PK900"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Transformador - PK900",
+        "Transformador"
       ]
     },
     {
@@ -4451,7 +5804,7 @@
       "name_en": "Truck Rims",
       "localization_key": "cn_truck_rims",
       "package": "def",
-      "mass_definition_kg": 333.0,
+      "mass_definition_kg": 333,
       "catalog_names": [
         "Truck Rims"
       ],
@@ -4462,7 +5815,7 @@
     },
     {
       "id": "truck_tyres",
-      "name_pt": "Pneus de caminhão\\n",
+      "name_pt": "Pneus de caminhão",
       "name_en": "Truck Tyres",
       "localization_key": "cn_truck_tyres",
       "package": "def",
@@ -4473,6 +5826,22 @@
       "catalog_dlc": null,
       "aliases": [
         "Pneus de caminhão"
+      ]
+    },
+    {
+      "id": "tube",
+      "name_pt": "Peças para gasoduto",
+      "name_en": "Gas Pipeline Parts",
+      "localization_key": "cn_tube",
+      "package": "dlc_trailers",
+      "mass_definition_kg": 21800,
+      "catalog_names": [
+        "Gas Pipeline Parts"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Peças de gasoduto",
+        "Peças para gasoduto"
       ]
     },
     {
@@ -4588,7 +5957,7 @@
       "name_en": "Vans",
       "localization_key": "cn_vans",
       "package": "def",
-      "mass_definition_kg": 84.0,
+      "mass_definition_kg": 84,
       "catalog_names": [
         "Vans",
         "Vans"
@@ -4604,7 +5973,7 @@
       "name_en": "Ventilation Shaft",
       "localization_key": "cn_vent_tube",
       "package": "def",
-      "mass_definition_kg": 2400.0,
+      "mass_definition_kg": 2400,
       "catalog_names": [
         "Ventilation Shaft"
       ],
@@ -4644,18 +6013,126 @@
       ]
     },
     {
+      "id": "vol_ew240emh",
+      "name_pt": "Escavadeira Volvo EW240E MH",
+      "name_en": "Excavator Volvo EW240E MH",
+      "localization_key": "cn_excavator_volvo_ew240emh",
+      "package": "dlc_volvo_construction",
+      "mass_definition_kg": 26000,
+      "catalog_names": [
+        "Excavator Volvo EW240E MH"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Escavadeira Volvo EW240E MH"
+      ]
+    },
+    {
+      "id": "volvo_a25g",
+      "name_pt": "Caminhão articulado Volvo A25G",
+      "name_en": "Articulated Hauler Volvo A25G",
+      "localization_key": "cn_articulated_hauler_volvo_a25g",
+      "package": "dlc_volvo_construction",
+      "mass_definition_kg": 25000,
+      "catalog_names": [
+        "Articulated Hauler Volvo A25G"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Caminhão articulado Volvo A25G"
+      ]
+    },
+    {
+      "id": "volvo_bucket",
+      "name_pt": "Caçamba Volvo SPN P T SEG",
+      "name_en": "Rock Bucket Volvo SPN P T SEG",
+      "localization_key": "cn_bucket_volvo_spn_p_t_seg",
+      "package": "dlc_volvo_construction",
+      "mass_definition_kg": 3600,
+      "catalog_names": [
+        "Rock Bucket Volvo SPN P T SEG"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Caçamba para rocha Volvo SPN P T SEG",
+        "Caçamba Volvo SPN P T SEG"
+      ]
+    },
+    {
       "id": "volvo_cars",
       "name_pt": "SUVs de luxo",
       "name_en": "Luxury SUVs",
       "localization_key": "cn_luxury_suvs",
       "package": "def",
-      "mass_definition_kg": 111.0,
+      "mass_definition_kg": 111,
       "catalog_names": [
         "Luxury SUVs"
       ],
       "catalog_dlc": null,
       "aliases": [
         "SUVs de luxo"
+      ]
+    },
+    {
+      "id": "volvo_ec220e",
+      "name_pt": "Escavadeira Volvo EC220E",
+      "name_en": "Excavator Volvo EC220E",
+      "localization_key": "cn_excavator_volvo_ec220e",
+      "package": "dlc_volvo_construction",
+      "mass_definition_kg": 20470,
+      "catalog_names": [
+        "Excavator Volvo EC220E"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Escavadeira Volvo EC220E"
+      ]
+    },
+    {
+      "id": "volvo_l250h",
+      "name_pt": "Pá-carregadeira Volvo L250H",
+      "name_en": "Wheel Loader Volvo L250H",
+      "localization_key": "cn_wheel_loader_volvo_l250h",
+      "package": "dlc_volvo_construction",
+      "mass_definition_kg": 35300,
+      "catalog_names": [
+        "Wheel Loader Volvo L250H"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Pá carregadeira Volvo L250H",
+        "Pá-carregadeira Volvo L250H"
+      ]
+    },
+    {
+      "id": "volvo_rims",
+      "name_pt": "Rodas Volvo",
+      "name_en": "Wheels with Volvo Rims",
+      "localization_key": "cn_wheels_with_volvo_rims",
+      "package": "dlc_volvo_construction",
+      "mass_definition_kg": 2300,
+      "catalog_names": [
+        "Wheels with Volvo Rims"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Rodas com aros Volvo",
+        "Rodas Volvo"
+      ]
+    },
+    {
+      "id": "volvo_sd160b",
+      "name_pt": "Compactador Volvo SD160B",
+      "name_en": "Compactor Volvo SD160B",
+      "localization_key": "cn_compactor_volvo_sd160b",
+      "package": "dlc_volvo_construction",
+      "mass_definition_kg": 16691,
+      "catalog_names": [
+        "Compactor Volvo SD160B"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Compactador Volvo SD160B"
       ]
     },
     {
@@ -4674,6 +6151,19 @@
       ]
     },
     {
+      "id": "wagon",
+      "name_pt": "Vagão",
+      "name_en": "Railcar",
+      "localization_key": "cn_wagon",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 39000,
+      "catalog_names": [],
+      "catalog_dlc": null,
+      "aliases": [
+        "Vagão"
+      ]
+    },
+    {
       "id": "wallpanels",
       "name_pt": "Paredes pré-fabricadas",
       "name_en": "Wall Panels",
@@ -4685,7 +6175,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Painéis de parede"
+        "Painéis de parede",
+        "Paredes pré-fabricadas"
       ]
     },
     {
@@ -4709,7 +6200,7 @@
       "name_en": "Water Tank",
       "localization_key": "cn_water_tank",
       "package": "def",
-      "mass_definition_kg": 1050.0,
+      "mass_definition_kg": 1050,
       "catalog_names": [
         "Water Tank"
       ],
@@ -4724,7 +6215,7 @@
       "name_en": "Wheat",
       "localization_key": "cn_wheat",
       "package": "def",
-      "mass_definition_kg": 650.0,
+      "mass_definition_kg": 650,
       "catalog_names": [
         "Wheat"
       ],
@@ -4734,12 +6225,28 @@
       ]
     },
     {
+      "id": "windblade",
+      "name_pt": "Pá de Turbina Aeólica",
+      "name_en": "Wind Turbine Blade",
+      "localization_key": "cn_windblade",
+      "package": "dlc_oversize",
+      "mass_definition_kg": 5500,
+      "catalog_names": [
+        "Wind Turbine Blade"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Pá de turbina eólica",
+        "Pá de Turbina Aeólica"
+      ]
+    },
+    {
       "id": "windml_eng",
       "name_pt": "Nacele de Turbina Aeólica",
       "name_en": "Wind Turbine Nacelle",
       "localization_key": "cn_windmill_engine",
       "package": "def",
-      "mass_definition_kg": 21300.0,
+      "mass_definition_kg": 21300,
       "catalog_names": [
         "Wind Turbine Nacelle"
       ],
@@ -4755,7 +6262,7 @@
       "name_en": "Wind Turbine Tower",
       "localization_key": "cn_windmill_tube",
       "package": "def",
-      "mass_definition_kg": 9810.0,
+      "mass_definition_kg": 9810,
       "catalog_names": [
         "Wind Turbine Tower"
       ],
@@ -4771,7 +6278,7 @@
       "name_en": "Wood Bark",
       "localization_key": "cn_wood_bark",
       "package": "def",
-      "mass_definition_kg": 240.0,
+      "mass_definition_kg": 240,
       "catalog_names": [
         "Wood Bark"
       ],
@@ -4781,12 +6288,27 @@
       ]
     },
     {
+      "id": "wood_chipper",
+      "name_pt": "Picador de madeira",
+      "name_en": "Wood Chipper",
+      "localization_key": "cn_wood_chipper",
+      "package": "dlc_forest_harvesting",
+      "mass_definition_kg": 26600,
+      "catalog_names": [
+        "Wood Chipper"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Picador de madeira"
+      ]
+    },
+    {
       "id": "wooden_beams",
       "name_pt": "Vigas de madeira",
       "name_en": "Wooden Beams",
       "localization_key": "cn_wooden_beams",
       "package": "def",
-      "mass_definition_kg": 6500.0,
+      "mass_definition_kg": 6500,
       "catalog_names": [
         "Wooden Beams"
       ],
@@ -4816,13 +6338,29 @@
       "name_en": "Wood Shavings",
       "localization_key": "cn_wshavings",
       "package": "def",
-      "mass_definition_kg": 163.0,
+      "mass_definition_kg": 163,
       "catalog_names": [
         "Wood Shavings"
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Aparas de madeira"
+        "Aparas de madeira",
+        "Serragem"
+      ]
+    },
+    {
+      "id": "yacht",
+      "name_pt": "Iate",
+      "name_en": "Yacht",
+      "localization_key": "cn_yacht",
+      "package": "dlc_trailers",
+      "mass_definition_kg": 6500,
+      "catalog_names": [
+        "Yacht"
+      ],
+      "catalog_dlc": null,
+      "aliases": [
+        "Iate"
       ]
     },
     {
@@ -4852,1385 +6390,8 @@
       ],
       "catalog_dlc": null,
       "aliases": [
-        "Mudas jovens"
-      ]
-    },
-    {
-      "id": "bob_d30",
-      "name_pt": "Empilhadeira Bobcat D30",
-      "name_en": "Forklift Bobcat D30",
-      "localization_key": "cn_forklifts_bobcat_d30",
-      "package": "dlc_bobcat",
-      "mass_definition_kg": 4500.0,
-      "catalog_names": [
-        "Forklift Bobcat D30"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Empilhadeira Bobcat D30"
-      ]
-    },
-    {
-      "id": "bob_e10e",
-      "name_pt": "Escavadeira compacta Bobcat E10e",
-      "name_en": "Mini Excavator Bobcat E10e",
-      "localization_key": "cn_mini_excavator_bobcat_e10e",
-      "package": "dlc_bobcat",
-      "mass_definition_kg": 1200.0,
-      "catalog_names": [
-        "Mini Excavator Bobcat E10e"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Mini escavadeira Bobcat E10e"
-      ]
-    },
-    {
-      "id": "bob_e60",
-      "name_pt": "Escavadeira Bobcat E60",
-      "name_en": "Excavator Bobcat E60",
-      "localization_key": "cn_excavator_bobcat_e60",
-      "package": "dlc_bobcat",
-      "mass_definition_kg": 6100.0,
-      "catalog_names": [
-        "Excavator Bobcat E60"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Escavadeira Bobcat E60"
-      ]
-    },
-    {
-      "id": "bob_l95",
-      "name_pt": "Pá-carregadeira compacta sobre rodas Bobcat L95",
-      "name_en": "Wheel Loader Bobcat L95",
-      "localization_key": "cn_wheel_loader_bobcat_l95",
-      "package": "dlc_bobcat",
-      "mass_definition_kg": 5400.0,
-      "catalog_names": [
-        "Wheel Loader Bobcat L95"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Pá carregadeira Bobcat L95"
-      ]
-    },
-    {
-      "id": "bob_pa127v",
-      "name_pt": "Compressor de ar Bobcat PA12.7v",
-      "name_en": "Compressor Bobcat PA12.7v",
-      "localization_key": "cn_compressor_bobcat_pa127v",
-      "package": "dlc_bobcat",
-      "mass_definition_kg": 1200.0,
-      "catalog_names": [
-        "Compressor Bobcat PA12.7v"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Compressor Bobcat PA12.7v"
-      ]
-    },
-    {
-      "id": "bob_s86",
-      "name_pt": "Minicarregadeira Bobcat S86",
-      "name_en": "Skid-Steer Loader Bobcat S86",
-      "localization_key": "cn_skid_steer_loader_bobcat_s86",
-      "package": "dlc_bobcat",
-      "mass_definition_kg": 4500.0,
-      "catalog_names": [
-        "Skid-Steer Loader Bobcat S86"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Minicarregadeira Bobcat S86"
-      ]
-    },
-    {
-      "id": "bob_tl3070a",
-      "name_pt": "Manipulador telescópico agrícola Bobcat TL30.70",
-      "name_en": "Agricultural Telehandler Bobcat TL30.70",
-      "localization_key": "cn_agricultural_telehandler_bobcat_tl3070",
-      "package": "dlc_bobcat",
-      "mass_definition_kg": 5800.0,
-      "catalog_names": [
-        "Agricultural Telehandler Bobcat TL30.70"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Manipulador telescópico agrícola Bobcat TL30.70"
-      ]
-    },
-    {
-      "id": "auger_wag",
-      "name_pt": "Carreta graneleira",
-      "name_en": "Auger Wagon",
-      "localization_key": "cn_auger_wagon",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 7900.0,
-      "catalog_names": [
-        "Auger Wagon"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Carreta graneleira com rosca"
-      ]
-    },
-    {
-      "id": "disc_harrows",
-      "name_pt": "Arados de discos",
-      "name_en": "Disc Harrows",
-      "localization_key": "cn_disc_harrows",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 6000.0,
-      "catalog_names": [
-        "Disc Harrows"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Grades de discos"
-      ]
-    },
-    {
-      "id": "fert_spread",
-      "name_pt": "Adubadora",
-      "name_en": "Fertilizer Spreader",
-      "localization_key": "cn_fertilizer_spreader",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 14500.0,
-      "catalog_names": [
-        "Fertilizer Spreader"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Adubadora",
-        "Distribuidor de fertilizante"
-      ]
-    },
-    {
-      "id": "forage_harv",
-      "name_pt": "Colheitadeira de forragem",
-      "name_en": "Forage Harvester",
-      "localization_key": "cn_forage_harvester",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 13500.0,
-      "catalog_names": [
-        "Forage Harvester"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Colheitadeira de forragem"
-      ]
-    },
-    {
-      "id": "planter",
-      "name_pt": "Semeadora",
-      "name_en": "Planter",
-      "localization_key": "cn_planter",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 8900.0,
-      "catalog_names": [
-        "Planter"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Plantadeira"
-      ]
-    },
-    {
-      "id": "sprayer",
-      "name_pt": "Pulverizador",
-      "name_en": "Sprayer",
-      "localization_key": "cn_sprayer",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 15000.0,
-      "catalog_names": [
-        "Sprayer"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Pulverizador"
-      ]
-    },
-    {
-      "id": "square_baler",
-      "name_pt": "Enfardadeira quadrada",
-      "name_en": "Square Baler",
-      "localization_key": "cn_square_baler",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 7900.0,
-      "catalog_names": [
-        "Square Baler"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Enfardadeira de fardos quadrados"
-      ]
-    },
-    {
-      "id": "tractor_au",
-      "name_pt": "Trator autônomo",
-      "name_en": "Autonomous Tractor",
-      "localization_key": "cn_autonomous_tractor",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 8900.0,
-      "catalog_names": [
-        "Autonomous Tractor"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Trator autônomo"
-      ]
-    },
-    {
-      "id": "tractor_c",
-      "name_pt": "Trator de esteiras",
-      "name_en": "Crawler Tractor",
-      "localization_key": "cn_crawler_tractor",
-      "package": "dlc_farm_machinery",
-      "mass_definition_kg": 25000.0,
-      "catalog_names": [
-        "Crawler Tractor"
-      ],
-      "catalog_dlc": "Farm Machinery",
-      "aliases": [
-        "Esteira de trator",
-        "Trator de esteiras"
-      ]
-    },
-    {
-      "id": "ffb_eut35",
-      "name_pt": "Feldbinder EUT",
-      "name_en": "Feldbinder EUT",
-      "localization_key": "Feldbinder EUT",
-      "package": "dlc_feldbinder",
-      "mass_definition_kg": 0.0001,
-      "catalog_names": [
-        "Feldbinder EUT"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Feldbinder EUT"
-      ]
-    },
-    {
-      "id": "ffb_kip60",
-      "name_pt": "Feldbinder KIP",
-      "name_en": "Feldbinder KIP",
-      "localization_key": "Feldbinder KIP",
-      "package": "dlc_feldbinder",
-      "mass_definition_kg": 0.0001,
-      "catalog_names": [
-        "Feldbinder KIP"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Feldbinder KIP"
-      ]
-    },
-    {
-      "id": "ffb_tsaadr22",
-      "name_pt": "Feldbinder TSA ADR",
-      "name_en": "Feldbinder TSA ADR",
-      "localization_key": "Feldbinder TSA ADR",
-      "package": "dlc_feldbinder",
-      "mass_definition_kg": 0.0001,
-      "catalog_names": [
-        "Feldbinder TSA ADR"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Feldbinder TSA ADR"
-      ]
-    },
-    {
-      "id": "ffb_tsalm32",
-      "name_pt": "Feldbinder TSA LM",
-      "name_en": "Feldbinder TSA LM",
-      "localization_key": "Feldbinder TSA LM",
-      "package": "dlc_feldbinder",
-      "mass_definition_kg": 0.0001,
-      "catalog_names": [
-        "Feldbinder TSA LM"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Feldbinder TSA LM"
-      ]
-    },
-    {
-      "id": "exc_craw",
-      "name_pt": "Escavadeira florestal sobre esteiras",
-      "name_en": "Forestry Crawler Excavator",
-      "localization_key": "cn_forestry_crawler_excavator",
-      "package": "dlc_forest_harvesting",
-      "mass_definition_kg": 17200.0,
-      "catalog_names": [
-        "Forestry Crawler Excavator"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Escavadeira florestal de esteiras"
-      ]
-    },
-    {
-      "id": "forwarder",
-      "name_pt": "Trator florestal autocarregável",
-      "name_en": "Forwarder",
-      "localization_key": "cn_forwarder",
-      "package": "dlc_forest_harvesting",
-      "mass_definition_kg": 20100.0,
-      "catalog_names": [
-        "Forwarder"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Trator florestal transportador"
-      ]
-    },
-    {
-      "id": "log_harvest",
-      "name_pt": "Colheitadeira florestal",
-      "name_en": "Log Harvester",
-      "localization_key": "cn_log_harvester",
-      "package": "dlc_forest_harvesting",
-      "mass_definition_kg": 22200.0,
-      "catalog_names": [
-        "Log Harvester"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Colheitadeira florestal"
-      ]
-    },
-    {
-      "id": "log_stacker",
-      "name_pt": "Empilhador de troncos",
-      "name_en": "Log Stacker",
-      "localization_key": "cn_log_stacker",
-      "package": "dlc_forest_harvesting",
-      "mass_definition_kg": 54000.0,
-      "catalog_names": [
-        "Log Stacker"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Empilhador de toras"
-      ]
-    },
-    {
-      "id": "mob_tr_winch",
-      "name_pt": "Guincho móvel",
-      "name_en": "Mobile Traction Winch",
-      "localization_key": "cn_mobile_traction_winch",
-      "package": "dlc_forest_harvesting",
-      "mass_definition_kg": 10700.0,
-      "catalog_names": [
-        "Mobile Traction Winch"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Guincho de tração móvel"
-      ]
-    },
-    {
-      "id": "mulcher",
-      "name_pt": "Triturador florestal",
-      "name_en": "Mulcher",
-      "localization_key": "cn_mulcher",
-      "package": "dlc_forest_harvesting",
-      "mass_definition_kg": 14800.0,
-      "catalog_names": [
-        "Mulcher"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Triturador florestal"
-      ]
-    },
-    {
-      "id": "skidder",
-      "name_pt": "Arrastador de toras",
-      "name_en": "Skidder",
-      "localization_key": "cn_skidder",
-      "package": "dlc_forest_harvesting",
-      "mass_definition_kg": 19600.0,
-      "catalog_names": [
-        "Skidder"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Trator florestal arrastador"
-      ]
-    },
-    {
-      "id": "wood_chipper",
-      "name_pt": "Picador de madeira",
-      "name_en": "Wood Chipper",
-      "localization_key": "cn_wood_chipper",
-      "package": "dlc_forest_harvesting",
-      "mass_definition_kg": 26600.0,
-      "catalog_names": [
-        "Wood Chipper"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Picador de madeira"
-      ]
-    },
-    {
-      "id": "asph_miller",
-      "name_pt": "Moedor de asfalto",
-      "name_en": "Asphalt Miller",
-      "localization_key": "cn_asph_miller",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 44050.0,
-      "catalog_names": [
-        "Asphalt Miller - AM 0880"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Fresadora de asfalto - AM 0880",
-        "Moedor de asfalto"
-      ]
-    },
-    {
-      "id": "cable_reel",
-      "name_pt": "Rolo de cabo industrial",
-      "name_en": "Industrial Cable Reel",
-      "localization_key": "cn_cable_reel",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 34520.0,
-      "catalog_names": [
-        "Industrial Cable Reel"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Bobina de cabo industrial",
-        "Rolo de cabo industrial"
-      ]
-    },
-    {
-      "id": "concr_beams",
-      "name_pt": "Vigas de concreto",
-      "name_en": "Concrete Beams",
-      "localization_key": "cn_concr_beams",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 51030.0,
-      "catalog_names": [
-        "Concrete Beams",
-        "Concrete Beams"
-      ],
-      "catalog_dlc": "Heavy Cargo Pack",
-      "aliases": [
-        "Vigas de concreto"
-      ]
-    },
-    {
-      "id": "dozer",
-      "name_pt": "Esteira de trator",
-      "name_en": "Dozer Crawl",
-      "localization_key": "cn_dozer",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 39010.0,
-      "catalog_names": [
-        "Dozer Crawl - Z35K"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Esteira de trator",
-        "Trator de esteiras"
-      ]
-    },
-    {
-      "id": "locomotive",
-      "name_pt": "Locomotiva Vossloh G6",
-      "name_en": "Locomotive Vossloh G6",
-      "localization_key": "cn_locomotive",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 61750.0,
-      "catalog_names": [
-        "Locomotive - Vossloh G6"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Locomotiva - Vossloh G6"
-      ]
-    },
-    {
-      "id": "metal_center",
-      "name_pt": "Centração de metal",
-      "name_en": "Metal Centring",
-      "localization_key": "cn_metal_center",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 28200.0,
-      "catalog_names": [
-        "Metal Centring"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Centração de metal",
-        "Escoramento metálico"
-      ]
-    },
-    {
-      "id": "mob_crusher",
-      "name_pt": "Triturador móvel",
-      "name_en": "Mobile Crusher",
-      "localization_key": "cn_mobile_crusher",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 40200.0,
-      "catalog_names": [
-        "Mobile Crusher"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Britador móvel"
-      ]
-    },
-    {
-      "id": "mob_screener",
-      "name_pt": "Peneira móvel",
-      "name_en": "Mobile Screener",
-      "localization_key": "cn_mobile_screener",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 39010.0,
-      "catalog_names": [
-        "Mobile Screener"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Peneira móvel"
-      ]
-    },
-    {
-      "id": "mob_stacker",
-      "name_pt": "Esteira móvel",
-      "name_en": "Mobile Stacker",
-      "localization_key": "cn_mobile_stacker",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 10800.0,
-      "catalog_names": [
-        "Mobile Stacker"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Empilhador móvel"
-      ]
-    },
-    {
-      "id": "mobile_crane",
-      "name_pt": "Guindaste móvel",
-      "name_en": "Mobile Crane",
-      "localization_key": "cn_mobile_crane",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 36150.0,
-      "catalog_names": [
-        "Mobile Crane - UTM SD-833"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Guindaste móvel - UTM SD-833"
-      ]
-    },
-    {
-      "id": "transformat",
-      "name_pt": "Transformador",
-      "name_en": "Transformer",
-      "localization_key": "cn_transformer",
-      "package": "dlc_heavy_cargo",
-      "mass_definition_kg": 47850.0,
-      "catalog_names": [
-        "Transformer - PK900"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Transformador - PK900"
-      ]
-    },
-    {
-      "id": "jcb_bhl4cx",
-      "name_pt": "Retroescavadeira JCB 4CX",
-      "name_en": "Backhoe Loader JCB 4CX",
-      "localization_key": "cn_backhoe_loader_jcb_4cx",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 8380.0,
-      "catalog_names": [
-        "Backhoe Loader JCB 4CX"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Retroescavadeira JCB 4CX"
-      ]
-    },
-    {
-      "id": "jcb_dmp6t2",
-      "name_pt": "Basculante de obra JCB 6T-2",
-      "name_en": "Site Dumper JCB 6T-2",
-      "localization_key": "cn_site_dumper_jcb_6t2",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 5000.0,
-      "catalog_names": [
-        "Site Dumper JCB 6T-2"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Dumper de obra JCB 6T-2"
-      ]
-    },
-    {
-      "id": "jcb_dmphtd5e",
-      "name_pt": "Caçamba elétrica JCB HTD-5E",
-      "name_en": "Electric Dumpster JCB HTD-5E",
-      "localization_key": "cn_dumpster_jcb_htd5e",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 500.0,
-      "catalog_names": [
-        "Electric Dumpster JCB HTD-5E"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Dumper elétrico JCB HTD-5E"
-      ]
-    },
-    {
-      "id": "jcb_exc245xr",
-      "name_pt": "Escavadeira JCB 245XR",
-      "name_en": "Excavator JCB 245XR",
-      "localization_key": "cn_excavator_jcb_245xr",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 28000.0,
-      "catalog_names": [
-        "Excavator JCB 245XR"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Escavadeira JCB 245XR"
-      ]
-    },
-    {
-      "id": "jcb_ft4220",
-      "name_pt": "Trator JCB Fastrac 4220",
-      "name_en": "Tractor JCB Fastrac 4220",
-      "localization_key": "cn_tractor_jcb_fastrac_4220",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 9240.0,
-      "catalog_names": [
-        "Tractor JCB Fastrac 4220"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Trator JCB Fastrac 4220"
-      ]
-    },
-    {
-      "id": "jcb_g100rs",
-      "name_pt": "Geradores compactos JCB G100RS",
-      "name_en": "Compact Generators JCB G100RS",
-      "localization_key": "cn_compact_generators_jcb_g100rs",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 2800.0,
-      "catalog_names": [
-        "Compact Generators JCB G100RS"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Geradores compactos JCB G100RS"
-      ]
-    },
-    {
-      "id": "jcb_mexc19ce",
-      "name_pt": "Miniescavadeira Elétrica JCB 19C-E",
-      "name_en": "Electric Mini Excavator JCB 19C-E",
-      "localization_key": "cn_excavator_jcb_19ce",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 1900.0,
-      "catalog_names": [
-        "Electric Mini Excavator JCB 19C-E"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Mini escavadeira elétrica JCB 19C-E"
-      ]
-    },
-    {
-      "id": "jcb_pw125qe",
-      "name_pt": "Gerador JCB 1.25QE",
-      "name_en": "Powerpack JCB 1.25QE",
-      "localization_key": "cn_powerpack_jcb_125qe",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 530.0,
-      "catalog_names": [
-        "Powerpack JCB 1.25QE"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Powerpack JCB 1.25QE"
-      ]
-    },
-    {
-      "id": "jcb_th540180",
-      "name_pt": "Manipulador telescópico JCB 540-180",
-      "name_en": "Telescopic Handler JCB 540-180",
-      "localization_key": "cn_telescopic_handler_jcb_540_180",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 11380.0,
-      "catalog_names": [
-        "Telescopic Handler JCB 540-180"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Manipulador telescópico JCB 540-180"
-      ]
-    },
-    {
-      "id": "jcb_wload457",
-      "name_pt": "Pá-carregadeira JCB 457",
-      "name_en": "Wheel Loader JCB 457",
-      "localization_key": "cn_wheel_loader_jcb_457",
-      "package": "dlc_jcb",
-      "mass_definition_kg": 20500.0,
-      "catalog_names": [
-        "Wheel Loader JCB 457"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Pá carregadeira JCB 457"
-      ]
-    },
-    {
-      "id": "krone_box",
-      "name_pt": "Krone Box Liner",
-      "name_en": "Krone Box Liner",
-      "localization_key": "tn_krone_boxliner",
-      "package": "dlc_krone",
-      "mass_definition_kg": 108.8,
-      "catalog_names": [
-        "Krone Box Liner"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Krone Box Liner"
-      ]
-    },
-    {
-      "id": "krone_cool",
-      "name_pt": "Krone Cool Liner",
-      "name_en": "Krone Cool Liner",
-      "localization_key": "tn_krone_coolliner",
-      "package": "dlc_krone",
-      "mass_definition_kg": 0.0001,
-      "catalog_names": [
-        "Krone Cool Liner"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Krone Cool Liner"
-      ]
-    },
-    {
-      "id": "krone_profi",
-      "name_pt": "Krone Profi Liner",
-      "name_en": "Krone Profi Liner",
-      "localization_key": "tn_krone_profiliner",
-      "package": "dlc_krone",
-      "mass_definition_kg": 0.0001,
-      "catalog_names": [
-        "Krone Profi Liner"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Krone Profi Liner"
-      ]
-    },
-    {
-      "id": "krone_profib",
-      "name_pt": "Krone Profi Liner Building",
-      "name_en": "Krone Profi Liner Building",
-      "localization_key": "tn_krone_profiliner_bm",
-      "package": "dlc_krone",
-      "mass_definition_kg": 0.0001,
-      "catalog_names": [
-        "Krone Profi Liner Building"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Krone Profi Liner Building"
-      ]
-    },
-    {
-      "id": "kr_bigm450",
-      "name_pt": "Segadora condicionadora Krone BiG M 450",
-      "name_en": "Mower Conditioner Krone BiG M 450",
-      "localization_key": "cn_mower_conditioner_krone_bigm450",
-      "package": "dlc_krone_agriculture",
-      "mass_definition_kg": 15500.0,
-      "catalog_names": [
-        "Mower Conditioner Krone BiG M 45",
-        "Mower Conditioner Krone BiG M 450"
-      ],
-      "catalog_dlc": null,
-      "aliases": []
-    },
-    {
-      "id": "kr_bigp1290",
-      "name_pt": "Enfardadeira quadradas Krone BiG Pack 1290 HDC VC",
-      "name_en": "Square Baler Krone BiG Pack 1290 HDP VC",
-      "localization_key": "cn_square_baler_krone_bigp1290",
-      "package": "dlc_krone_agriculture",
-      "mass_definition_kg": 10200.0,
-      "catalog_names": [
-        "Square Baler Krone BiG Pack 1290 HDP VC"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Enfardadeira de fardos quadrados Krone BiG Pack 1290 HDP VC",
-        "Enfardadeira quadradas Krone BiG Pack 1290 HDC VC"
-      ]
-    },
-    {
-      "id": "kr_bigx1180",
-      "name_pt": "Colheitadeira de forragem Krone BiG X 1180",
-      "name_en": "Forage Harvester Krone BiG X 1180",
-      "localization_key": "cn_forage_harvester_krone_bigx1180",
-      "package": "dlc_krone_agriculture",
-      "mass_definition_kg": 17100.0,
-      "catalog_names": [
-        "Forage Harvester Krone BiG X 1180"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Colheitadeira de forragem Krone BiG X 1180"
-      ]
-    },
-    {
-      "id": "kr_ecb880cv",
-      "name_pt": "Cortadores de grama Krone EasyCut B 880 CV",
-      "name_en": "Disk Mower Krone EasyCut B 880 CV",
-      "localization_key": "cn_disk_mower_krone_ecb880cv",
-      "package": "dlc_krone_agriculture",
-      "mass_definition_kg": 2950.0,
-      "catalog_names": [
-        "Disk Mower Krone EasyCut B 880 CV"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Segadeira de discos Krone EasyCut B 880 CV"
-      ]
-    },
-    {
-      "id": "kr_gx520",
-      "name_pt": "Vagão Krone GX 520",
-      "name_en": "Wagon Krone GX 520",
-      "localization_key": "cn_wagon_krone_gx520",
-      "package": "dlc_krone_agriculture",
-      "mass_definition_kg": 10100.0,
-      "catalog_names": [
-        "Wagon Krone GX 520"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Vagão Krone GX 520",
-        "Wagon Krone GX 520"
-      ]
-    },
-    {
-      "id": "kr_stc1370",
-      "name_pt": "Ancinhos rotativos Krone Swadro TC 1370",
-      "name_en": "Rotary Rakes Krone Swadro TC 1370",
-      "localization_key": "cn_rotary_rakes_krone_stc1370",
-      "package": "dlc_krone_agriculture",
-      "mass_definition_kg": 4850.0,
-      "catalog_names": [
-        "Rotary Rakes Krone Swadro TC 1370"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Enleiradores rotativos Krone Swadro TC 1370"
-      ]
-    },
-    {
-      "id": "kr_vpv190xc",
-      "name_pt": "Enfardadeira redonda Krone VariPack V 190 XC",
-      "name_en": "Round Baler Krone VariPack V 190 XC",
-      "localization_key": "cn_round_baler_krone_vpv190xc",
-      "package": "dlc_krone_agriculture",
-      "mass_definition_kg": 4100.0,
-      "catalog_names": [
-        "Round Baler Krone VariPack V 190 XC"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Enfardadeira de fardos redondos Krone VariPack V 190 XC"
-      ]
-    },
-    {
-      "id": "art_dumper",
-      "name_pt": "Caminhão articulado",
-      "name_en": "Articulated Hauler",
-      "localization_key": "cn_articulated_hauler",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 43998.5,
-      "catalog_names": [],
-      "catalog_dlc": null,
-      "aliases": []
-    },
-    {
-      "id": "boiler_parts",
-      "name_pt": "Peça de uma caldeira",
-      "name_en": "Boiler Part",
-      "localization_key": "cn_boiler_parts",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 45000.0,
-      "catalog_names": [
-        "Boiler Part"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Peça de caldeira"
-      ]
-    },
-    {
-      "id": "condensator",
-      "name_pt": "Condensador industrial",
-      "name_en": "Industrial Condenser",
-      "localization_key": "cn_condensator",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 60000.0,
-      "catalog_names": [
-        "Industrial Condenser"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Condensador industrial"
-      ]
-    },
-    {
-      "id": "czl_es1000",
-      "name_pt": "Locomotiva CZ LOKO EffiShunter 1000",
-      "name_en": "Locomotive CZ LOKO EffiShunter 1000",
-      "localization_key": "cn_locomotive_czloko_es1000",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 80000.0,
-      "catalog_names": [
-        "Locomotive CZ LOKO EffiShunter 1000"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Locomotiva CZ LOKO EffiShunter 1000"
-      ]
-    },
-    {
-      "id": "dumper",
-      "name_pt": "Chassis de Caminhão de Mineração",
-      "name_en": "Haul Truck Chassis",
-      "localization_key": "cn_haul_truck",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 55000.0,
-      "catalog_names": [
-        "Haul Truck Chassis"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Chassi de caminhão fora de estrada"
-      ]
-    },
-    {
-      "id": "dumper_tire",
-      "name_pt": "Pneus gigantes",
-      "name_en": "Huge Tyres",
-      "localization_key": "cn_huge_tire",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 20000.0,
-      "catalog_names": [
-        "Huge Tyres"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Pneus gigantes"
-      ]
-    },
-    {
-      "id": "ex_bucket",
-      "name_pt": "Balde para Escavadeira",
-      "name_en": "Excavator Bucket",
-      "localization_key": "cn_excavator_bucket",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 25000.0,
-      "catalog_names": [
-        "Excavator Bucket"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Caçamba de escavadeira"
-      ]
-    },
-    {
-      "id": "heat_exch",
-      "name_pt": "Trocador de Calor",
-      "name_en": "Heat Exchanger",
-      "localization_key": "cn_heat_exchanger",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 70000.0,
-      "catalog_names": [
-        "Heat Exchanger"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Trocador de calor"
-      ]
-    },
-    {
-      "id": "lattice",
-      "name_pt": "Escadaria para Construção",
-      "name_en": "Construction Staircase",
-      "localization_key": "cn_construction_staircase",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 50000.0,
-      "catalog_names": [
-        "Construction Staircase"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Escadaria de construção"
-      ]
-    },
-    {
-      "id": "load_un",
-      "name_pt": "Carregadeira subterrânea",
-      "name_en": "Underground Loader",
-      "localization_key": "cn_underground_loader",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 54400.0,
-      "catalog_names": [
-        "Underground Loader"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Carregadeira subterrânea"
-      ]
-    },
-    {
-      "id": "mystery_box",
-      "name_pt": "Peça gigante secreta",
-      "name_en": "Massive Tech Part",
-      "localization_key": "cn_mystery_box",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 44000.0,
-      "catalog_names": [
-        "Massive Tech Part"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Peça tecnológica de grande porte"
-      ]
-    },
-    {
-      "id": "mystery_cyl",
-      "name_pt": "Dispositivo high-tech",
-      "name_en": "High-Tech Device",
-      "localization_key": "cn_mystery_cyl",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 45000.0,
-      "catalog_names": [
-        "High-Tech Device"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Dispositivo de alta tecnologia"
-      ]
-    },
-    {
-      "id": "pilot_boat",
-      "name_pt": "Barco rebocador",
-      "name_en": "Service Boat",
-      "localization_key": "cn_pilot_boat",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 25000.0,
-      "catalog_names": [
-        "Service Boat"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Barco de serviço"
-      ]
-    },
-    {
-      "id": "silo",
-      "name_pt": "Silo gigante",
-      "name_en": "Giant Silo",
-      "localization_key": "cn_silo",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 40000.0,
-      "catalog_names": [
-        "Giant Silo"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Silo gigante"
-      ]
-    },
-    {
-      "id": "tank",
-      "name_pt": "Tanque reservatório grande",
-      "name_en": "Large Reservoir Tank",
-      "localization_key": "cn_ovs_tank",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 35000.0,
-      "catalog_names": [],
-      "catalog_dlc": null,
-      "aliases": []
-    },
-    {
-      "id": "wagon",
-      "name_pt": "Vagão",
-      "name_en": "Railcar",
-      "localization_key": "cn_wagon",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 39000.0,
-      "catalog_names": [],
-      "catalog_dlc": null,
-      "aliases": []
-    },
-    {
-      "id": "windblade",
-      "name_pt": "Pá de Turbina Aeólica",
-      "name_en": "Wind Turbine Blade",
-      "localization_key": "cn_windblade",
-      "package": "dlc_oversize",
-      "mass_definition_kg": 5500.0,
-      "catalog_names": [
-        "Wind Turbine Blade"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Pá de turbina eólica"
-      ]
-    },
-    {
-      "id": "aircond",
-      "name_pt": "Condicionadores de ar",
-      "name_en": "Air Conditioners",
-      "localization_key": "cn_aircond",
-      "package": "dlc_trailers",
-      "mass_definition_kg": 2750.0,
-      "catalog_names": [
-        "Air Conditioners",
-        "Air Conditioners"
-      ],
-      "catalog_dlc": "High Power Cargo Pack",
-      "aliases": [
-        "Ar-condicionados"
-      ]
-    },
-    {
-      "id": "driller",
-      "name_pt": "Perfuratriz D-50",
-      "name_en": "Driller D-50",
-      "localization_key": "cn_driller",
-      "package": "dlc_trailers",
-      "mass_definition_kg": 8500.0,
-      "catalog_names": [
-        "Driller - D-50"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Perfuratriz - D-50"
-      ]
-    },
-    {
-      "id": "helicopter",
-      "name_pt": "Helicóptero",
-      "name_en": "Helicopter",
-      "localization_key": "cn_helicopter",
-      "package": "dlc_trailers",
-      "mass_definition_kg": 3500.0,
-      "catalog_names": [
-        "Helicopter - 1808TX"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Helicóptero - 1808TX"
-      ]
-    },
-    {
-      "id": "roller",
-      "name_pt": "Rolo compressor",
-      "name_en": "Roller",
-      "localization_key": "cn_roller",
-      "package": "dlc_trailers",
-      "mass_definition_kg": 8500.0,
-      "catalog_names": [
-        "Roller - DYNA CC-2200"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Rolo compactador - DYNA CC-2200"
-      ]
-    },
-    {
-      "id": "tracks",
-      "name_pt": "Esteiras",
-      "name_en": "Tracks",
-      "localization_key": "cn_tracks",
-      "package": "dlc_trailers",
-      "mass_definition_kg": 11300.0,
-      "catalog_names": [
-        "Tracks"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Faixas"
-      ]
-    },
-    {
-      "id": "tractor",
-      "name_pt": "Trator de esteiras",
-      "name_en": "Crawler Tractor",
-      "localization_key": "cn_rstractor",
-      "package": "dlc_trailers",
-      "mass_definition_kg": 13400.0,
-      "catalog_names": [
-        "Crawler Tractor"
-      ],
-      "catalog_dlc": "High Power Cargo Pack",
-      "aliases": [
-        "Esteira de trator",
-        "Trator de esteiras"
-      ]
-    },
-    {
-      "id": "tube",
-      "name_pt": "Peças para gasoduto",
-      "name_en": "Gas Pipeline Parts",
-      "localization_key": "cn_tube",
-      "package": "dlc_trailers",
-      "mass_definition_kg": 21800.0,
-      "catalog_names": [
-        "Gas Pipeline Parts"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Peças de gasoduto"
-      ]
-    },
-    {
-      "id": "yacht",
-      "name_pt": "Iate",
-      "name_en": "Yacht",
-      "localization_key": "cn_yacht",
-      "package": "dlc_trailers",
-      "mass_definition_kg": 6500.0,
-      "catalog_names": [
-        "Yacht"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Iate"
-      ]
-    },
-    {
-      "id": "vol_ew240emh",
-      "name_pt": "Escavadeira Volvo EW240E MH",
-      "name_en": "Excavator Volvo EW240E MH",
-      "localization_key": "cn_excavator_volvo_ew240emh",
-      "package": "dlc_volvo_construction",
-      "mass_definition_kg": 26000.0,
-      "catalog_names": [
-        "Excavator Volvo EW240E MH"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Escavadeira Volvo EW240E MH"
-      ]
-    },
-    {
-      "id": "volvo_a25g",
-      "name_pt": "Caminhão articulado Volvo A25G",
-      "name_en": "Articulated Hauler Volvo A25G",
-      "localization_key": "cn_articulated_hauler_volvo_a25g",
-      "package": "dlc_volvo_construction",
-      "mass_definition_kg": 25000.0,
-      "catalog_names": [
-        "Articulated Hauler Volvo A25G"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Caminhão articulado Volvo A25G"
-      ]
-    },
-    {
-      "id": "volvo_bucket",
-      "name_pt": "Caçamba Volvo SPN P T SEG",
-      "name_en": "Rock Bucket Volvo SPN P T SEG",
-      "localization_key": "cn_bucket_volvo_spn_p_t_seg",
-      "package": "dlc_volvo_construction",
-      "mass_definition_kg": 3600.0,
-      "catalog_names": [
-        "Rock Bucket Volvo SPN P T SEG"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Caçamba para rocha Volvo SPN P T SEG"
-      ]
-    },
-    {
-      "id": "volvo_ec220e",
-      "name_pt": "Escavadeira Volvo EC220E",
-      "name_en": "Excavator Volvo EC220E",
-      "localization_key": "cn_excavator_volvo_ec220e",
-      "package": "dlc_volvo_construction",
-      "mass_definition_kg": 20470.0,
-      "catalog_names": [
-        "Excavator Volvo EC220E"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Escavadeira Volvo EC220E"
-      ]
-    },
-    {
-      "id": "volvo_l250h",
-      "name_pt": "Pá-carregadeira Volvo L250H",
-      "name_en": "Wheel Loader Volvo L250H",
-      "localization_key": "cn_wheel_loader_volvo_l250h",
-      "package": "dlc_volvo_construction",
-      "mass_definition_kg": 35300.0,
-      "catalog_names": [
-        "Wheel Loader Volvo L250H"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Pá carregadeira Volvo L250H"
-      ]
-    },
-    {
-      "id": "volvo_rims",
-      "name_pt": "Rodas Volvo",
-      "name_en": "Wheels with Volvo Rims",
-      "localization_key": "cn_wheels_with_volvo_rims",
-      "package": "dlc_volvo_construction",
-      "mass_definition_kg": 2300.0,
-      "catalog_names": [
-        "Wheels with Volvo Rims"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Rodas com aros Volvo"
-      ]
-    },
-    {
-      "id": "volvo_sd160b",
-      "name_pt": "Compactador Volvo SD160B",
-      "name_en": "Compactor Volvo SD160B",
-      "localization_key": "cn_compactor_volvo_sd160b",
-      "package": "dlc_volvo_construction",
-      "mass_definition_kg": 16691.0,
-      "catalog_names": [
-        "Compactor Volvo SD160B"
-      ],
-      "catalog_dlc": null,
-      "aliases": [
-        "Compactador Volvo SD160B"
+        "Mudas jovens",
+        "Mudas de plantas"
       ]
     }
   ]
