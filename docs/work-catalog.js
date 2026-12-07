@@ -1,7 +1,7 @@
 (()=>{
   const CATALOG_URL='ets2-official-cargos.json?v=scs-2027-20261206';
   const GRID='workCatalogGrid',STATUS='workCatalogStatus';
-  let items=[],visible=80,query='',catalogTotal=0,passengerCount=0;
+  let items=[],visible=80,completionFilter='all',query='',catalogTotal=0,passengerCount=0;
 
   const clean=v=>String(v||'').trim();
   const norm=v=>clean(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -39,7 +39,7 @@
   function injectStyle(){
     if(document.getElementById('gatFullCargoCatalogStyle'))return;
     const s=document.createElement('style');s.id='gatFullCargoCatalogStyle';s.textContent=`
-.full-cargo-toolbar{display:flex;align-items:center;gap:10px;margin:14px 0 16px}.full-cargo-search{flex:1;min-width:0;border:1px solid #27445d;border-radius:11px;background:#09131d;color:#eef7ff;padding:11px 13px;font:700 11px/1.2 "Segoe UI",sans-serif;outline:none}.full-cargo-search:focus{border-color:#3187c2;box-shadow:0 0 0 3px rgba(49,135,194,.12)}.full-cargo-count{white-space:nowrap;color:#7893a9;font-size:10px;font-weight:800}.full-cargo-live{margin:12px 0 16px;border:1px solid #24628f;border-radius:14px;background:linear-gradient(135deg,#0a1a27,#081119);padding:14px 16px;display:none}.full-cargo-live.show{display:block}.full-cargo-live.match{border-color:#21855c}.full-cargo-live-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.full-cargo-live-head b{font-size:10px;color:#79c9ff;letter-spacing:.05em}.full-cargo-live-head span{font-size:9px;color:#62e5b0;font-weight:900}.full-cargo-live-name{font-size:18px;color:#fff;font-weight:950;margin:7px 0 4px}.full-cargo-live-route{font-size:10px;color:#8499ad}.full-cargo-live-result{margin-top:10px;padding-top:10px;border-top:1px solid #17344a;font-size:10px;color:#89a0b4}.full-cargo-live.match .full-cargo-live-result{color:#68e2ad}.full-cargo-card.current{outline:2px solid #2b9a68;box-shadow:0 0 0 3px rgba(43,154,104,.12)}.full-cargo-card .cargo-body small{display:flex;gap:6px;flex-wrap:wrap}.full-cargo-card .cargo-body h3{font-size:13px;line-height:1.3}.cargo-dlc{color:#80a9c8}.cargo-weight{color:#8298aa}.full-cargo-more{grid-column:1/-1;display:flex;justify-content:center;padding:12px}.full-cargo-more button{border:1px solid #2a5d80;border-radius:9px;background:#0d2232;color:#7fc9ff;padding:10px 16px;font-size:10px;font-weight:900;cursor:pointer}.full-cargo-empty{grid-column:1/-1;padding:22px;border:1px dashed #294052;border-radius:12px;color:#7890a6;text-align:center;font-size:11px}@media(max-width:700px){.full-cargo-toolbar{align-items:stretch;flex-direction:column}.full-cargo-count{padding-left:2px}}
+.full-cargo-toolbar{display:flex;align-items:center;gap:10px;margin:14px 0 16px}.full-cargo-search{flex:1;min-width:0;border:1px solid #27445d;border-radius:11px;background:#09131d;color:#eef7ff;padding:11px 13px;font:700 11px/1.2 "Segoe UI",sans-serif;outline:none}.full-cargo-search:focus{border-color:#3187c2;box-shadow:0 0 0 3px rgba(49,135,194,.12)}.full-cargo-filter{border:1px solid #27445d;border-radius:11px;background:#09131d;color:#eef7ff;padding:11px 13px;font:700 11px/1.2 "Segoe UI",sans-serif;max-width:100%}.full-cargo-filter:focus-visible{outline:2px solid #3187c2;outline-offset:2px}.full-cargo-count{white-space:nowrap;color:#7893a9;font-size:10px;font-weight:800}.full-cargo-live{margin:12px 0 16px;border:1px solid #24628f;border-radius:14px;background:linear-gradient(135deg,#0a1a27,#081119);padding:14px 16px;display:none}.full-cargo-live.show{display:block}.full-cargo-live.match{border-color:#21855c}.full-cargo-live-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.full-cargo-live-head b{font-size:10px;color:#79c9ff;letter-spacing:.05em}.full-cargo-live-head span{font-size:9px;color:#62e5b0;font-weight:900}.full-cargo-live-name{font-size:18px;color:#fff;font-weight:950;margin:7px 0 4px}.full-cargo-live-route{font-size:10px;color:#8499ad}.full-cargo-live-result{margin-top:10px;padding-top:10px;border-top:1px solid #17344a;font-size:10px;color:#89a0b4}.full-cargo-live.match .full-cargo-live-result{color:#68e2ad}.full-cargo-card.current{outline:2px solid #2b9a68;box-shadow:0 0 0 3px rgba(43,154,104,.12)}.full-cargo-card .cargo-body small{display:flex;gap:6px;flex-wrap:wrap}.full-cargo-card .cargo-body h3{font-size:13px;line-height:1.3}.cargo-dlc{color:#80a9c8}.cargo-weight{color:#8298aa}.full-cargo-more{grid-column:1/-1;display:flex;justify-content:center;padding:12px}.full-cargo-more button{border:1px solid #2a5d80;border-radius:9px;background:#0d2232;color:#7fc9ff;padding:10px 16px;font-size:10px;font-weight:900;cursor:pointer}.full-cargo-empty{grid-column:1/-1;padding:22px;border:1px dashed #294052;border-radius:12px;color:#7890a6;text-align:center;font-size:11px}@media(max-width:700px){.full-cargo-toolbar{align-items:stretch;flex-direction:column}.full-cargo-count{padding-left:2px}}
 `;
     document.head.appendChild(s);
   }
@@ -67,8 +67,9 @@
     const section=document.querySelector('.work-catalog-section'),grid=document.getElementById(GRID);if(!section||!grid)return;
     let bar=document.getElementById('fullCargoToolbar');if(bar)return;
     bar=document.createElement('div');bar.id='fullCargoToolbar';bar.className='full-cargo-toolbar';
-    bar.innerHTML='<input id="fullCargoSearch" class="full-cargo-search" type="search" autocomplete="off" placeholder="Pesquisar carga em português..." aria-label="Pesquisar todas as cargas do ETS2"><span id="fullCargoCount" class="full-cargo-count"></span>';
+    bar.innerHTML='<input id="fullCargoSearch" class="full-cargo-search" type="search" autocomplete="off" placeholder="Pesquisar carga em português..." aria-label="Pesquisar todas as cargas do ETS2"><select id="fullCargoFilter" class="full-cargo-filter" aria-label="Filtrar cargas por conclusão"><option value="all">Todas as cargas</option><option value="completed">Completas</option><option value="incomplete">Não completas</option></select><span id="fullCargoCount" class="full-cargo-count"></span>';
     grid.insertAdjacentElement('beforebegin',bar);
+    const filter=document.getElementById('fullCargoFilter');filter.value=completionFilter;filter.addEventListener('change',()=>{completionFilter=filter.value;visible=80;render()});
     const input=document.getElementById('fullCargoSearch');input.addEventListener('input',()=>{query=input.value;visible=80;render()});
   }
 
@@ -104,7 +105,10 @@
     return out.sort((a,b)=>a.namePt.localeCompare(b.namePt,'pt-BR',{sensitivity:'base'}));
   }
 
-  function filtered(){const qn=norm(query);if(!qn)return items;return items.filter(x=>norm(x.namePt+' '+x.name+' '+(x.aliases||[]).join(' ')+' '+x.cargoIds.join(' ')+' '+x.dlc+' '+dlcPt(x.dlc)+' '+x.title+' '+x.category).includes(qn))}
+  function filtered(){
+    const qn=norm(query),done=window.GatCargoCompletion?.completedIds()||new Set();
+    return items.filter(x=>(completionFilter==='all'||(completionFilter==='completed'?done.has(x.id):!done.has(x.id)))&&(!qn||norm(x.namePt+' '+x.name+' '+(x.aliases||[]).join(' ')+' '+x.cargoIds.join(' ')+' '+x.dlc+' '+dlcPt(x.dlc)+' '+x.title+' '+x.category).includes(qn)));
+  }
 
   function officialUnitMass(item){
     const variants=item.cargoVariants||[];if(!variants.length)return '';
@@ -114,8 +118,8 @@
 
   function render(){
     const root=document.getElementById(GRID);if(!root)return;ensureToolbar();const rows=filtered(),show=rows.slice(0,visible),liveName=liveCargo(currentLive()),liveNorm=norm(liveName);root.textContent='';
-    const count=document.getElementById('fullCargoCount');if(count)count.textContent=(query?rows.length+' encontradas • ':'')+(catalogTotal||items.length)+' cargas + '+passengerCount+' serviços de passageiros';
-    if(!show.length){root.innerHTML='<div class="full-cargo-empty">Nenhuma carga encontrada com essa pesquisa.</div>';renderLive();return}
+    const count=document.getElementById('fullCargoCount');if(count)count.textContent=(query||completionFilter!=='all'?rows.length+' encontradas • ':'')+(catalogTotal||items.length)+' cargas + '+passengerCount+' serviços de passageiros';
+    if(!show.length){root.innerHTML='<div class="full-cargo-empty">Nenhuma carga encontrada com essa busca e filtro.</div>';renderLive();return}
     show.forEach((item,index)=>{const current=exactMatch(liveName,currentLive())?.id===item.id;const card=document.createElement('article');card.className='cargo-card full-cargo-card'+(current?' current':'');card.dataset.cargoKey=item.id;card.dataset.cargoIds=JSON.stringify(item.cargoIds);card.dataset.cargoAliases=JSON.stringify(item.aliases);card.dataset.cargoVariantWeight=item.weight;card.title=(item.passenger?'Serviço oficial do DLC Coaches: ':'Nome oficial SCS: ')+item.name;card.innerHTML='<div class="cargo-visual"><span class="cargo-number">#'+String(index+1).padStart(3,'0')+'</span><span class="cargo-state">'+(item.passenger?'COACHES':'OFICIAL')+'</span><span class="cargo-icon">'+(item.passenger?'🚌':'🚚')+'</span></div><div class="cargo-body"><small>'+(item.dlc?'<span class="cargo-dlc">'+esc(dlcPt(item.dlc))+'</span>':'<span class="cargo-dlc">Jogo base / oficial</span>')+(officialUnitMass(item)?'<span class="cargo-weight">• '+esc(officialUnitMass(item))+'</span>':item.weight?'<span class="cargo-weight">• '+esc(item.weight)+' t</span>':'')+'</small><h3>'+esc(item.namePt)+'</h3><div class="cargo-meta"><span>'+(item.passenger?'TRANSPORTE DE PASSAGEIROS':'CARGA REAL ETS2')+'</span><span>'+(item.passenger?'CÓDIGO DE TELEMETRIA PENDENTE':'CATÁLOGO EM PORTUGUÊS')+'</span></div></div>';root.appendChild(card)});
     if(rows.length>show.length){const more=document.createElement('div');more.className='full-cargo-more';more.innerHTML='<button type="button">MOSTRAR MAIS ('+(rows.length-show.length)+')</button>';more.querySelector('button').onclick=()=>{visible+=80;render()};root.appendChild(more)}
     renderLive();
@@ -127,6 +131,7 @@
     catch(_){items=[];catalogTotal=0;patchCopy(0);if(status)status.textContent='Não foi possível carregar o catálogo oficial agora.';render()}
   }
 
+  window.addEventListener('gat-cargo-completion-change',()=>{visible=80;render()});
   document.addEventListener('DOMContentLoaded',load);
   window.addEventListener('gat-account-change',()=>setTimeout(()=>{patchCopy(catalogTotal||items.length);render()},300));
   setInterval(()=>{if(items.length){patchCopy(catalogTotal||items.length);renderLive()}},1000);

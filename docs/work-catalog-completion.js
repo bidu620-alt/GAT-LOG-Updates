@@ -229,10 +229,15 @@
     if(description&&description.textContent!==detail)description.textContent=detail;
   }
 
+  let completionKey='';
+  window.GatCargoCompletion={completedIds:()=>completedCatalogIds(GatCargoIdentity.getCatalog(),history())};
+
   function apply(){
     if(applying)return;applying=true;
     try{
       ensureStyle();expandVariants();const all=GatCargoIdentity.getCatalog();const done=completedCatalogIds(all,history());updateCollectionCounter(all,done);
+      const key=(currentProfile()?'ready:':'loading:')+[...done].sort().join('|');
+      if(key!==completionKey){completionKey=key;window.dispatchEvent(new Event('gat-cargo-completion-change'))}
       document.querySelectorAll('#workCatalogGrid .full-cargo-card').forEach(card=>{
         cleanMeta(card);const completed=done.has(card.dataset.cargoKey);card.classList.toggle('catalog-completed',completed);applyThumb(card);
         const state=card.querySelector('.cargo-state');const current=card.classList.contains('current');const desired=current?'CARGA ATUAL':(completed?'✓ CONCLUÍDA':'OFICIAL');if(state&&state.textContent!==desired)state.textContent=desired;
