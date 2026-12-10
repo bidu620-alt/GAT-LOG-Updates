@@ -360,7 +360,7 @@ internal sealed partial class MainForm : Form
 		internal static extern int SetWindowLong(IntPtr hWnd, int nIndex, int dwNewLong);
 	}
 
-	private const string CurrentVersion = "1.0.68.42";
+	private const string CurrentVersion = "1.0.68.43";
     private readonly System.Threading.SemaphoreSlim _centralPacketGate = new System.Threading.SemaphoreSlim(1, 1);
     private string _lastTerminalPacketKey = "";
 
@@ -756,7 +756,7 @@ internal sealed partial class MainForm : Form
 
 	public MainForm()
 	{
-		Text = "BIDULOG TELEMETRIA 1.0.68.42";
+		Text = "BIDULOG TELEMETRIA 1.0.68.43";
 		StartPosition = FormStartPosition.CenterScreen;
 		MinimumSize = new System.Drawing.Size(900, 700);
 		Size = new System.Drawing.Size(940, 740);
@@ -1118,7 +1118,7 @@ internal sealed partial class MainForm : Form
 		Controls.Add(btnUpdate);
 		lblVersion = new System.Windows.Forms.Label
 		{
-			Text = "Cliente 1.0.68.42",
+			Text = "Cliente 1.0.68.43",
 			AutoSize = true,
 			ForeColor = System.Drawing.Color.FromArgb(105, 118, 136),
 			Anchor = (AnchorStyles.Bottom | AnchorStyles.Right),
@@ -3364,7 +3364,7 @@ internal sealed partial class MainForm : Form
 		_hubAccountCard041 = source.OfType<ModernCard>().FirstOrDefault((ModernCard x) => x.Caption == "CONTA BIDULOG");
 		_hubServerCard041 = source.OfType<ModernCard>().FirstOrDefault((ModernCard x) => (x.Caption ?? "").StartsWith("COMBOIO / SERVIDOR"));
 		Controls.Clear();
-		Text = "BIDULOG TELEMETRIA 1.0.68.42";
+		Text = "BIDULOG TELEMETRIA 1.0.68.43";
 		MinimumSize = new System.Drawing.Size(740, 500);
 		AutoScaleMode = AutoScaleMode.Dpi;
 		System.Drawing.Rectangle workingArea = Screen.FromControl(this).WorkingArea;
@@ -3398,7 +3398,7 @@ internal sealed partial class MainForm : Form
 		tableLayoutPanel.Controls.Add(new System.Windows.Forms.Label
 		{
 			Dock = DockStyle.Fill,
-			Text = "BIDULOG ETS2  •  Cliente 1.0.68.42  •  conexão que move distâncias",
+			Text = "BIDULOG ETS2  •  Cliente 1.0.68.43  •  conexão que move distâncias",
 			Padding = new Padding(20, 0, 0, 0),
 			TextAlign = ContentAlignment.MiddleLeft,
 			ForeColor = System.Drawing.Color.FromArgb(104, 128, 155),
@@ -4560,7 +4560,7 @@ internal sealed partial class MainForm : Form
 		_hubDashBusy041 = true;
 		try
 		{
-			await DashJs041("window.gatDashPushTelemetry(" + JsonConvert.SerializeObject(await _hubHttp041.GetStringAsync("http://127.0.0.1:31377/api/ets2/telemetry")) + ")");
+			await DashJs041("window.gatDashPushTelemetry(" + JsonConvert.SerializeObject(await TelemetryEngine.ReadGpsAsync(_hubHttp041,"http://127.0.0.1:31377/api/ets2/telemetry")) + ")");
 		}
 		catch (Exception ex)
 		{
@@ -5625,7 +5625,7 @@ internal sealed partial class MainForm : Form
 		if (!_hub045Applied)
 		{
 			_hub045Applied = true;
-			Text = "BIDULOG TELEMETRIA 1.0.68.42";
+			Text = "BIDULOG TELEMETRIA 1.0.68.43";
 			ReplaceTextRecursive044(this, "1.0.44", "1.0.45");
 			BuildHome045();
 			_hubStatusTimer041.Tick += async delegate
@@ -7354,7 +7354,7 @@ internal sealed partial class MainForm : Form
 		_voiceCleanBusy = true;
 		try
 		{
-			JObject jObject = JObject.Parse(await _voiceCleanHttp.GetStringAsync("http://127.0.0.1:31377/api/ets2/telemetry"));
+			JObject jObject = JObject.Parse(await TelemetryEngine.ReadGpsAsync(_voiceCleanHttp,"http://127.0.0.1:31377/api/ets2/telemetry"));
 			TelemetryEngine.Normalize(jObject);
 			VoiceCleanObserveRoad(jObject, DateTime.UtcNow);
 			if (!_voiceCleanConnectedLogged)

@@ -499,7 +499,7 @@ internal sealed class TruckOverlay041 : Form
 		_busy = true;
 		try
 		{
-			JObject j = JObject.Parse(await _http.GetStringAsync("http://127.0.0.1:31377/api/ets2/telemetry"));
+			JObject j = JObject.Parse(await TelemetryEngine.ReadGpsAsync(_http,"http://127.0.0.1:31377/api/ets2/telemetry"));
 			double num = Math.Abs(D(j, "truck.speed", "Truck.Speed"));
 			if (!IsValidRoadSpeed047(num))
 			{

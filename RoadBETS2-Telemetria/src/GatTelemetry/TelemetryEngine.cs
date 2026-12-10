@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Diagnostics;
 using System.Globalization;
 using System.IO;
@@ -29,11 +29,40 @@ internal sealed class TelemetryEngine : IDisposable
  private static readonly RoadLimitState RoadLimit = new RoadLimitState();
  private static readonly Stopwatch RoadClock = Stopwatch.StartNew();
 
+    // PC Telemetry 2.1 requires a stable device ID even for local manual-IP clients.
+    // Send it only to the local GPS, never to Central or updater endpoints.
+    private static readonly string GpsDeviceId = BuildGpsDeviceId();
+    private static string BuildGpsDeviceId()
+    {
+        using (var sha = System.Security.Cryptography.SHA256.Create())
+        {
+            byte[] hash = sha.ComputeHash(System.Text.Encoding.UTF8.GetBytes(
+                "BiduLog.Telemetry.GPS.v1|" + Environment.MachineName + "|" + Environment.UserDomainName + "|" + Environment.UserName));
+            return BitConverter.ToString(hash, 0, 16).Replace("-", "").ToLowerInvariant();
+        }
+    }
+    internal static async Task<string> ReadGpsAsync(HttpClient client, string url)
+    {
+        var uri = new Uri(url);
+        if (uri.Scheme != "http" || uri.Host != "127.0.0.1" || uri.Port != 31377)
+            throw new ArgumentException("GPS endpoint must be local", nameof(url));
+        using (var request = new HttpRequestMessage(HttpMethod.Get, uri))
+        {
+            request.Headers.Add("X-TSGPS-Device", GpsDeviceId);
+            request.Headers.Add("X-TSGPS-Device-Name", "BiduLog Telemetria");
+            using (var response = await client.SendAsync(request).ConfigureAwait(false))
+            {
+                response.EnsureSuccessStatusCode();
+                return await response.Content.ReadAsStringAsync().ConfigureAwait(false);
+            }
+        }
+    }
+
 	public async Task<JObject> ReadAsync(bool includeSave = false)
 	{
 		try
 		{
-			JObject jObject = JObject.Parse(await _http.GetStringAsync("http://127.0.0.1:31377/api/ets2/telemetry").ConfigureAwait(continueOnCapturedContext: false));
+			JObject jObject = JObject.Parse(await ReadGpsAsync(_http,"http://127.0.0.1:31377/api/ets2/telemetry").ConfigureAwait(continueOnCapturedContext: false));
 			Normalize(jObject);
 			await StampActiveProfileAsync(jObject).ConfigureAwait(false);
             if (includeSave) {
@@ -55,7 +84,7 @@ internal sealed class TelemetryEngine : IDisposable
 		}
 	}
 
-    // TruckSim GPS 1.4.4 exposes the active ETS2 profile in a separate endpoint.
+    // TruckSim GPS exposes the active ETS2 profile in a separate endpoint.
     // Never keep the old identity if the watcher fails or game stops.
     private async Task StampActiveProfileAsync(JObject telemetry)
     {
@@ -70,7 +99,7 @@ internal sealed class TelemetryEngine : IDisposable
                 _activeProfileType = "";
                 try
                 {
-                    JObject status = JObject.Parse(await _http.GetStringAsync(
+                    JObject status = JObject.Parse(await ReadGpsAsync(_http,
                         "http://127.0.0.1:31377/api/game/state?game=ets2").ConfigureAwait(false));
                     if (status["gameRunning"]?.Value<bool?>() == true)
                     {
