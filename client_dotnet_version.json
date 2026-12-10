@@ -1,13 +1,13 @@
 {
   "app": "BiduLog Telemetria",
   "channel": "stable",
-  "version": "1.0.68.42",
-  "display_version": "1.0.68.42",
-  "notas": "Dash Natal independente, foto local do motorista e painel de viagem sem danos. Mantem o BiduLog Dash original. Feche o ETS2 e o aplicativo antes de atualizar.",
-  "setup_url": "https://raw.githubusercontent.com/bidu620-alt/GAT-LOG-Updates/main/releases/BIDUTRUCK_TELEMETRIA_COMPLETO_1.0.68.42.exe",
-  "download_url": "https://raw.githubusercontent.com/bidu620-alt/GAT-LOG-Updates/main/releases/BIDUTRUCK_TELEMETRIA_COMPLETO_1.0.68.42.exe",
-  "sha256": "c69a34a3d656286f2b19ef865f495cc497dfcefaad64a6827401b17e0fca5475",
+  "version": "1.0.68.43",
+  "display_version": "1.0.68.43",
+  "notas": "TruckSim GPS PC Telemetry atualizado para 2.1.0, com leitura de danos preservada e protocolo de dispositivo nos painéis e voz. Mantém Dash Natal, diário e fila offline. Feche ETS2/ATS e o aplicativo antes de atualizar. GPS no celular exige versão 1.5.0 ou superior.",
+  "setup_url": "https://raw.githubusercontent.com/bidu620-alt/GAT-LOG-Updates/main/releases/BIDUTRUCK_TELEMETRIA_COMPLETO_1.0.68.43.exe",
+  "download_url": "https://raw.githubusercontent.com/bidu620-alt/GAT-LOG-Updates/main/releases/BIDUTRUCK_TELEMETRIA_COMPLETO_1.0.68.43.exe",
+  "sha256": "ae04d137acbf90d0c6d6b20b4414be22696e6f9ac170443ce8138f55bfd46e7a",
   "package_type": "full",
-  "update_zip_url": "https://raw.githubusercontent.com/bidu620-alt/GAT-LOG-Updates/main/releases/BIDULOG_TELEMETRIA_ATUALIZACAO_1.0.68.42.zip",
-  "update_zip_sha256": "ea2cfe7c5f234ff2ede6b42810fad3272dc98e98554b2c83510158302eb922a2"
+  "update_zip_url": "https://raw.githubusercontent.com/bidu620-alt/GAT-LOG-Updates/main/releases/BIDULOG_TELEMETRIA_ATUALIZACAO_1.0.68.43.zip",
+  "update_zip_sha256": "d1b849b039831bc27b5bff21b37f51b05abbf6c9f54413ee0eedfe077964d907"
 }
