@@ -255,7 +255,8 @@
               "sha256": "64c1499a7d83663d508635621938715d7771f5d6fcd90c50b00140e59b6478d5"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Disc Harrows",
@@ -6864,7 +6865,8 @@
               "sha256": "cdc525d33d022b51634dd8241750f5f7c21afc1b9d3ac1c8b6935698c425008d"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Large Tubes",
@@ -8529,7 +8531,8 @@
               "sha256": "cf76321becf81a728bfdc9321cba462e201c2f3f7ffc6e5c5b4f9eb073bb4c16"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       }
     ],
     "dairy": [
@@ -9278,7 +9281,8 @@
               "sha256": "e788270048ef0af25ed2151fd7480cf9cb836b1b3f179b65539a1a161085336f"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       }
     ],
     "aircraft": [
@@ -9319,7 +9323,8 @@
               "sha256": "73367c0f48c1e81bc99670bdc98e182cae41ab9693883ab906d6f8cb8a0bde47"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       }
     ],
     "refrigerated": [
@@ -10125,7 +10130,8 @@
               "sha256": "0b9b362a24f6fcc51b481cbb2b4ebd5e49f11c3234f7c407c2b996887f3be978"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Dynamite",
@@ -10525,7 +10531,8 @@
               "sha256": "a9b17ac2ef71db1bf23c9a66cf2c19ce54ea36cced9c5d91ff701d6d87418e2a"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Feldbinder KIP",
@@ -10560,7 +10567,8 @@
               "sha256": "850339a0c9c745a71ee8ffbe5e682c1ba39d9d8d2c156c24352c1c168ff0aa9b"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Feldbinder TSA ADR",
@@ -10595,7 +10603,8 @@
               "sha256": "9df78d6bff7ae770c3af19e2a51da46900fda4a8b8dc5ae6a2c0c5276e847d13"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Feldbinder TSA LM",
@@ -10630,7 +10639,8 @@
               "sha256": "b9e81364aed44306666500b251a3db4466304fde91b4532afc631565a37eb346"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Fireworks",
@@ -11296,7 +11306,8 @@
               "sha256": "05d70e5f2ddcb4a456058cfd769ca76571544b22ae870f3883222b533ec0c13e"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Krone Cool Liner",
@@ -11331,7 +11342,8 @@
               "sha256": "17dd4130d9bec3a35e0d263952e3c4a2dc090d1a4ac07902c80c5c8997bcde89"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Krone Profi Liner",
@@ -11366,7 +11378,8 @@
               "sha256": "4541d64ea69c13b71c4552c6c197fcb98d61b73c858d3807f0162ec458c30553"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Krone Profi Liner Building",
@@ -11401,7 +11414,8 @@
               "sha256": "bfba4bae14349dfe318955d059cef31e04b15ad2096d8884e052a7c3fa3d655c"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Lamb Stomachs",
@@ -13376,7 +13390,8 @@
               "sha256": "bc6dbf6da1b017cd25450327f8983e21480d0eb18ff3bee75d7eb467111a8bbb"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Roofing Felt",
@@ -14299,7 +14314,8 @@
               "sha256": "2541564f209a607c7ae5588e418b9068cb4ef703646efaf01d7e625af322005f"
             }
           }
-        ]
+        ],
+        "catalog_hidden": true
       },
       {
         "name": "Train Axles",
@@ -15038,5 +15054,6 @@
   "name_source": "ets2_locale_pt_br",
   "cargo_id_count": 414,
   "catalog_schema_version": 2,
-  "catalog_version": "2027-preparation-2026-12-06"
+  "catalog_version": "2027-preparation-2026-12-06",
+  "visible_entries": 365
 }

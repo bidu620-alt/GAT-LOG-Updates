@@ -96,18 +96,18 @@
 
   function flatCatalog(data){
     const out=[];const titles=data?.category_titles||{};const cats=data?.categories||{};
-    Object.entries(cats).forEach(([category,rows])=>{if(!Array.isArray(rows))return;rows.forEach((row,i)=>{const name=clean(row?.name);if(!name)return;out.push({id:category+'-'+i,name,namePt:clean(row?.name_pt)||toPt(name),cargoIds:Array.isArray(row?.cargo_ids)?row.cargo_ids:[],aliases:Array.isArray(row?.aliases)?row.aliases:[],dlc:clean(row?.dlc),weight:clean(row?.weight),cargoVariants:Array.isArray(row?.cargo_variants)?row.cargo_variants:[],category,title:clean(titles[category])})})});
+    Object.entries(cats).forEach(([category,rows])=>{if(!Array.isArray(rows))return;rows.forEach((row,i)=>{const name=clean(row?.name);if(!name)return;out.push({id:category+'-'+i,name,namePt:clean(row?.name_pt)||toPt(name),cargoIds:Array.isArray(row?.cargo_ids)?row.cargo_ids:[],aliases:Array.isArray(row?.aliases)?row.aliases:[],dlc:clean(row?.dlc),weight:clean(row?.weight),cargoVariants:Array.isArray(row?.cargo_variants)?row.cargo_variants:[],category,hidden:row.catalog_hidden===true,title:clean(titles[category])})})});
     const coach=data?.passenger_transport;
     if(coach&&Array.isArray(coach.services))coach.services.forEach((job,i)=>{
       const name=clean(job?.name);if(!name)return;
-      out.push({id:'passageiros-'+i,name,namePt:clean(job?.name_pt)||name,cargoIds:[],aliases:[],dlc:'Coaches',weight:'',category:'passageiros',title:clean(coach.title)||'Passageiros',passenger:true});
+      out.push({id:'passageiros-'+i,name,namePt:clean(job?.name_pt)||name,cargoIds:[],aliases:[],dlc:'Coaches',weight:'',category:'passageiros',title:clean(coach.title)||'Passageiros',passenger:true,hidden:true});
     });
     return out.sort((a,b)=>a.namePt.localeCompare(b.namePt,'pt-BR',{sensitivity:'base'}));
   }
 
   function filtered(){
     const qn=norm(query),done=window.GatCargoCompletion?.completedIds()||new Set();
-    return items.filter(x=>(completionFilter==='all'||(completionFilter==='completed'?done.has(x.id):!done.has(x.id)))&&(!qn||norm(x.namePt+' '+x.name+' '+(x.aliases||[]).join(' ')+' '+x.cargoIds.join(' ')+' '+x.dlc+' '+dlcPt(x.dlc)+' '+x.title+' '+x.category).includes(qn)));
+    return items.filter(x=>!x.hidden&&(completionFilter==='all'||(completionFilter==='completed'?done.has(x.id):!done.has(x.id)))&&(!qn||norm(x.namePt+' '+x.name+' '+(x.aliases||[]).join(' ')+' '+x.cargoIds.join(' ')+' '+x.dlc+' '+dlcPt(x.dlc)+' '+x.title+' '+x.category).includes(qn)));
   }
 
   function officialUnitMass(item){
@@ -118,7 +118,7 @@
 
   function render(){
     const root=document.getElementById(GRID);if(!root)return;ensureToolbar();const rows=filtered(),show=rows.slice(0,visible),liveName=liveCargo(currentLive()),liveNorm=norm(liveName);root.textContent='';
-    const count=document.getElementById('fullCargoCount');if(count)count.textContent=(query||completionFilter!=='all'?rows.length+' encontradas • ':'')+(catalogTotal||items.length)+' cargas + '+passengerCount+' serviços de passageiros';
+    const count=document.getElementById('fullCargoCount');if(count)count.textContent=(query||completionFilter!=='all'?rows.length+' encontradas • ':'')+(catalogTotal||items.length)+' cargas no catálogo';
     if(!show.length){root.innerHTML='<div class="full-cargo-empty">Nenhuma carga encontrada com essa busca e filtro.</div>';renderLive();return}
     show.forEach((item,index)=>{const current=exactMatch(liveName,currentLive())?.id===item.id;const card=document.createElement('article');card.className='cargo-card full-cargo-card'+(current?' current':'');card.dataset.cargoKey=item.id;card.dataset.cargoIds=JSON.stringify(item.cargoIds);card.dataset.cargoAliases=JSON.stringify(item.aliases);card.dataset.cargoVariantWeight=item.weight;card.title=(item.passenger?'Serviço oficial do DLC Coaches: ':'Nome oficial SCS: ')+item.name;card.innerHTML='<div class="cargo-visual"><span class="cargo-number">#'+String(index+1).padStart(3,'0')+'</span><span class="cargo-state">'+(item.passenger?'COACHES':'OFICIAL')+'</span><span class="cargo-icon">'+(item.passenger?'🚌':'🚚')+'</span></div><div class="cargo-body"><small>'+(item.dlc?'<span class="cargo-dlc">'+esc(dlcPt(item.dlc))+'</span>':'<span class="cargo-dlc">Jogo base / oficial</span>')+(officialUnitMass(item)?'<span class="cargo-weight">• '+esc(officialUnitMass(item))+'</span>':item.weight?'<span class="cargo-weight">• '+esc(item.weight)+' t</span>':'')+'</small><h3>'+esc(item.namePt)+'</h3><div class="cargo-meta"><span>'+(item.passenger?'TRANSPORTE DE PASSAGEIROS':'CARGA REAL ETS2')+'</span><span>'+(item.passenger?'CÓDIGO DE TELEMETRIA PENDENTE':'CATÁLOGO EM PORTUGUÊS')+'</span></div></div>';root.appendChild(card)});
     if(rows.length>show.length){const more=document.createElement('div');more.className='full-cargo-more';more.innerHTML='<button type="button">MOSTRAR MAIS ('+(rows.length-show.length)+')</button>';more.querySelector('button').onclick=()=>{visible+=80;render()};root.appendChild(more)}
@@ -127,7 +127,7 @@
 
   async function load(){
     injectStyle();ensureToolbar();const status=document.getElementById(STATUS);if(status)status.textContent='Carregando catálogo de cargas em português...';
-    try{const r=await fetch(CATALOG_URL,{cache:'no-store'}),data=await r.json();if(!r.ok)throw new Error('HTTP '+r.status);items=flatCatalog(data);GatCargoIdentity.setCatalog(items);catalogTotal=Number(data?.total_entries)||items.length;passengerCount=Array.isArray(data?.passenger_transport?.services)?data.passenger_transport.services.length:0;patchCopy(catalogTotal);render();if(status)status.textContent=catalogTotal+' cargas oficiais + '+passengerCount+' serviços de passageiros • nomes em português • busca PT/EN.'}
+    try{const r=await fetch(CATALOG_URL,{cache:'no-store'}),data=await r.json();if(!r.ok)throw new Error('HTTP '+r.status);items=flatCatalog(data);GatCargoIdentity.setCatalog(items);catalogTotal=items.filter(item=>!item.hidden).length;passengerCount=0;patchCopy(catalogTotal);render();if(status)status.textContent=catalogTotal+' cargas com miniatura • nomes em português • busca PT/EN.'}
     catch(_){items=[];catalogTotal=0;patchCopy(0);if(status)status.textContent='Não foi possível carregar o catálogo oficial agora.';render()}
   }
 

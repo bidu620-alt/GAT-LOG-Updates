@@ -5,7 +5,7 @@ const registry=JSON.parse(fs.readFileSync(path.join(__dirname,'ets2-game-cargo-n
 const ctx={document:{readyState:'loading',addEventListener(){}},window:{addEventListener(){}},setInterval(){},setTimeout(){},profile:{cargo_history:[],deliveries:[]},lastLive:null};
 vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(docs,'cargo-identity.js'),'utf8'),ctx);
 const expose=(file,code)=>vm.runInContext(fs.readFileSync(path.join(docs,file),'utf8').replace(/\}\)\(\);\s*$/,code+'})();'),ctx);
-expose('work-catalog.js','globalThis.auditFlat=flatCatalog;globalThis.auditLive=exactMatch;globalThis.auditItems=v=>items=v;');
+expose('work-catalog.js','globalThis.auditFlat=flatCatalog;globalThis.auditLive=exactMatch;globalThis.auditItems=v=>items=v;globalThis.auditFilter=(mode,q)=>{completionFilter=mode;query=q;return filtered()};');
 const items=ctx.auditFlat(source);ctx.auditItems(items);ctx.GatCargoIdentity.setCatalog(items);
 assert.equal(items.filter(item=>!item.passenger).length,source.total_entries);
 const passengerServices=items.filter(item=>item.passenger);
@@ -44,3 +44,13 @@ assert.equal(ctx.auditDone().size,2,'All-time history and recent IDs must be com
 const ids=items.flatMap(i=>i.cargoIds);assert.equal(new Set(ids).size,ids.length,'IDs must not complete multiple cards');
 assert.equal(new Set(ids).size,registry.cargos.length);
 console.log(`PASS: ${registry.cargos.length} game IDs, ${items.length} exact game-name cards, live IDs, raw history IDs, old aliases, unknown IDs and ambiguous names.`);
+
+const visible=ctx.auditFilter('all','');
+assert.equal(visible.length,365);
+assert.ok(visible.every(item=>!item.passenger&&!item.hidden));
+assert.equal(ctx.auditFilter('all','Feldbinder').length,0);
+assert.equal(ctx.auditFilter('all','Ovelhas vivas').length,0);
+assert.equal(items.filter(item=>item.hidden&&!item.passenger).length,16);
+assert.equal(new Set(items.flatMap(item=>item.cargoIds)).size,414,'Registry IDs must remain available for history matching');
+console.log('PASS: 365 visible cargo cards; 16 missing thumbnails and 3 passenger services excluded; full identity history preserved.');
+

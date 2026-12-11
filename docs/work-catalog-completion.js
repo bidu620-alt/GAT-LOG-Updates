@@ -216,7 +216,7 @@
   }
 
   function updateCollectionCounter(all,done){
-    const official=all.filter(item=>!item.passenger&&item.category!=='passageiros');
+    const official=all.filter(item=>!item.hidden&&!item.passenger&&item.category!=='passageiros');
     const total=official.length,ready=!!currentProfile()&&total>0;
     const count=ready?official.reduce((n,item)=>n+(done.has(item.id)?1:0),0):null;
     const label=(ready?String(count):'—')+'/'+(total||'—');
@@ -249,7 +249,7 @@
     try{
       const r=await fetch(CATALOG_URL,{cache:'no-store'}),data=await r.json();if(!r.ok)return;
       const all=[];Object.values(data?.categories||{}).forEach(rows=>{if(Array.isArray(rows))rows.forEach(x=>{if(x?.name)all.push({name:String(x.name),dlc:String(x.dlc||''),weight:String(x.weight||'')})})});
-      totalEntries=Number(data?.total_entries)||all.length;const groups=new Map();all.forEach(x=>{const k=norm(x.name);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x)});variants=new Map();apply();
+      totalEntries=Number(data?.visible_entries??data?.total_entries)||all.length;const groups=new Map();all.forEach(x=>{const k=norm(x.name);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x)});variants=new Map();apply();
     }catch(_){}
   }
   async function loadIcons(){
