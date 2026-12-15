@@ -41,7 +41,8 @@ const STATIC_STREAMS = [
  {user:'jeanjc',name:'JeanJC',platform:'youtube',handle:'JcGamerOriginal'},
  {user:'diolinoledes',name:'Diolinoledes',platform:'youtube',handle:'diolinoledes'},
  {user:'julianos',name:'Juliano',platform:'youtube',handle:'JulianoSouza_lives-io9tp'},
- {user:'manozzinho',name:'Manozzinho',platform:'youtube',handle:'manozzinho'}
+ {user:'manozzinho',name:'Manozzinho',platform:'youtube',handle:'manozzinho'},
+ {user:'willian22',name:'Willian',platform:'youtube',handle:'willianoliveira-12'}
 ];
 const ID_VIDEO=/^[a-zA-Z0-9_-]{11}$/;
 const ID_CHANNEL=/^UC[a-zA-Z0-9_-]{22}$/;
