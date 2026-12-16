@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 export const BIDU_EVENT='natal_feliz_do_bidu_2026',BIDU_PRODUCT='event_natal_feliz_do_bidu_2026';
 export const BIDU_CARGOS=[
  {id:'toys',label:'Brinquedos',emoji:'🧸',ids:['toys'],aliases:['Toys']},
- {id:'cars',label:'Carros',emoji:'🚗',ids:['cars'],aliases:['Cars','Automóveis']},
+ {id:'cars',label:'Carros',emoji:'🚗',ids:['car_d','car_f','car_ibe','car_it','cars_fr','mondeos','car_balt1','car_balt2','car_gr','volvo_cars','cars'],aliases:['Cars','Automóveis','SUVs','SUVs de luxo','Luxury SUVs']},
  {id:'icecream',label:'Sorvete',emoji:'🍨',ids:['icecream'],aliases:['Ice Cream','Sorvetes']},
  {id:'chocolate',label:'Chocolate',emoji:'🍫',ids:['chocolate'],aliases:['Chocolate']},
  {id:'milk',label:'Leite',emoji:'🥛',ids:['milk','milk_t'],aliases:['Milk']},
