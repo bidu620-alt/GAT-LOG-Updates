@@ -1,0 +1,14 @@
+NOVO EVENTO: NATAL FELIZ DO BIDU
+
+1. Extraia o ZIP em uma pasta.
+2. Abra Instalar.cmd e aceite a solicitação de administrador do Windows.
+3. Aguarde a confirmação e a abertura da página do evento.
+
+A atualização cria um evento independente, com 10 tipos de carga, uma entrega de cada, sem distância mínima; entrada de R$ 10,00, sem compra com ouro; compra para si ou presente para um amigo após pagamento confirmado.
+
+O evento Natal Feliz antigo é preservado. Contas, viagens, carteiras e banco de dados não são apagados. O instalador preserva os arquivos anteriores antes de alterar a Central e reinicia somente o processo identificado da Central. A data inicial é registrada na ativação e não é reiniciada em futuras atualizações.
+
+As 10 cargas: brinquedos, carros, sorvete, chocolate, leite, queijo, maçãs, batatas, feijão enlatado e carne de frango.
+
+Teste realizado em banco isolado: limites de data e aquisição, histórico longo, repetição de cargas, compra de presente, pedidos independentes, aprovação simulada e webhook repetido. Nenhum pagamento real foi realizado.
+
