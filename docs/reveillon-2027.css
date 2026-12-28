@@ -122,3 +122,6 @@ html[data-bidulog-reveillon="full"] .journey-step>i {color:#f5d586}
 @media(max-width:480px){.bidulog-ny-countdown{gap:8px}.bidulog-ny-time{gap:5px}.bidulog-ny-unit{min-width:45px;padding:5px 6px}}
 @media(prefers-reduced-motion:reduce){.bidulog-ny-effects{display:none!important}}
 .bidulog-ny-countdown [hidden] {display:none!important}
+
+/* Centraliza o botão da retrospectiva no mesmo padrão dos demais. */
+html[data-bidulog-reveillon="full"] .bidulog-ny-cta.bidulog-ny-only {display:inline-flex!important;align-items:center;justify-content:center;text-align:center}
