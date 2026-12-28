@@ -1,0 +1,124 @@
+/* BiduLog — Réveillon 2027. Camada visual; não altera dados, regras ou navegação. */
+html[data-bidulog-reveillon] {
+  --ny-gold:#f7d57e; --ny-gold-light:#ffedba; --ny-silver:#d9e3f2;
+  --ny-line:#b78b4659; --ny-night:#081322; --ny-panel:#102035;
+}
+html[data-bidulog-reveillon="full"] body {
+  color-scheme:dark;
+  background:radial-gradient(ellipse at 85% 0%,#213b57 0%,transparent 42%),
+    radial-gradient(ellipse at 8% 65%,#37291a45 0%,transparent 40%),#081322 !important;
+}
+html[data-bidulog-reveillon="full"] .topbar {
+  background:linear-gradient(110deg,#091522 5%,#13273c 54%,#101c2c) !important;
+  border-bottom:1px solid var(--ny-line) !important;
+  box-shadow:inset 0 2px #f7d57e,0 6px 22px #0006;
+}
+html[data-bidulog-reveillon="event"] body > header {
+  box-shadow:inset 0 2px #e9bf65,0 3px 14px #0003;
+  border-bottom-color:var(--ny-line);
+}
+html[data-bidulog-reveillon="full"] .topbar .brand span {color:var(--ny-gold)!important}
+html[data-bidulog-reveillon="full"] .topbar .brand::after {
+  content:"2027";display:inline-block;margin-left:7px;padding:3px 5px;
+  font:800 10px/1 system-ui,sans-serif;letter-spacing:.05em;
+  color:#1b160b;background:linear-gradient(135deg,#fff0bc,#e6ad46);
+  border-radius:3px;vertical-align:middle;
+}
+html[data-bidulog-reveillon="full"] .topbar nav > a {color:#d5deec!important}
+html[data-bidulog-reveillon="full"] .topbar nav[data-compact-nav] > a {
+  background:linear-gradient(145deg,#1c2d41,#101e30)!important;
+  border-color:#46566a!important;box-shadow:none!important;
+}
+html[data-bidulog-reveillon="full"] .topbar nav > a:is([aria-current="page"],.active-nav,.active):not([hidden]){
+  background:linear-gradient(145deg,#fae3a0,#d6a044)!important;
+  border-color:#ffedba!important;color:#20170b!important;border-radius:9px;
+  box-shadow:0 2px 12px #d6a04425!important;
+}
+html[data-bidulog-reveillon="full"] .topbar nav > a:hover {color:var(--ny-gold-light)!important}
+html[data-bidulog-reveillon="full"] .topbar nav > a:is([aria-current="page"],.active-nav,.active):hover {color:#20170b!important}
+html[data-bidulog-reveillon="full"] .account-btn {
+  background:#13263c!important;border-color:#75849a!important;color:#f7edda!important;
+}
+html[data-bidulog-reveillon="full"] :is(.eyebrow,.co-eyebrow,.install-kicker) {color:var(--ny-gold)!important}
+html[data-bidulog-reveillon="full"] :is(.driver-hero,.ranking-hero,.events-hero,.install-hero,.eco-hero,.admin-head,.radio-head,.co-heading,.rules-hero) {
+  border-color:var(--ny-line)!important;
+  background:radial-gradient(ellipse at 95% 0%,#b38c3c24,transparent 64%),linear-gradient(140deg,#172c43,#101e31)!important;
+}
+html[data-bidulog-reveillon="full"] :is(.season-panel,.ranking-hub,.why-card,.downloads-panel,.community-panel,.ecosystem-banner,.ranking-board,.event-choice,.admin-panel,.driver-login-gate,.rule-card,.radio-card,.install-card,.co-card,.map-toolbar,.map-mapbar) {
+  border-color:var(--ny-line)!important;
+}
+html[data-bidulog-reveillon="full"] :is(.season-panel,.ranking-hub,.why-card,.downloads-panel,.community-panel,.ecosystem-banner,.ranking-board,.driver-login-gate) {
+  background:linear-gradient(145deg,#142a40f5,#0d1a2bfa)!important;
+}
+html[data-bidulog-reveillon="full"] .btn.primary {
+  background:linear-gradient(145deg,#ffe398,#dca343)!important;border-color:#ffecb2!important;color:#20170b!important;
+  box-shadow:0 8px 25px #cda75230!important;
+}
+html[data-bidulog-reveillon="full"] .btn.ghost,.bidulog-ny-cta {
+  background:#14263b!important;border:1px solid #667991!important;color:#f5f1e7!important;
+}
+html[data-bidulog-reveillon="full"] :is(.btn,.account-btn,.topbar a):focus-visible {
+  outline:2px solid #ffd978!important;outline-offset:3px;
+}
+html[data-bidulog-reveillon="full"] .home-hero {
+  background:#091624!important;border-color:var(--ny-line)!important;
+}
+html[data-bidulog-reveillon="full"] .home-hero::before {
+  background:linear-gradient(90deg,#081421 0%,#081421f5 31%,#081421ab 48%,#08142115 69%,transparent 82%)!important;
+  pointer-events:none;
+}
+html[data-bidulog-reveillon="full"] .hero .truck-scene {
+  width:100%;background-image:url("assets/bidulog-reveillon-2027.webp")!important;
+  background-size:cover!important;background-position:right center!important;
+  filter:none!important;opacity:1!important;
+}
+html[data-bidulog-reveillon="full"] .hero-main h1 strong {color:var(--ny-gold)!important}
+html[data-bidulog-reveillon="full"] .hero-main .lead {color:#d6e0ee!important}
+html[data-bidulog-reveillon="full"] .hero-main .eyebrow {color:var(--ny-silver)!important}
+html[data-bidulog-reveillon="full"] .hero-kicker {color:#d3deee}
+html[data-bidulog-reveillon="full"] .hero-kicker b {color:#e8d7af}
+.bidulog-ny-only {display:none!important}
+html[data-bidulog-reveillon="full"] .bidulog-ny-only {display:revert!important}
+html[data-bidulog-reveillon="full"] .bidulog-default-title {display:none!important}
+html[data-bidulog-reveillon="full"] .spring-season.bidulog-ny-only {
+  display:inline-flex!important;background:#272319!important;border-color:#caab67!important;color:#ffe5a5!important;
+  font-size:12px;letter-spacing:.12em;padding:7px 12px;margin-bottom:12px;
+}
+html[data-bidulog-reveillon="full"] .spring-season span {color:#ffdd74!important}
+html[data-bidulog-reveillon="full"] .bidulog-ny-countdown {
+  display:flex!important;align-items:center;gap:12px;flex-wrap:wrap;margin:15px 0 21px;
+}
+.bidulog-ny-label {font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:#e4d3b1;font-weight:700}
+.bidulog-ny-time {display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.bidulog-ny-unit {
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  min-width:49px;padding:6px 8px;border:1px solid #8f744a;
+  border-radius:8px;background:#0d1b2de6;color:#fff0be;
+}
+.bidulog-ny-unit strong {font:800 23px/1.15 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.bidulog-ny-unit small {font:600 10px/1.3 system-ui,sans-serif;color:#cdd7e6;text-transform:uppercase}
+.bidulog-ny-celebrate {color:#ffe3a0;font-weight:700;font-size:15px}
+html[data-bidulog-reveillon="full"] .hero-actions {row-gap:10px}
+html[data-bidulog-reveillon="full"] :is(.ecosystem-copy h2 strong,.ecosystem-signoff b,.why-card .why-icon,.download-mini b) {color:#f5d586}
+html[data-bidulog-reveillon="full"] :is(.ecosystem-copy p,.ecosystem-signoff,.why-card p,.download-mini span,.home-footer-strip span,.footer) {color:#cfdbeb}
+html[data-bidulog-reveillon="full"] :is(.journey-icon,.journey-step b,.download-mini,.home-footer-strip) {
+  background:#14263b;border-color:#ae8e4f60;color:#f2dca7;box-shadow:none;
+}
+html[data-bidulog-reveillon="full"] .journey-route {background:linear-gradient(90deg,transparent,#eabb657a,transparent)}
+html[data-bidulog-reveillon="full"] .journey-step>i {color:#f5d586}
+.bidulog-ny-effects {position:fixed;inset:0;width:100%;height:100%;z-index:17;pointer-events:none!important;user-select:none;contain:strict}
+.bidulog-ny-effects[hidden] {display:none!important}
+.bidulog-ny-control {
+  display:inline-flex;align-items:center;gap:6px;margin:8px 14px;padding:7px 12px;
+  border:1px solid #97805b;background:#112236;color:#f4e3ba;border-radius:999px;
+  font:600 12px/1.3 system-ui,sans-serif;cursor:pointer;
+}
+.bidulog-ny-control:focus-visible {outline:2px solid #ffe6ac;outline-offset:3px}
+@media(max-width:820px){
+  html[data-bidulog-reveillon="full"] .hero .truck-scene {width:100%;background-position:80% center!important}
+  html[data-bidulog-reveillon="full"] .home-hero::before {display:none!important}
+  html[data-bidulog-reveillon="full"] .topbar .brand::after {font-size:9px;margin-left:5px}
+}
+@media(max-width:480px){.bidulog-ny-countdown{gap:8px}.bidulog-ny-time{gap:5px}.bidulog-ny-unit{min-width:45px;padding:5px 6px}}
+@media(prefers-reduced-motion:reduce){.bidulog-ny-effects{display:none!important}}
+.bidulog-ny-countdown [hidden] {display:none!important}
