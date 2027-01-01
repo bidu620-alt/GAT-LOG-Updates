@@ -564,6 +564,8 @@
     requires_server_start:true,achievement_enabled:false,
     cargos:ICE_CITIES.map(([official,...aliases])=>({official,label:official,aliases}))});
 
+
+  EVENTS.push({"id":"verao_2027","name":"Verão na Estrada","title":"Verão na Estrada","achievement_title":"Motorista do Verão","medal":"☀️","achievement_enabled":true,"require_cargo_id":true,"start":"2027-01-01T00:00:00-03:00","end":"2027-02-01T00:00:00-03:00","goal":10,"min_km":0,"completion_title":"Motorista do Verão","completion_description":"Conclua as 10 cargas do Verão na Estrada entre 1 e 31 de janeiro de 2027, sem distância mínima.","cargos":[{"official":"Ice Cream","label":"Sorvete","emoji":"🍦","ids":["icecream"],"min_km":0},{"official":"Bottled Water","label":"Água engarrafada","emoji":"💧","ids":["bottle_water"],"min_km":0},{"official":"Watermelons","label":"Melancias","emoji":"🍉","ids":["watermelons"],"min_km":0},{"official":"Oranges","label":"Laranjas","emoji":"🍊","ids":["oranges"],"min_km":0},{"official":"Apples","label":"Maçãs","emoji":"🍎","ids":["apples","apples_c"],"min_km":0},{"official":"Beverages","label":"Bebidas","emoji":"🥤","ids":["beverages","beverages_c","beverages_t"],"min_km":0},{"official":"Lemonade","label":"Limonada","emoji":"🍋","ids":["limonades"],"min_km":0},{"official":"Juice Concentrate","label":"Suco concentrado","emoji":"🧃","ids":["concen_juice","conc_juice_t"],"min_km":0},{"official":"Yoghurt","label":"Iogurte","emoji":"🥛","ids":["yogurt"],"min_km":0},{"official":"Fresh Fish","label":"Peixe fresco","emoji":"🐟","ids":["fresh_fish"],"min_km":0}]});
   function eventById(id){return EVENTS.find(e=>e.id===id)||null}
   function rawOf(row){
     if(row?.raw_json&&typeof row.raw_json==='object')return row.raw_json;
@@ -605,6 +607,11 @@
   }
   function progress(profile,eventId){
     const event=eventById(eventId);if(!event)return {count:0,goal:0,completed:false,completedAt:null,matched:new Map()};
+    if(eventId==='verao_2027'&&profile?.verao_event?.progress){
+      const p=profile.verao_event.progress,matched=new Map();
+      for(const c of event.cargos)if(p.cargos?.some(x=>x.official===c.official&&x.completed))matched.set(c.official,{cargo:c,t:p.completedAt});
+      return {count:p.count,goal:10,completed:p.completed,completedAt:p.completedAt,matched};
+    }
     if(event.kind==='city'){
       const matched=new Map(),goal=event.goal||14;
       const start=Date.parse(event.start||'');
